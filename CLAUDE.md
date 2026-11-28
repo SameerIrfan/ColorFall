@@ -34,9 +34,9 @@ dotnet run --project Tools/CoreHarness -- validate     # level report (best move
 dotnet run --project Tools/CoreHarness -- generate 1 21 105 101 Tools/levels/levels_w1_gen.txt   # world first count seed out
 #   (worlds: 1 21 105 101 · 2 21 105 202 · 3 21 105 303 · 4 1 125 404)
 python Tools/levels/split.py && python Tools/levels/make_levels_doc.py
-Unity.exe -batchmode -projectPath D:/Colorfall -buildTarget Android -executeMethod Colorfall.EditorTools.ProjectSetup.ApplyBatch
-Unity.exe -batchmode -projectPath D:/Colorfall -buildTarget Android -executeMethod Colorfall.EditorTools.BuildTools.AndroidDevApk
-Unity.exe -batchmode -projectPath D:/Colorfall -buildTarget Android -executeMethod Colorfall.EditorTools.BuildTools.AndroidReleaseAab
+Unity.exe -batchmode -projectPath D:/Colorfall/ColorFall -buildTarget Android -executeMethod Colorfall.EditorTools.ProjectSetup.ApplyBatch
+Unity.exe -batchmode -projectPath D:/Colorfall/ColorFall -buildTarget Android -executeMethod Colorfall.EditorTools.BuildTools.AndroidDevApk
+Unity.exe -batchmode -projectPath D:/Colorfall/ColorFall -buildTarget Android -executeMethod Colorfall.EditorTools.BuildTools.AndroidReleaseAab
 Tools/capture.sh <outdir> "menu;map;level:12:solve"    # Windows build + automated screenshots
 ```
 Release signing reads `CF_KEYSTORE`, `CF_KEYSTORE_PASS`, `CF_KEY_ALIAS`, `CF_KEY_PASS` from the environment. Never commit keys.
