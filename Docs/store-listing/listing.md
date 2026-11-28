@@ -25,6 +25,7 @@ THINK · BUILD · DISCOVER
 • Short levels, perfect for a 2–5 minute break
 • Colour-blind friendly: every colour also has its own symbol
 • Hints whenever you're stuck. Nothing is ever locked behind a video.
+• Daily bonus calendar, a free lucky spin every day, and the Flow Pass for daily gifts
 
 Free to play. Optional videos give you hints and bonus coins, and a one-time purchase removes the
 between-level ads.
@@ -43,6 +44,7 @@ First release: 500 levels in four worlds, Google Play Games sign-in with cloud s
 ## In-app products to create (Monetize → Products → In-app products)
 | Product ID | Type | Suggested price | Content |
 |---|---|---|---|
+| `flow_pass` | One-time (consumable) | $4.99 | 30 days: 500 coins now, 100 coins + 1 hint daily, no interstitials, +1 daily spin |
 | `starter_pack` | One-time (non-consumable) | $4.99 | Remove Ads + 1,000 coins + 10 hints |
 | `remove_ads` | One-time (non-consumable) | $2.99 | No interstitial ads |
 | `coins_small` | Consumable | $0.99 | 500 coins |
@@ -57,5 +59,8 @@ First release: 500 levels in four worlds, Google Play Games sign-in with cloud s
 | Rewarded_DoubleCoins | Rewarded | ×2 coins on the victory screen |
 | Rewarded_FreeCoins | Rewarded | +25 coins in the Store (5 per day) |
 | Interstitial_LevelBreak | Interstitial | Between levels (every 4 levels, never before level 6) |
+| Rewarded_DailyDouble (optional) | Rewarded | Double the daily bonus |
+| Rewarded_Spin (optional) | Rewarded | Extra lucky spins |
+| Rewarded_FreeHint (optional) | Rewarded | Free hint in Rewards / Store |
 
 Then put the App ID and unit IDs into `Assets/_Colorfall/Scripts/Game/Services/AdService.cs` (`AdsConfig.Live…`) and rebuild.

@@ -59,8 +59,8 @@ namespace Colorfall.Visual
             else
             {
             var plinth = new MeshBuilder();
-            Color top = theme == WorldTheme.Garden ? new Color(0.80f, 0.88f, 0.89f) : theme == WorldTheme.Workshop ? new Color(0.86f, 0.78f, 0.68f) : new Color(0.58f, 0.55f, 0.74f);
-            Color band = theme == WorldTheme.Garden ? new Color(0.55f, 0.70f, 0.76f) : theme == WorldTheme.Workshop ? Palette.Walnut : Palette.Mul(Palette.Slate, 0.78f);
+            Color top = theme == WorldTheme.Garden ? new Color(0.83f, 0.91f, 0.86f) : theme == WorldTheme.Workshop ? new Color(0.92f, 0.81f, 0.68f) : new Color(0.72f, 0.66f, 0.84f);
+            Color band = theme == WorldTheme.Garden ? new Color(0.32f, 0.61f, 0.57f) : theme == WorldTheme.Workshop ? Palette.Copper : Palette.Mul(Palette.Slate, 0.92f);
             plinth.Color = top;
             MeshKit.RoundedBox(plinth, center + new Vector3(0, PlinthTop - 0.2f, 0), new Vector3(size.x, 0.4f, size.z), 0.18f, 4);
             plinth.Color = band;
@@ -71,6 +71,9 @@ namespace Colorfall.Visual
             // brass trim between the layers
             var trim = new MeshBuilder();
             MeshKit.RoundedBox(trim, center + new Vector3(0, PlinthTop - 0.38f, 0), new Vector3(size.x + 0.08f, 0.06f, size.z + 0.08f), 0.03f, 2);
+            // A second narrow band gives the ceramic plinth the profile of a hand-glazed toy.
+            MeshKit.RoundedBox(trim, center + new Vector3(0, PlinthTop - 0.77f, 0),
+                new Vector3(size.x + 0.31f, 0.047f, size.z + 0.31f), 0.022f, 3);
             PieceBuilder.AddMesh(root.transform, "trim", trim.ToMesh("trim"), Mats.Brass).shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
             }
 
@@ -85,7 +88,7 @@ namespace Colorfall.Visual
                     var kind = lv.KindAt(c);
                     if (kind == CellKind.Empty)
                     {
-                        tiles.Color = ((x + y) & 1) == 0 ? new Color(0.95f, 0.935f, 0.905f) : new Color(0.915f, 0.895f, 0.86f);
+                        tiles.Color = ((x + y) & 1) == 0 ? new Color(0.99f, 0.97f, 0.92f) : new Color(0.91f, 0.94f, 0.87f);
                         MeshKit.RoundedBox(tiles, p + new Vector3(0, -TileH / 2f, 0), new Vector3(0.94f, TileH, 0.94f), 0.06f, 2);
                     }
                     else if (kind == CellKind.Rock)

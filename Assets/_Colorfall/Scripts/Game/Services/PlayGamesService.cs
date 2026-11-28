@@ -167,6 +167,9 @@ namespace Colorfall.Services
             m.lifetimeCompleted = Math.Max(m.lifetimeCompleted, cloud.lifetimeCompleted);
             m.lastPlayedGlobal = Math.Max(m.lastPlayedGlobal, cloud.lastPlayedGlobal);
             m.progressResetUtc = Math.Max(m.progressResetUtc, cloud.progressResetUtc);
+            m.passUntilDay = Math.Max(m.passUntilDay, cloud.passUntilDay);
+            m.passClaimDay = Math.Max(m.passClaimDay, cloud.passClaimDay);
+            if (cloud.dailyDay > m.dailyDay) { m.dailyDay = cloud.dailyDay; m.dailyStreak = cloud.dailyStreak; m.dailyDoubled = cloud.dailyDoubled; }
             return m;
         }
 
@@ -184,6 +187,8 @@ namespace Colorfall.Services
             m.freeCoinsToday = device.freeCoinsToday;
             Union(m.ownedProducts, device.ownedProducts);
             m.removeAds |= device.removeAds;
+            m.passUntilDay = Math.Max(m.passUntilDay, device.passUntilDay);
+            m.passClaimDay = Math.Max(m.passClaimDay, device.passClaimDay);
             return m;
         }
 

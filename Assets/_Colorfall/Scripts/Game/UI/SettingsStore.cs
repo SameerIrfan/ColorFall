@@ -52,7 +52,7 @@ namespace Colorfall.UI
                     app.Overlay.Toast("Progress reset");
                     p.Close();
                     app.OpenMenu();
-                });
+                }, "Cancel", BtnStyle.Danger);
             }, "reset", 40), 116);
             var credits = Layout.Para(p.Content, "Colorfall " + Application.version + "  ·  Fonts: Fraunces & Nunito (SIL OFL)\nArt, music and sound made for Colorfall", 28, 90);
             credits.color = Palette.InkSoft;
@@ -111,9 +111,11 @@ namespace Colorfall.UI
         {
             var row = UIKit.Rect(parent, "Row_" + label);
             Layout.Sized(row, 116);
-            UIKit.Stretch(UIKit.Img(row, "rounded", new Color(0.93f, 0.9f, 0.84f, 0.6f), "bg").rectTransform);
-            var ic = UIKit.Img(row, "icon_" + icon, Palette.Brass, "icon");
-            UIKit.Place(ic.rectTransform, new Vector2(0, 0.5f), new Vector2(62, 0), new Vector2(64, 64));
+            UIKit.Stretch(UIKit.Img(row, "rounded", Palette.LightMint.WithAlpha(0.48f), "bg").rectTransform);
+            var well = UIKit.Img(row, "circle_body", Palette.Paper, "Icon well");
+            UIKit.Place(well.rectTransform, new Vector2(0, 0.5f), new Vector2(60, 0), new Vector2(88, 88));
+            var ic = UIKit.Img(well.transform, "icon_" + icon, Palette.Ink, "icon");
+            UIKit.Stretch(ic.rectTransform, 13, 13, 13, 13);
             var t = UIKit.Text(row, label, 38, Palette.Ink, UIKit.FontHeavy, TextAlignmentOptions.MidlineLeft);
             t.name = "label";
             UIKit.Stretch(t.rectTransform, 120, 300, 0, 0);
@@ -125,11 +127,11 @@ namespace Colorfall.UI
             var row = Row(parent, icon, label);
             var sl = UIKit.Rect(row, "Slider");
             UIKit.Place(sl, new Vector2(1, 0.5f), new Vector2(-170, 0), new Vector2(300, 60));
-            var track = UIKit.Img(sl, "pill_rim", new Color(0.75f, 0.7f, 0.62f, 0.6f), "track");
+            var track = UIKit.Img(sl, "pill_rim", Palette.PaleRim, "track");
             UIKit.Place(track.rectTransform, new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(300, 22));
             var fillArea = UIKit.Rect(sl, "FillArea");
             UIKit.Place(fillArea, new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(300, 22));
-            var fill = UIKit.Img(fillArea, "pill_rim", Palette.Cyan, "fill");
+            var fill = UIKit.Img(fillArea, "pill_rim", Palette.ActionRim, "fill");
             var handleArea = UIKit.Rect(sl, "HandleArea");
             UIKit.Stretch(handleArea, 20, 20, 0, 0);
             var handle = UIKit.Img(handleArea, "circle_rim", Palette.Brass, "handle", true);
@@ -153,7 +155,7 @@ namespace Colorfall.UI
             var row = Row(parent, icon, label);
             var sw = UIKit.Rect(row, "Switch");
             UIKit.Place(sw, new Vector2(1, 0.5f), new Vector2(-110, 0), new Vector2(150, 76));
-            var bg = UIKit.Img(sw, "pill_rim", value ? Palette.Green : new Color(0.75f, 0.72f, 0.66f), "bg", true);
+            var bg = UIKit.Img(sw, "pill_rim", value ? Palette.ActionRim : Palette.PaleRim, "bg", true);
             UIKit.Stretch(bg.rectTransform);
             var knob = UIKit.Img(sw, "circle_rim", Palette.Paper, "knob");
             UIKit.Place(knob.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(value ? 37 : -37, 0), new Vector2(64, 64));
@@ -163,7 +165,7 @@ namespace Colorfall.UI
             btn.OnClick = () =>
             {
                 state = !state;
-                bg.color = state ? Palette.Green : new Color(0.75f, 0.72f, 0.66f);
+                bg.color = state ? Palette.ActionRim : Palette.PaleRim;
                 Tween.Move(knob.rectTransform, new Vector3(state ? 37 : -37, 0, 0), 0.18f, Ease.OutBack);
                 changed(state);
             };
@@ -259,6 +261,29 @@ namespace Colorfall.UI
                     }, () => adsChanged());
                 });
 
+            // Flow Pass (opens its own screen with the perks)
+            var r = app.Rewards;
+            p.Card_(content, "pass", "Flow Pass", r.PassActive ? "Active · " + r.PassDaysLeft + " days left. Daily gifts, no ads between levels" : "30 days of daily gifts and no ads between levels",
+                r.PassActive ? "View" : app.Store.PriceOf(Catalog.FlowPass), true, BtnStyle.Brass, b => PassPopup.Show(canvas));
+
+            // Free hint (rewarded)
+            int hintsLeft = r.FreeHintVideosLeft;
+            bool hintReady = hintsLeft > 0 && app.Ads.IsRewardedReady(AdPlacement.RewardedFreeHint);
+            p.Card_(content, "hint", "Free hint", "+1 hint · " + hintsLeft + " left today", hintsLeft > 0 ? (hintReady ? "Watch" : "Not ready") : "Tomorrow", hintReady, BtnStyle.Primary, b =>
+            {
+                b.Interactable = false;
+                app.Ads.ShowRewarded(AdPlacement.RewardedFreeHint, () =>
+                {
+                    app.AdPolicy.NoteRewardedShown();
+                    if (r.GrantFreeHintVideo()) { app.Analytics.Log("ad_rewarded_earned", "placement", "free_hint"); app.Overlay.Toast("+1 hint"); app.Audio.Play("coins"); }
+                }, () =>
+                {
+                    int l = r.FreeHintVideosLeft;
+                    b.SetLabel(l > 0 ? "Watch" : "Tomorrow");
+                    b.Interactable = l > 0 && app.Ads.IsRewardedReady(AdPlacement.RewardedFreeHint);
+                });
+            });
+
             // Hint bundle (coin sink)
             p.Card_(content, "hint", "Bundle of hints", "5 hints for 150 coins", "150", true, BtnStyle.Brass, b =>
             {
@@ -268,6 +293,7 @@ namespace Colorfall.UI
 
             foreach (var prod in Catalog.Products)
             {
+                if (prod.PassDays > 0) continue; // shown as its own card above
                 bool owned = prod.Kind == ProductKind.NonConsumable && app.Entitlements.Owns(prod.Id);
                 string icon = prod.RemovesAds ? (prod.Coins > 0 ? "gift" : "shield") : "store";
                 string price = owned ? "Owned" : app.Store.PriceOf(prod.Id);
@@ -307,15 +333,18 @@ namespace Colorfall.UI
         {
             var card = UIKit.Rect(parent, "Item_" + title);
             Layout.Sized(card, 190);
-            UIKit.Stretch(UIKit.Img(card, "rounded", new Color(0.95f, 0.92f, 0.86f), "bg").rectTransform);
-            var ib = UIKit.Img(card, "circle", Color.white, "ibg");
+            UIKit.Stretch(UIKit.Img(card, "card", Color.white, "bg").rectTransform);
+            var ib = UIKit.Img(card, "circle_body", UIKit.StyleColor(style), "ibg");
             UIKit.Place(ib.rectTransform, new Vector2(0, 0.5f), new Vector2(98, 0), new Vector2(130, 130));
-            var ic = UIKit.Img(card, coinIcon ? "coin" : "icon_" + icon, coinIcon ? Color.white : Palette.Brass, "icon");
+            var ic = UIKit.Img(card, coinIcon ? "coin" : "icon_" + icon, coinIcon ? Color.white : Palette.Ink, "icon");
             UIKit.Place(ic.rectTransform, new Vector2(0, 0.5f), new Vector2(98, 0), new Vector2(coinIcon ? 110 : 80, coinIcon ? 110 : 80));
             var t = UIKit.Text(card, title, 38, Palette.Ink, UIKit.FontHeavy, TextAlignmentOptions.BottomLeft);
             UIKit.Stretch(t.rectTransform, 186, 250, 18, 98);
             var d = UIKit.Text(card, desc, 28, Palette.InkSoft, UIKit.FontUI, TextAlignmentOptions.TopLeft);
             UIKit.Stretch(d.rectTransform, 186, 250, 96, 14);
+            d.enableAutoSizing = true;
+            d.fontSizeMin = 19;
+            d.fontSizeMax = 28;
             CFButton b = null;
             b = UIKit.Button(card, price, style, () => buy(b), null, 38);
             UIKit.Place((RectTransform)b.transform, new Vector2(1, 0.5f), new Vector2(-128, 0), new Vector2(220, 112));

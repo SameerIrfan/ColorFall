@@ -54,7 +54,19 @@ namespace Colorfall.Services
         public long progressResetUtc;              // a cloud save older than this is not merged back in
         public long savedUtc;                      // last local change, used to pick between local and cloud
         public List<string> achievementsUnlocked = new List<string>();
-        public long playSeconds;                   // total time in the app (Saved Games uses it to pick the newest save)
+        public long playSeconds;
+
+        // Rewards (days are local calendar days since 2020-01-01, see DayClock)
+        public int dailyDay;                       // last day the daily bonus was collected
+        public int dailyStreak;                    // consecutive days collected
+        public bool dailyDoubled;                  // the video "double it" was used for that claim
+        public int spinDay;
+        public int spinsFreeUsed;
+        public int spinsAdUsed;
+        public int passUntilDay;                   // Flow Pass is active up to and including this day
+        public int passClaimDay;                   // last day the pass gift was collected
+        public int freeHintDay;
+        public int freeHintsToday;                   // total time in the app (Saved Games uses it to pick the newest save)
     }
 
     /// <summary>JSON save in persistentDataPath with atomic writes and a backup copy (workflow P3.9).</summary>
@@ -169,6 +181,8 @@ namespace Colorfall.Services
                 Data.sessions = old.sessions;
                 Data.firstLaunchUtc = old.firstLaunchUtc;
                 Data.playGamesAutoSignIn = old.playGamesAutoSignIn;
+                Data.passUntilDay = old.passUntilDay;   // a bought Flow Pass survives a reset
+                Data.passClaimDay = old.passClaimDay;
             }
             Data.progressResetUtc = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
             index.Clear();

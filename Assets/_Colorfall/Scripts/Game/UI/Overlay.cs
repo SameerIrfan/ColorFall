@@ -21,7 +21,7 @@ namespace Colorfall.UI
             var canvas = UIKit.CreateCanvas("[Overlay]", 1000, parent);
             var o = canvas.gameObject.AddComponent<Overlay>();
             o.canvas = canvas;
-            var f = UIKit.Img(canvas.transform, null, Palette.Cream, "Fade", true);
+            var f = UIKit.Img(canvas.transform, null, Palette.DeepTeal, "Fade", true);
             UIKit.Stretch(f.rectTransform);
             o.fade = f.gameObject.AddComponent<CanvasGroup>();
             o.fade.alpha = 0f;
@@ -40,13 +40,13 @@ namespace Colorfall.UI
             fade.blocksRaycasts = true;
             var logo = UIKit.Img(splash, "logo", Color.white, "logo");
             UIKit.Place(logo.rectTransform, new Vector2(0.5f, 0.55f), Vector2.zero, new Vector2(860, 260));
-            var tag = UIKit.Text(splash, "The Art of Flow", 50, Palette.InkSoft, UIKit.FontTitle);
+            var tag = UIKit.Text(splash, "The Art of Flow", 50, Palette.LightMint, UIKit.FontTitle);
             UIKit.Place(tag.rectTransform, new Vector2(0.5f, 0.55f), new Vector2(0, -190), new Vector2(900, 80));
             logo.transform.localScale = Vector3.one * 0.9f;
             Tween.Scale(logo.transform, Vector3.one, 0.9f, Ease.OutBack);
         }
 
-        /// <summary>Fade to cream, load the scene, fade back in.</summary>
+        /// <summary>Fade out, load the scene, fade back in.</summary>
         public void FadeToScene(string scene, float extraHold = 0f)
         {
             if (loading) return;
@@ -86,7 +86,7 @@ namespace Colorfall.UI
             }
             var rt = UIKit.Rect(toastRoot, "Toast");
             UIKit.Place(rt, new Vector2(0.5f, 0.82f), Vector2.zero, new Vector2(860, 120));
-            var bg = UIKit.Img(rt, "pill_rim", new Color(0.18f, 0.2f, 0.28f, 0.92f), "bg");
+            var bg = UIKit.Img(rt, "pill_rim", Palette.DeepTeal.WithAlpha(0.92f), "bg");
             UIKit.Stretch(bg.rectTransform);
             var t = UIKit.Text(rt, message, 42, Color.white, UIKit.FontHeavy);
             UIKit.Stretch(t.rectTransform, 40, 40, 0, 0);
@@ -156,17 +156,26 @@ namespace Colorfall.UI
             UIKit.Stretch(root);
             var p = root.gameObject.AddComponent<T>();
             p.group = root.gameObject.AddComponent<CanvasGroup>();
-            var dim = UIKit.Dim(root);
-            p.Card = UIKit.Panel(root, "Card");
+            UIKit.Dim(root, 0.69f);
+            var safe = UIKit.SafeArea(root);
+            var fit = UIKit.Rect(safe, "Popup frame");
+            UIKit.Place(fit, new Vector2(0.5f, 0.5f), Vector2.zero, size);
+            Canvas.ForceUpdateCanvases();
+            float scale = Mathf.Min(1f, (safe.rect.width - 38f) / size.x, (safe.rect.height - 38f) / size.y);
+            fit.localScale = Vector3.one * Mathf.Max(0.1f, scale);
+            p.Card = UIKit.Panel(fit, "Card");
             UIKit.Place(p.Card, new Vector2(0.5f, 0.5f), Vector2.zero, size);
             p.Content = UIKit.Rect(p.Card, "Content");
             UIKit.Stretch(p.Content, 60, 60, 60, 60);
             if (!string.IsNullOrEmpty(title))
             {
                 var t = UIKit.Title(p.Card, title, 76);
-                UIKit.HBand(t.rectTransform, 1f, -100, 110, 40);
+                UIKit.HBand(t.rectTransform, 1f, -106, 104, 125);
+                t.enableAutoSizing = true;
+                t.fontSizeMin = 47;
+                t.fontSizeMax = 76;
                 var fl = UIKit.Img(p.Card, "flourish", Color.white, "flourish");
-                UIKit.Place(fl.rectTransform, new Vector2(0.5f, 1f), new Vector2(0, -172), new Vector2(420, 40));
+                UIKit.Place(fl.rectTransform, new Vector2(0.5f, 1f), new Vector2(0, -173), new Vector2(320, 35));
                 UIKit.Stretch(p.Content, 60, 60, 210, 60);
             }
             p.group.alpha = 0f;

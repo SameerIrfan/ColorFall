@@ -13,13 +13,14 @@ using UnityEngine.UI;
 
 namespace Colorfall.Menu
 {
-    /// <summary>Main menu (GDD 7.1) with a living diorama behind it, and the level map (GDD 7.2).</summary>
+    /// <summary>Main menu (GDD 7.1) with an illustrated diorama, and the level map (GDD 7.2).</summary>
     public sealed class MenuController : MonoBehaviour
     {
         App app;
         Canvas canvas;
         RectTransform safe;
         RectTransform home, map;
+        bool illustratedHome;
         CameraRig rig;
         BoardView view;
         LiquidAnimator anim;
@@ -52,7 +53,7 @@ S1 I1 M0 I1 S2
             app = App.Ensure();
             canvas = UIKit.CreateCanvas("MenuUI", 10, transform);
             safe = UIKit.SafeArea(canvas.transform);
-            BuildShowcase();
+            BuildHomeBackdrop();
             BuildHome();
             if (app.PendingMenuScreen == "map") ShowMap(false);
             app.PendingMenuScreen = "";
@@ -60,6 +61,13 @@ S1 I1 M0 I1 S2
             app.Economy.Changed += RefreshCurrency;
             app.Games.Changed += RefreshGames;
             app.Games.Synced += OnCloudSynced;
+            app.Rewards.Changed += RefreshRewardsDot;
+            // The daily bonus greets the player once per session when it's ready to collect.
+            if (!app.DailyPopupShownThisSession && app.Rewards.CanClaimDaily && map == null && !CaptureDirector.Active)
+            {
+                app.DailyPopupShownThisSession = true;
+                Tween.Delayed(0.9f, () => { if (this != null && (map == null || !map.gameObject.activeSelf)) DailyBonusPopup.Show(canvas.transform, RefreshRewardsDot); });
+            }
         }
 
         void OnDestroy()
@@ -68,6 +76,7 @@ S1 I1 M0 I1 S2
             app.Economy.Changed -= RefreshCurrency;
             app.Games.Changed -= RefreshGames;
             app.Games.Synced -= OnCloudSynced;
+            app.Rewards.Changed -= RefreshRewardsDot;
         }
 
         /// <summary>Cloud progress was merged in: rebuild whatever is on screen so stars and unlocks are current.</summary>
@@ -149,6 +158,36 @@ S1 I1 M0 I1 S2
 
         // ---------------------------------------------------------------- home
 
+        void BuildHomeBackdrop()
+        {
+            illustratedHome = UIKit.S("illustration_home") != null;
+            if (!illustratedHome)
+            {
+                BuildShowcase();
+                return;
+            }
+
+            // Leave the background camera free of 3D content while the illustrated home is active.
+            if (Camera.main == null)
+            {
+                var cameraObject = new GameObject("Menu backdrop camera");
+                cameraObject.transform.SetParent(transform, false);
+                var backdropCamera = cameraObject.AddComponent<Camera>();
+                backdropCamera.clearFlags = CameraClearFlags.SolidColor;
+                backdropCamera.backgroundColor = Palette.DeepTeal;
+                backdropCamera.cullingMask = 0;
+            }
+            var background = UIKit.Img(canvas.transform, null, Palette.DeepTeal, "Home backdrop");
+            background.transform.SetAsFirstSibling();
+            UIKit.Stretch(background.rectTransform);
+            var scene = UIKit.Img(background.transform, "illustration_home", Color.white, "Glass Garden illustration");
+            var rect = scene.rectTransform;
+            rect.anchorMin = new Vector2(0.012f, 0.24f);
+            rect.anchorMax = new Vector2(0.988f, 0.76f);
+            rect.offsetMin = rect.offsetMax = Vector2.zero;
+            Wobble.Add(scene.gameObject, Wobble.Kind.Bob, 8f, 1.4f);
+        }
+
         void BuildHome()
         {
             home = UIKit.Rect(safe, "Home");
@@ -162,22 +201,26 @@ S1 I1 M0 I1 S2
             hintLabel = hints.label;
 
             var logo = UIKit.Img(home, "logo", Color.white, "Logo");
-            UIKit.Place(logo.rectTransform, new Vector2(0.5f, 1), new Vector2(0, -300), new Vector2(900, 270));
+            UIKit.HBand(logo.rectTransform, 1f, -251, 244, 68);
             Wobble.Add(logo.gameObject, Wobble.Kind.Bob, 6f, 1.3f);
-            var tag = UIKit.Text(home, "The Art of Flow", 52, Palette.InkSoft, UIKit.FontTitle);
-            UIKit.Place(tag.rectTransform, new Vector2(0.5f, 1), new Vector2(0, -470), new Vector2(900, 80));
+            var tag = UIKit.Text(home, "The Art of Flow", 46, illustratedHome ? Palette.LightMint : Palette.InkSoft, UIKit.FontTitle);
+            UIKit.HBand(tag.rectTransform, 1f, -385, 64, 42);
 
             var next = app.Progress.NextToPlay();
             int n = next != null ? next.GlobalNumber : 1;
             var play = UIKit.Button(home, "Play", BtnStyle.Primary, () => { if (next != null) app.OpenLevel(next.GlobalNumber); }, "play", 76);
-            UIKit.Place((RectTransform)play.transform, new Vector2(0.5f, 0), new Vector2(0, 430), new Vector2(560, 200));
+            UIKit.HBand((RectTransform)play.transform, 0f, 348, 159, 220);
             play.Sound = "ui_play";
-            var lvl = UIKit.Text(home, "Level " + n + (next != null ? "  ·  " + next.displayName : ""), 40, Palette.Ink, UIKit.FontHeavy);
-            UIKit.Place(lvl.rectTransform, new Vector2(0.5f, 0), new Vector2(0, 300), new Vector2(900, 60));
+            var lvl = UIKit.Text(home, "Level " + n + (next != null ? "  ·  " + next.displayName : ""), 40,
+                illustratedHome ? Palette.LightMint : Palette.Ink, UIKit.FontHeavy);
+            UIKit.HBand(lvl.rectTransform, 0f, 236, 60, 45);
+            lvl.enableAutoSizing = true;
+            lvl.fontSizeMin = 28;
+            lvl.fontSizeMax = 40;
             Wobble.Add(play.gameObject, Wobble.Kind.Pulse, 0.025f, 3f);
 
             var row = UIKit.Rect(home, "Row");
-            UIKit.Place(row, new Vector2(0.5f, 0), new Vector2(0, 140), new Vector2(720, 160));
+            UIKit.Place(row, new Vector2(0.5f, 0), new Vector2(0, 120), new Vector2(860, 144));
             // Google Play Games account button (top centre)
             gamesBtn = UIKit.IconButton(home, "games", BtnStyle.Secondary, GamesPressed, 110);
             UIKit.Place((RectTransform)gamesBtn.transform, new Vector2(0.5f, 1), new Vector2(0, -70), new Vector2(110, 110));
@@ -185,15 +228,22 @@ S1 I1 M0 I1 S2
             UIKit.Place(gamesDot.rectTransform, new Vector2(0.84f, 0.84f), Vector2.zero, new Vector2(30, 30));
             RefreshGames();
 
-            var levels = UIKit.IconButton(row, "levels", BtnStyle.Secondary, () => ShowMap(true), 150);
-            UIKit.Place((RectTransform)levels.transform, new Vector2(0.5f, 0.5f), new Vector2(-240, 0), new Vector2(150, 150));
-            var store = UIKit.IconButton(row, "store", BtnStyle.Brass, () => StorePopup.Show(canvas.transform), 150);
-            UIKit.Place((RectTransform)store.transform, new Vector2(0.5f, 0.5f), new Vector2(0, 0), new Vector2(150, 150));
-            var settings = UIKit.IconButton(row, "settings", BtnStyle.Secondary, () => SettingsPopup.Show(canvas.transform), 150);
-            UIKit.Place((RectTransform)settings.transform, new Vector2(0.5f, 0.5f), new Vector2(240, 0), new Vector2(150, 150));
-            Caption(row, "Levels", -240);
-            Caption(row, "Store", 0);
-            Caption(row, "Settings", 240);
+            var levels = UIKit.IconButton(row, "levels", BtnStyle.Secondary, () => ShowMap(true), 140);
+            UIKit.Place((RectTransform)levels.transform, new Vector2(0.5f, 0.5f), new Vector2(-279, 0), new Vector2(140, 140));
+            var rewards = UIKit.IconButton(row, "gift", BtnStyle.Primary, () => RewardsPopup.Show(canvas.transform), 140);
+            UIKit.Place((RectTransform)rewards.transform, new Vector2(0.5f, 0.5f), new Vector2(-93, 0), new Vector2(140, 140));
+            rewardsDot = UIKit.Img(rewards.transform, "circle", Palette.Danger, "dot");
+            UIKit.Place(rewardsDot.rectTransform, new Vector2(0.86f, 0.86f), Vector2.zero, new Vector2(36, 36));
+            Wobble.Add(rewardsDot.gameObject, Wobble.Kind.Pulse, 0.12f, 3f);
+            RefreshRewardsDot();
+            var store = UIKit.IconButton(row, "store", BtnStyle.Brass, () => StorePopup.Show(canvas.transform), 140);
+            UIKit.Place((RectTransform)store.transform, new Vector2(0.5f, 0.5f), new Vector2(93, 0), new Vector2(140, 140));
+            var settings = UIKit.IconButton(row, "settings", BtnStyle.Secondary, () => SettingsPopup.Show(canvas.transform), 140);
+            UIKit.Place((RectTransform)settings.transform, new Vector2(0.5f, 0.5f), new Vector2(279, 0), new Vector2(140, 140));
+            Caption(row, "Levels", -279, illustratedHome);
+            Caption(row, "Rewards", -93, illustratedHome);
+            Caption(row, "Store", 93, illustratedHome);
+            Caption(row, "Settings", 279, illustratedHome);
             // Daily Challenge is feature-flagged off for the MVP (workflow D8)
         }
 
@@ -214,10 +264,21 @@ S1 I1 M0 I1 S2
             games.SignIn(ok => app.Overlay.Toast(ok ? "Signed in as " + games.PlayerName : "Couldn't sign in to Google Play Games"));
         }
 
-        static void Caption(RectTransform row, string text, float x)
+        Image rewardsDot;
+
+        void RefreshRewardsDot()
         {
-            var t = UIKit.Text(row, text, 30, Palette.Ink, UIKit.FontHeavy);
-            UIKit.Place(t.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(x, -100), new Vector2(220, 44));
+            if (this == null || rewardsDot == null) return;
+            rewardsDot.gameObject.SetActive(app.Rewards.AnythingToClaim);
+        }
+
+        static void Caption(RectTransform row, string text, float x, bool onDark)
+        {
+            var t = UIKit.Text(row, text, 34, onDark ? Palette.Paper : Palette.Ink, UIKit.FontHeavy);
+            UIKit.Place(t.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(x, -88), new Vector2(186, 44));
+            t.enableAutoSizing = true;
+            t.fontSizeMin = 24;
+            t.fontSizeMax = 34;
         }
 
         void RefreshCurrency()
@@ -267,8 +328,10 @@ S1 I1 M0 I1 S2
             var w = LevelLibrary.World(world);
             var root = UIKit.Rect(canvas.transform, "Map");
             UIKit.Stretch(root);
-            var veil = UIKit.Img(root, null, new Color(0.98f, 0.96f, 0.92f, 0.97f), "Veil", true);
-            UIKit.Stretch(veil.rectTransform);
+            var backdrop = UIKit.Img(root, "map_backdrop", Color.white, "Map backdrop", true);
+            backdrop.preserveAspect = false;
+            if (backdrop.sprite == null) backdrop.color = Palette.DeepTeal;
+            UIKit.Stretch(backdrop.rectTransform);
             var area = UIKit.Rect(root, "Safe");
             area.gameObject.AddComponent<SafeAreaFitter>();
 
@@ -276,7 +339,7 @@ S1 I1 M0 I1 S2
             UIKit.HBand(header, 1f, 0, 220, 0, 1f);
             var back = UIKit.IconButton(header, "back", BtnStyle.Secondary, ShowHome, 128);
             UIKit.Place((RectTransform)back.transform, new Vector2(0, 1), new Vector2(100, -100), new Vector2(128, 128));
-            var title = UIKit.Title(header, "Levels", 80);
+            var title = UIKit.Title(header, "Levels", 80, Palette.Paper);
             UIKit.Place(title.rectTransform, new Vector2(0.5f, 1), new Vector2(0, -100), new Vector2(600, 110));
             var stars = UIKit.CurrencyPill(header, "icon_star", app.Progress.TotalStars + "/" + LevelLibrary.Count * 3);
             ((Image)stars.root.Find("icon").GetComponent<Image>()).color = Palette.Yellow;
@@ -288,13 +351,23 @@ S1 I1 M0 I1 S2
 
             // world card with arrows to the neighbouring worlds
             bool unlocked = app.Progress.WorldUnlocked(world);
-            var card = UIKit.Panel(area, "World" + world);
-            UIKit.HBand(card, 1f, -230, 270, 40, 1f);
-            var wt = UIKit.Title(card, w.Name, 60);
-            UIKit.HBand(wt.rectTransform, 1f, -66, 86, 130);
+            var card = UIKit.Rect(area, "World" + world);
+            UIKit.HBand(card, 1f, -189, 344, 40, 1f);
+            var art = UIKit.Img(card, "illustration_world_" + world, Color.white, "World illustration");
+            art.preserveAspect = false;
+            if (art.sprite == null) art.color = Palette.DeepTeal;
+            UIKit.Stretch(art.rectTransform);
+            var copy = UIKit.Rect(card, "World details");
+            copy.anchorMin = new Vector2(0.15f, 0);
+            copy.anchorMax = new Vector2(0.59f, 1);
+            copy.offsetMin = copy.offsetMax = Vector2.zero;
+            var wt = UIKit.Title(copy, w.Name, 56, Palette.Paper);
+            wt.alignment = TextAlignmentOptions.MidlineLeft;
+            UIKit.HBand(wt.rectTransform, 1f, -92, 120);
             wt.enableAutoSizing = true;
-            wt.fontSizeMin = 40;
-            wt.fontSizeMax = 60;
+            wt.fontSizeMin = 30;
+            wt.fontSizeMax = 56;
+            wt.textWrappingMode = TMPro.TextWrappingModes.NoWrap;
             string sub;
             if (unlocked) sub = w.Subtitle;
             else
@@ -306,14 +379,15 @@ S1 I1 M0 I1 S2
                     ? "Complete " + need + " levels in " + prev.Name + " to unlock (" + done + "/" + need + ")"
                     : "Unlock " + prev.Name + " first";
             }
-            var ws = UIKit.Text(card, sub, 32, Palette.InkSoft);
-            UIKit.HBand(ws.rectTransform, 1f, -138, 56, 130);
+            var ws = UIKit.Text(copy, sub, 32, Palette.Paper, UIKit.FontUI, TextAlignmentOptions.MidlineLeft);
+            UIKit.HBand(ws.rectTransform, 1f, -188, 90);
             ws.enableAutoSizing = true;
             ws.fontSizeMin = 22;
             ws.fontSizeMax = 32;
             int count = LevelLibrary.CountInWorld(world);
-            var wst = UIKit.Text(card, app.Progress.StarsInWorld(world) + " / " + count * 3 + " stars  ·  " + app.Progress.CompletedInWorld(world) + " / " + count + " restored", 32, Palette.Brass, UIKit.FontHeavy);
-            UIKit.HBand(wst.rectTransform, 1f, -204, 50, 130);
+            var wst = UIKit.Text(copy, app.Progress.StarsInWorld(world) + " / " + count * 3 + " stars  ·  " + app.Progress.CompletedInWorld(world) + " / " + count + " restored",
+                29, Palette.BrassLight, UIKit.FontHeavy, TextAlignmentOptions.MidlineLeft);
+            UIKit.HBand(wst.rectTransform, 1f, -269, 64);
             wst.enableAutoSizing = true;
             wst.fontSizeMin = 22;
             wst.fontSizeMax = 32;
@@ -329,7 +403,7 @@ S1 I1 M0 I1 S2
             }
 
             var scrollRoot = UIKit.Rect(area, "Scroll");
-            UIKit.Stretch(scrollRoot, 0, 0, 520, 0);
+            UIKit.Stretch(scrollRoot, 0, 0, 565, 0);
             var scroll = scrollRoot.gameObject.AddComponent<ScrollRect>();
             scroll.horizontal = false;
             scroll.decelerationRate = 0.12f;
@@ -354,7 +428,7 @@ S1 I1 M0 I1 S2
                 if (row % 2 == 1) col = cols - 1 - col;
                 pts.Add(new Vector2((col - (cols - 1) * 0.5f) * colW, -110 - row * rowH));
             }
-            var dot = new Color(0.71f, 0.54f, 0.31f, 0.45f);
+            var dot = Palette.LightMint.WithAlpha(0.68f);
             for (int i = 0; i < pts.Count - 1; i++)
                 for (int k = 1; k < 3; k++)
                 {
@@ -392,16 +466,17 @@ S1 I1 M0 I1 S2
                 UIKit.Stretch(glow.rectTransform, -70, -70, -70, -70);
                 Wobble.Add(glow.gameObject, Wobble.Kind.Glow, 0.3f, 3f);
             }
-            var bg = UIKit.Img(rt, "node", unlocked ? Color.white : new Color(0.8f, 0.78f, 0.75f), "bg", true);
+            string style = current ? "node_current" : stars > 0 ? "node_done" : unlocked ? "node" : "node_locked";
+            var bg = UIKit.Img(rt, style, Color.white, "bg", true);
             UIKit.Stretch(bg.rectTransform);
             if (unlocked)
             {
                 var num = UIKit.Text(rt, l.GlobalNumber.ToString(), 62, Palette.Ink, UIKit.FontTitle);
-                UIKit.Stretch(num.rectTransform, 0, 0, 0, 8);
+                UIKit.Stretch(num.rectTransform, 0, 0, 0, 30);
                 for (int s = 0; s < 3; s++)
                 {
-                    var st = UIKit.Img(rt, "icon_star", s < stars ? Palette.Yellow : new Color(0.75f, 0.72f, 0.68f, 0.9f), "star");
-                    UIKit.Place(st.rectTransform, new Vector2(0.5f, 0), new Vector2((s - 1) * 48, s == 1 ? -16 : -6), new Vector2(50, 50));
+                    var st = UIKit.Img(rt, s < stars ? "reward_star" : "reward_empty", Color.white, "star");
+                    UIKit.Place(st.rectTransform, new Vector2(0.5f, 0), new Vector2((s - 1) * 39, s == 1 ? 34 : 43), new Vector2(42, 42));
                 }
                 var btn = rt.gameObject.AddComponent<CFButton>();
                 btn.Visual = rt;

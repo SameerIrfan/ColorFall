@@ -158,7 +158,7 @@ namespace Colorfall.UI
         public static RectTransform Panel(Transform parent, string name = "Panel", bool inlay = true)
         {
             var root = Rect(parent, name);
-            var sh = Img(root, "shadow", new Color(0.18f, 0.14f, 0.1f, 0.38f), "shadow");
+            var sh = Img(root, "shadow", Palette.DeepTeal.WithAlpha(0.48f), "shadow");
             Stretch(sh.rectTransform, -46, -46, -40, -62);
             var body = Img(root, inlay ? "panel" : "card", Color.white, "body", true);
             Stretch(body.rectTransform);
@@ -169,16 +169,16 @@ namespace Colorfall.UI
         {
             switch (s)
             {
-                case BtnStyle.Primary: return Palette.Cyan;
+                case BtnStyle.Primary: return Palette.ActionMint;
                 case BtnStyle.Brass: return Palette.BrassLight;
-                case BtnStyle.Danger: return Palette.Red;
-                case BtnStyle.Success: return Palette.Green;
+                case BtnStyle.Danger: return Palette.ActionPeach;
+                case BtnStyle.Success: return Palette.ActionLime;
                 case BtnStyle.Ghost: return new Color(1, 1, 1, 0.0f);
                 default: return Palette.Paper;
             }
         }
 
-        static Color StyleText(BtnStyle s) => s == BtnStyle.Secondary || s == BtnStyle.Ghost ? Palette.Ink : Color.white;
+        static Color RimColor(BtnStyle s) => s == BtnStyle.Secondary ? Palette.PaleRim : Palette.ActionRim;
 
         /// <summary>Pill button: brass rim, tinted glossy body, label and optional icon.</summary>
         public static CFButton Button(Transform parent, string label, BtnStyle style, Action onClick, string icon = null, float fontSize = 52f)
@@ -189,9 +189,9 @@ namespace Colorfall.UI
             Stretch(visual);
             if (style != BtnStyle.Ghost)
             {
-                var sh = Img(visual, "pill_rim", new Color(0.2f, 0.15f, 0.1f, 0.25f), "drop");
+                var sh = Img(visual, "pill_rim", Palette.DeepTeal.WithAlpha(0.28f), "drop");
                 Stretch(sh.rectTransform, 0, 0, 10, -10);
-                Stretch(Img(visual, "pill_rim", style == BtnStyle.Secondary ? Palette.BrassLight : Palette.Brass, "rim").rectTransform);
+                Stretch(Img(visual, "pill_rim", RimColor(style), "rim").rectTransform);
                 var body = Img(visual, "pill_body", StyleColor(style), "body", true);
                 Stretch(body.rectTransform);
                 btn.Body = body;
@@ -208,27 +208,24 @@ namespace Colorfall.UI
             var hl = row.gameObject.AddComponent<HorizontalLayoutGroup>();
             hl.childAlignment = TextAnchor.MiddleCenter;
             hl.spacing = 16;
-            hl.childControlWidth = false;
+            hl.childControlWidth = true;
             hl.childControlHeight = false;
             hl.childForceExpandWidth = false;
             hl.childForceExpandHeight = false;
             if (!string.IsNullOrEmpty(icon))
             {
-                var ic = Img(row, "icon_" + icon, StyleText(style), "icon");
+                var ic = Img(row, "icon_" + icon, Palette.Ink, "icon");
                 ic.rectTransform.sizeDelta = new Vector2(fontSize * 1.1f, fontSize * 1.1f);
+                var le = ic.gameObject.AddComponent<LayoutElement>();
+                le.preferredWidth = le.minWidth = fontSize * 1.1f;
                 btn.Icon = ic;
             }
             if (!string.IsNullOrEmpty(label))
             {
-                var t = Text(row, label, fontSize, StyleText(style), FontHeavy);
+                var t = Text(row, label, fontSize, Palette.Ink, FontHeavy);
                 t.textWrappingMode = TextWrappingModes.NoWrap;
                 var fitter = t.gameObject.AddComponent<ContentSizeFitter>();
-                fitter.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
                 fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
-                if (style != BtnStyle.Secondary && style != BtnStyle.Ghost)
-                {
-                    t.fontSharedMaterial = OutlinedMaterial(FontHeavy);
-                }
                 btn.Label = t;
             }
             btn.OnClick = onClick;
@@ -244,14 +241,14 @@ namespace Colorfall.UI
             var btn = root.gameObject.AddComponent<CFButton>();
             var visual = Rect(root, "visual");
             Stretch(visual);
-            var sh = Img(visual, "circle_rim", new Color(0.2f, 0.15f, 0.1f, 0.25f), "drop");
+            var sh = Img(visual, "circle_rim", Palette.DeepTeal.WithAlpha(0.28f), "drop");
             Stretch(sh.rectTransform, 0, 0, 8, -8);
-            Stretch(Img(visual, "circle_rim", style == BtnStyle.Secondary ? Palette.BrassLight : Palette.Brass, "rim").rectTransform);
+            Stretch(Img(visual, "circle_rim", RimColor(style), "rim").rectTransform);
             var body = Img(visual, "circle_body", StyleColor(style), "body", true);
             Stretch(body.rectTransform);
             btn.Body = body;
             Stretch(Img(visual, "circle_gloss", new Color(1, 1, 1, 0.85f), "gloss").rectTransform);
-            var ic = Img(visual, "icon_" + icon, StyleText(style), "icon");
+            var ic = Img(visual, "icon_" + icon, Palette.Ink, "icon");
             Stretch(ic.rectTransform, size * 0.24f, size * 0.24f, size * 0.24f, size * 0.24f);
             btn.Icon = ic;
             btn.OnClick = onClick;
@@ -288,7 +285,7 @@ namespace Colorfall.UI
 
         public static Image Dim(Transform parent, float alpha = 0.55f)
         {
-            var img = Img(parent, null, new Color(0.13f, 0.14f, 0.2f, alpha), "Dim", true);
+            var img = Img(parent, null, Palette.DeepTeal.WithAlpha(alpha), "Dim", true);
             Stretch(img.rectTransform);
             return img;
         }
@@ -298,11 +295,16 @@ namespace Colorfall.UI
         {
             var root = Rect(parent, "Currency");
             root.sizeDelta = new Vector2(260, 92);
-            Stretch(Img(root, "pill_rim", new Color(1, 1, 1, 0.85f), "bg").rectTransform);
+            Stretch(Img(root, "pill_rim", Palette.PaleRim, "rim").rectTransform);
+            Stretch(Img(root, "pill_body", Palette.Paper, "bg").rectTransform);
             var ic = Img(root, sprite, Color.white, "icon");
             Place(ic.rectTransform, new Vector2(0, 0.5f), new Vector2(46, 2), new Vector2(84, 84));
             var t = Text(root, text, 46, Palette.Ink, FontHeavy, TextAlignmentOptions.MidlineRight);
             Stretch(t.rectTransform, 90, 30, 0, 0);
+            t.textWrappingMode = TextWrappingModes.NoWrap;
+            t.enableAutoSizing = true;
+            t.fontSizeMin = 24;
+            t.fontSizeMax = 46;
             return (root, t);
         }
     }

@@ -34,11 +34,20 @@ namespace Colorfall.Visual
         public static readonly Color Slate = Hex("#6E6A86");
 
         // UI
-        public static readonly Color Ink = Hex("#2F3648");
-        public static readonly Color InkSoft = Hex("#5A6275");
-        public static readonly Color Paper = Hex("#FBF8F2");
+        public static readonly Color Ink = Hex("#123E40");
+        public static readonly Color InkSoft = Hex("#49645F");
+        public static readonly Color Paper = Hex("#FFFCF0");
         public static readonly Color Danger = Hex("#D8574B");
-        public static readonly Color Success = Hex("#4FB37A");
+        public static readonly Color Success = Hex("#387A56");
+        public static readonly Color DeepTeal = Hex("#07383D");
+        public static readonly Color LightMint = Hex("#BEEAD9");
+        public static readonly Color PaleRim = Hex("#A7C9B8");
+        public static readonly Color ActionMint = Hex("#92E9CC");
+        public static readonly Color ActionPeach = Hex("#F6A48F");
+        public static readonly Color ActionLime = Hex("#C4E6A0");
+        public static readonly Color ActionBlue = Hex("#AFD3FA");
+        public static readonly Color ActionRim = Hex("#428A80");
+        public static readonly Color BrassInk = Hex("#805127");
 
         public static Color Liquid(LiquidColor c)
         {

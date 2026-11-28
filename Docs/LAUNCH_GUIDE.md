@@ -79,6 +79,14 @@ of the website you list as your developer website. A free GitHub Pages "user sit
 | `Rewarded_FreeCoins` | **Rewarded** | same |
 | `Interstitial_LevelBreak` | **Interstitial** | defaults (both image and video allowed) |
 
+Optional (recommended for clearer reporting; if you skip them, these placements reuse the units above):
+
+| Ad unit name | Format | Used for |
+|---|---|---|
+| `Rewarded_DailyDouble` | **Rewarded** | Doubling the daily bonus |
+| `Rewarded_Spin` | **Rewarded** | Extra lucky spins (3 per day) |
+| `Rewarded_FreeHint` | **Rewarded** | Free hint in Rewards / Store (3 per day) |
+
 Each gives an **ad unit ID** like `ca-app-pub-1234567890123456/1234567890` (with a **/**).
 
 ### 4.3 Consent messages (required for Europe/UK and US states)
@@ -99,7 +107,7 @@ The game already shows Google's consent form (UMP) on first launch where it's re
 AdMob → **Apps → View all apps → app-ads.txt** (or the app's settings) shows your exact line. Put it in the website's
 `app-ads.txt` (section 3). AdMob verifies it **after** the app is live on Play and linked (section 9).
 
-**→ send to Claude:** the **App ID** and the **five ad unit IDs**. They aren't secret.
+**→ send to Claude:** the **App ID** and the **ad unit IDs** (five, or eight with the optional ones). They aren't secret.
 
 ---
 
@@ -113,10 +121,13 @@ AdMob → **Apps → View all apps → app-ads.txt** (or the app's settings) sho
    Development builds always keep Google's test ads.
 
 How ads behave in the game:
-- **Rewarded videos:** free hints (up to 3 per level), extra hints, ×2 coins after a win, and +25 free coins in the
-  Store (5 per day). The reward is given only after the video is watched.
+- **Rewarded videos:** free hints in a level (up to 3 per level), extra hints, ×2 coins after a win, +25 free coins
+  (5 per day), a free hint (3 per day), doubling the daily bonus (once a day) and extra lucky spins (3 per day). The
+  reward is given only after the video is watched.
+- **Free rewards:** a 7-day daily bonus calendar and one free lucky spin every day (Rewards button on the home screen).
 - **Interstitials:** only between levels, never before 6 completed levels, at most every 4 levels and 3 minutes,
-  never right after a rewarded video, never during a puzzle. **Remove Ads** (or the Starter Pack) turns them off.
+  never right after a rewarded video, never during a puzzle. **Remove Ads**, the Starter Pack or an active
+  **Flow Pass** turns them off.
 
 ---
 
@@ -192,14 +203,16 @@ Create these exactly (the IDs must match the code), set prices, **Activate** eac
 
 | Product ID | Name | Price (suggested) |
 |---|---|---|
+| `flow_pass` | Flow Pass (30 days: 500 coins now, 100 coins + 1 hint daily, no ads between levels, +1 daily spin) | $4.99 |
 | `starter_pack` | Starter Pack (no ads + 1,000 coins + 10 hints) | $4.99 |
 | `remove_ads` | Remove Ads | $2.99 |
 | `coins_small` | Pouch of Coins (500) | $0.99 |
 | `coins_medium` | Chest of Coins (1,800) | $2.99 |
 | `coins_large` | Vault of Coins (5,000) | $6.99 |
 
-All five are **one-time products**. `coins_*` are consumed by the game; `starter_pack` and `remove_ads` are kept
-forever (restorable).
+All six are **one-time products**. `coins_*` and `flow_pass` are consumed by the game (the pass can be bought again to
+add 30 more days); `starter_pack` and `remove_ads` are kept forever (restorable). The Flow Pass is deliberately **not a
+subscription**: no auto-renewal, cancellation flow or subscription policy to manage.
 
 ### 7.2 License testing (free test purchases)
 **Setup → License testing**: add your Gmail(s), response **RESPOND_NORMALLY**. On your phone (installed from the

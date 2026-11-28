@@ -14,9 +14,10 @@ namespace Colorfall.Services
     public sealed class AdMobAdService : IAdService
     {
         readonly AdsConfig cfg;
-        readonly Dictionary<AdPlacement, RewardedAd> rewarded = new Dictionary<AdPlacement, RewardedAd>();
-        readonly Dictionary<AdPlacement, float> retryDelay = new Dictionary<AdPlacement, float>();
-        readonly HashSet<AdPlacement> loading = new HashSet<AdPlacement>();
+        // One loaded video per ad unit: placements that share a unit (see AdsConfig.UnitId) share the video.
+        readonly Dictionary<string, RewardedAd> rewarded = new Dictionary<string, RewardedAd>();
+        readonly Dictionary<string, float> retryDelay = new Dictionary<string, float>();
+        readonly HashSet<string> loading = new HashSet<string>();
         InterstitialAd interstitial;
         bool interstitialLoading;
         float interstitialRetry = 2f;
@@ -26,6 +27,7 @@ namespace Colorfall.Services
         static readonly AdPlacement[] RewardedPlacements =
         {
             AdPlacement.RewardedHint, AdPlacement.RewardedExtraHint, AdPlacement.RewardedDoubleCoins, AdPlacement.RewardedFreeCoins,
+            AdPlacement.RewardedDailyDouble, AdPlacement.RewardedSpin, AdPlacement.RewardedFreeHint,
         };
 
         public event Action AvailabilityChanged;
@@ -83,18 +85,20 @@ namespace Colorfall.Services
             initialized = true;
             MobileAds.Initialize(status =>
             {
-                foreach (var p in RewardedPlacements) LoadRewarded(p);
+                var units = new HashSet<string>();
+                foreach (var p in RewardedPlacements) units.Add(cfg.UnitId(p));
+                foreach (var u in units) LoadRewarded(u);
                 LoadInterstitial();
             });
         }
 
         // ---------------------------------------------------------------- rewarded
 
-        void LoadRewarded(AdPlacement p)
+        void LoadRewarded(string p)
         {
-            if (!initialized || loading.Contains(p)) return;
+            if (!initialized || string.IsNullOrEmpty(p) || loading.Contains(p)) return;
             loading.Add(p);
-            RewardedAd.Load(cfg.UnitId(p), new AdRequest(), (ad, error) =>
+            RewardedAd.Load(p, new AdRequest(), (ad, error) =>
             {
                 loading.Remove(p);
                 if (error != null || ad == null)
@@ -112,7 +116,7 @@ namespace Colorfall.Services
         }
 
         public bool IsRewardedReady(AdPlacement p) =>
-            !showing && rewarded.TryGetValue(p, out var ad) && ad != null && ad.CanShowAd();
+            !showing && rewarded.TryGetValue(cfg.UnitId(p), out var ad) && ad != null && ad.CanShowAd();
 
         public void ShowRewarded(AdPlacement p, Action onRewarded, Action onClosed)
         {
@@ -122,8 +126,9 @@ namespace Colorfall.Services
                 onClosed?.Invoke();
                 return;
             }
-            var ad = rewarded[p];
-            rewarded.Remove(p);
+            var unit = cfg.UnitId(p);
+            var ad = rewarded[unit];
+            rewarded.Remove(unit);
             showing = true;
             bool earned = false, closed = false, granted = false, finished = false;
             Shell.App.I?.Audio.PauseAll(true);
@@ -150,7 +155,7 @@ namespace Colorfall.Services
                 ad.Destroy();
                 TryGrant();
                 if (granted) Finish(); else Tween.Delayed(0.6f, Finish);
-                LoadRewarded(p);
+                LoadRewarded(unit);
                 AvailabilityChanged?.Invoke();
             };
             ad.OnAdFullScreenContentFailed += err =>
@@ -160,7 +165,7 @@ namespace Colorfall.Services
                 ad.Destroy();
                 finished = true;
                 onClosed?.Invoke();
-                LoadRewarded(p);
+                LoadRewarded(unit);
                 AvailabilityChanged?.Invoke();
             };
             ad.Show(reward =>

@@ -1,5 +1,6 @@
 using System;
 using Colorfall.Core;
+using Colorfall.Levels;
 using Colorfall.Services;
 using Colorfall.Shell;
 using Colorfall.Visual;
@@ -53,12 +54,12 @@ namespace Colorfall.UI
 
     public sealed class ConfirmPopup : Popup
     {
-        public static void Show(Transform canvas, string title, string body, string yes, Action onYes, string no = "Cancel")
+        public static void Show(Transform canvas, string title, string body, string yes, Action onYes, string no = "Cancel", BtnStyle yesStyle = BtnStyle.Primary)
         {
             var p = Open<ConfirmPopup>(canvas, new Vector2(900, 700), title);
             Layout.Column(p.Content);
             Layout.Para(p.Content, body, 42, 160);
-            Layout.Sized(UIKit.Button(p.Content, yes, BtnStyle.Primary, () => { p.Close(); onYes?.Invoke(); }), 150);
+            Layout.Sized(UIKit.Button(p.Content, yes, yesStyle, () => { p.Close(); onYes?.Invoke(); }), 150);
             Layout.Sized(UIKit.Button(p.Content, no, BtnStyle.Secondary, p.Close), 130);
         }
     }
@@ -97,17 +98,19 @@ namespace Colorfall.UI
             var sub = UIKit.Text(p.Card, levelName, 42, Palette.InkSoft);
             UIKit.HBand(sub.rectTransform, 1f, -186, 60, 40);
 
-            // stars
+            // Glazed reward stars with a soft halo behind the earned centre.
+            var glow = UIKit.Img(p.Card, "glow", Palette.Yellow.WithAlpha(0.52f), "Reward glow");
+            UIKit.Place(glow.rectTransform, new Vector2(0.5f, 1), new Vector2(0, -331), new Vector2(560, 320));
             for (int i = 0; i < 3; i++)
             {
-                var slot = UIKit.Img(p.Card, "icon_star", new Color(0.82f, 0.8f, 0.76f), "starbg" + i);
+                var slot = UIKit.Img(p.Card, "reward_empty", Color.white, "starbg" + i);
                 float x = (i - 1) * 210f;
                 float y = i == 1 ? -330 : -360;
                 float s = i == 1 ? 190 : 160;
                 UIKit.Place(slot.rectTransform, new Vector2(0.5f, 1), new Vector2(x, y), new Vector2(s, s));
                 if (i < stars)
                 {
-                    var star = UIKit.Img(p.Card, "icon_star", Palette.Yellow, "star" + i);
+                    var star = UIKit.Img(p.Card, "reward_star", Color.white, "star" + i);
                     UIKit.Place(star.rectTransform, new Vector2(0.5f, 1), new Vector2(x, y), new Vector2(s, s));
                     star.transform.localScale = Vector3.zero;
                     int idx = i;
@@ -120,7 +123,7 @@ namespace Colorfall.UI
             var d = UIKit.Text(p.Card, detail, 36, Palette.InkSoft);
             UIKit.HBand(d.rectTransform, 1f, -500, 56, 40);
             string tipText = stars == 3 ? "Perfect flow!" : stars == 2 ? "Spill nothing for the third star." : "Finish within par for more stars.";
-            var tip = UIKit.Text(p.Card, tipText, 34, Palette.Brass, UIKit.FontHeavy);
+            var tip = UIKit.Text(p.Card, tipText, 34, Palette.BrassInk, UIKit.FontHeavy);
             UIKit.HBand(tip.rectTransform, 1f, -556, 50, 40);
 
             // coins
@@ -185,9 +188,9 @@ namespace Colorfall.UI
 
         public static FailPopup Show(Transform canvas, FailReason reason, Action retry, Action hint, string hintLabel)
         {
-            var p = Open<FailPopup>(canvas, new Vector2(900, 900), "Not quite…");
+            var p = Open<FailPopup>(canvas, new Vector2(900, 900), "Try another route");
             Layout.Column(p.Content, 26);
-            var icon = UIKit.Img(p.Content, "icon_drop", Palette.Red, "icon");
+            var icon = UIKit.Img(p.Content, "retry_drop", Color.white, "icon");
             Layout.Sized(icon, 110);
             icon.preserveAspect = true;
             Layout.Para(p.Content, Message(reason), 40, 170, Palette.Ink);
@@ -356,11 +359,13 @@ namespace Colorfall.UI
     {
         public static void Show(Transform canvas, string worldName, string subtitle, Action go, Action later)
         {
-            var p = Open<WorldUnlockedPopup>(canvas, new Vector2(900, 900), "New world!");
-            Layout.Column(p.Content, 26);
-            var icon = UIKit.Img(p.Content, "icon_trophy", Palette.Brass, "icon");
-            icon.preserveAspect = true;
-            Layout.Sized(icon, 160);
+            var p = Open<WorldUnlockedPopup>(canvas, new Vector2(900, 1020), "New world!");
+            Layout.Column(p.Content, 22);
+            var world = Array.Find(LevelLibrary.Worlds, w => w.Name == worldName);
+            var icon = world != null
+                ? UIKit.Img(p.Content, "world_badge_" + world.Index, Color.white, "World illustration")
+                : UIKit.Img(p.Content, "icon_trophy", Palette.BrassInk, "icon");
+            Layout.Sized(icon, 210);
             var n = UIKit.Title(p.Content, worldName, 64);
             Layout.Sized(n, 90);
             Layout.Para(p.Content, subtitle, 38, 80);

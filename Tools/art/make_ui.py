@@ -6,6 +6,7 @@ Design language ("Luminous Ceramic UI"):
   * icons are single-colour glyphs with rounded strokes (tinted in Unity)
 Run:  python Tools/art/make_ui.py
 """
+import argparse
 import json
 import os
 import sys
@@ -18,18 +19,17 @@ from sdf import *  # noqa
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 OUT = os.path.join(ROOT, "Assets", "_Colorfall", "Resources", "UI")
-FONTS = os.path.join(ROOT, "Assets", "_Colorfall", "Resources", "Fonts")
 os.makedirs(OUT, exist_ok=True)
 
-INK = hexrgb("#2F3648")
-PAPER = hexrgb("#FBF8F2")
-PORCELAIN = hexrgb("#F0EDE5")
-CREAM = hexrgb("#E6DCC9")
-BRASS = hexrgb("#B68A50")
-BRASS_L = hexrgb("#D9B77A")
-BRASS_D = hexrgb("#8E6A3B")
-GLASS = hexrgb("#D6EEF5")
-GLASS_EDGE = hexrgb("#7FA6B8")
+INK = hexrgb("#123E40")
+PAPER = hexrgb("#FFFCF0")
+PORCELAIN = hexrgb("#E6F0E5")
+CREAM = hexrgb("#D2E1D3")
+BRASS = hexrgb("#AF7040")
+BRASS_L = hexrgb("#FFD68B")
+BRASS_D = hexrgb("#794834")
+GLASS = hexrgb("#C4F5ED")
+GLASS_EDGE = hexrgb("#397D81")
 WHITE = (1.0, 1.0, 1.0)
 
 slices = {}
@@ -44,60 +44,46 @@ def save(c, name, border=None):
 # ---------------------------------------------------------------- panels
 
 def panel():
-    S, R = 192, 60
-    c = Canvas(S, S)
-    d = rbox(c, S / 2, S / 2, S / 2 - 2, S / 2 - 2, R)
-    body = vgrad(c, PAPER, np.array(PORCELAIN) * 0.985)
-    c.fill(d, body)
-    # hairline brass inlay
-    inlay = np.abs(rbox(c, S / 2, S / 2, S / 2 - 14, S / 2 - 14, R - 12)) - 1.1
-    c.fill(inlay, BRASS_L, 0.9)
-    save(c, "panel", 70)
+    for name, inlay in (("panel", True), ("card", False)):
+        c = Canvas(192, 192)
+        body = rbox(c, 96, 95, 93, 91, 52)
+        c.fill(rbox(c, 96, 99, 93, 90, 52), hexrgb("#A3C5B5"))
+        c.fill(body, vgrad(c, WHITE, CREAM))
+        c.fill(body + 4, vgrad(c, PAPER, PORCELAIN))
+        if inlay:
+            inlay_line = rbox(c, 96, 95, 82, 80, 43)
+            c.fill(np.abs(inlay_line) - 1.4, BRASS, 0.54)
+        save(c, name, 70)
 
-    c = Canvas(S, S)
-    c.fill(rbox(c, S / 2, S / 2, S / 2 - 2, S / 2 - 2, R), vgrad(c, PAPER, PORCELAIN))
-    save(c, "card", 70)
+    for name, size, radius, border in (("rounded", 192, 52, 70), ("rounded_small", 96, 22, 32)):
+        c = Canvas(size, size)
+        mid = size / 2
+        c.fill(rbox(c, mid, mid, mid - 2, mid - 2, radius), WHITE)
+        save(c, name, border)
 
-    c = Canvas(S, S)
-    c.fill(rbox(c, S / 2, S / 2, S / 2 - 2, S / 2 - 2, R), WHITE)
-    save(c, "rounded", 70)
-
-    c = Canvas(96, 96)
-    c.fill(rbox(c, 48, 48, 46, 46, 22), WHITE)
-    save(c, "rounded_small", 32)
-
-    # Soft shadow (9-sliced, black)
-    S2 = 256
-    c = Canvas(S2, S2)
-    c.fill(rbox(c, S2 / 2, S2 / 2, S2 / 2 - 48, S2 / 2 - 48, 56), (0, 0, 0))
-    c.rgba = blur_alpha(c.rgba, 18)
+    c = Canvas(256, 256)
+    c.fill(rbox(c, 128, 128, 81, 81, 49), (0, 0, 0))
+    c.rgba = blur_alpha(c.rgba, 17).copy()
     c.rgba[..., :3] = 0
     save(c, "shadow", 110)
-
 
 # ---------------------------------------------------------------- buttons
 
 def pill_set():
-    W, H = 256, 144
-    R = H / 2 - 4
-    c = Canvas(W, H)
-    c.fill(rbox(c, W / 2, H / 2, W / 2 - 4, H / 2 - 4, R), WHITE)
+    w, h = 256, 144
+    c = Canvas(w, h)
+    c.fill(rbox(c, 128, 74, 126, 68, 54), WHITE)
     save(c, "pill_rim", 68)
 
-    c = Canvas(W, H)
-    d = rbox(c, W / 2, H / 2, W / 2 - 11, H / 2 - 11, R - 7)
-    g = vgrad(c, (1, 1, 1), (0.78, 0.78, 0.8), 10, H - 10)
-    c.fill(d, g)
-    # inner bottom shade
-    c.fill(rbox(c, W / 2, H / 2 + 22, W / 2 - 16, H / 2 - 30, R - 20), (0.70, 0.70, 0.72), 0.35, soft=10)
+    c = Canvas(w, h)
+    edge = rbox(c, 128, 69, 120, 62, 50)
+    c.fill(edge, vgrad(c, WHITE, (0.63, 0.76, 0.74), 6, 135))
+    c.fill(edge + 3.2, vgrad(c, WHITE, (0.84, 0.92, 0.87), 24, 132))
     save(c, "pill_body", 68)
 
-    c = Canvas(W, H)
-    hl = rbox(c, W / 2, H / 2 - 22, W / 2 - 30, 14, 14)
-    c.fill(hl, WHITE, 0.55, soft=3)
-    c.fill(circle(c, 46, 40, 6), WHITE, 0.8)
+    c = Canvas(w, h)
+    c.fill(rbox(c, 128, 23, 96, 5, 5), WHITE, 0.40, soft=2)
     save(c, "pill_gloss", 68)
-
 
 def circle_set():
     S = 192
@@ -106,14 +92,14 @@ def circle_set():
     save(c, "circle_rim")
 
     c = Canvas(S, S)
-    g = vgrad(c, (1, 1, 1), (0.76, 0.76, 0.78), 12, S - 12)
-    c.fill(circle(c, S / 2, S / 2, S / 2 - 13), g)
+    g = vgrad(c, (1, 1, 1), (0.79, 0.89, 0.86), 12, S - 12)
+    c.fill(circle(c, S / 2, S / 2 - 5, S / 2 - 11), g)
     c.fill(circle(c, S / 2, S / 2 + 26, S / 2 - 40), (0.7, 0.7, 0.72), 0.3, soft=14)
     save(c, "circle_body")
 
     c = Canvas(S, S)
     hl = inter(circle(c, S / 2, S / 2, S / 2 - 22), circle(c, S / 2, S / 2 + 46, S / 2 - 6) * -1)
-    c.fill(hl, WHITE, 0.45, soft=3)
+    c.fill(hl, WHITE, 0.24, soft=3)
     c.fill(circle(c, 58, 52, 9), WHITE, 0.85)
     save(c, "circle_gloss")
 
@@ -143,8 +129,10 @@ def circle_set():
 
 def icon(name, draw, size=128):
     c = Canvas(size, size)
-    d = draw(c, size / 128.0)
-    c.fill(d, WHITE)
+    # Preserve tintable artwork and open up each glyph at phone sizes.
+    scale = size / 128.0
+    d = draw(c, scale)
+    c.fill(d - (0.65 * scale if name.endswith("outline") else 1.55 * scale), WHITE)
     save(c, "icon_" + name)
 
 
@@ -212,9 +200,10 @@ def gear_pts(cx, cy, r0, r1, teeth):
 
 
 def ic_store(c, k):
-    bag = rbox(c, 64 * k, 76 * k, 36 * k, 32 * k, 10 * k)
-    handle = arc(c, 64 * k, 46 * k, 18 * k, 6 * k, np.radians(180), np.radians(360))
-    return union(bag, handle)
+    bag = polygon(c, [(35*k, 44*k), (93*k, 44*k), (101*k, 100*k), (27*k, 100*k)]) - 7*k
+    handle = arc(c, 64*k, 45*k, 17*k, 5*k, np.pi, 2*np.pi)
+    glint = polygon(c, star_pts(64*k, 73*k, 17*k, 6*k, 4)) - 1*k
+    return sub(union(bag, handle), glint)
 
 
 def ic_lock(c, k):
@@ -275,7 +264,6 @@ def ic_shield(c, k):
 
 
 def ic_restore(c, k):
-    a = arc(c, 64 * k, 64 * k, 34 * k, 7 * k, np.radians(200), np.radians(510 - 360 + 360) % (2 * np.pi))
     tip = polygon(c, [(22 * k, 44 * k), (44 * k, 30 * k), (46 * k, 60 * k)]) - 2 * k
     return union(arc(c, 64 * k, 64 * k, 34 * k, 7 * k, np.radians(210), np.radians(150)), tip)
 
@@ -285,7 +273,9 @@ def ic_info(c, k):
 
 
 def ic_levels(c, k):
-    return union(*[rbox(c, (42 + 44 * i) * k, (42 + 44 * j) * k, 17 * k, 17 * k, 6 * k) for i in range(2) for j in range(2)])
+    route = polyline(c, [(34*k, 89*k), (34*k, 42*k), (90*k, 42*k), (90*k, 89*k)], 5*k)
+    stops = union(*[circle(c, x*k, y*k, 13*k) for x, y in [(34, 89), (34, 42), (90, 42), (90, 89)]])
+    return union(route, stops)
 
 
 def ic_fast(c, k):
@@ -383,15 +373,16 @@ def hint_token():
 
 def glass_tube(c, d_core, k=1.0):
     """Paint a glass tube given the SDF of its centre-line shape (already inflated to tube radius)."""
-    c.fill(d_core + 4 * k, GLASS_EDGE, 0.85)
-    c.fill(d_core, GLASS, 0.95)
+    c.fill(d_core - 1.5*k, GLASS_EDGE)
+    c.fill(d_core + 2.5*k, vgrad(c, hexrgb("#EEFFFA"), hexrgb("#64B9BF")))
+    c.fill(d_core + 10*k, vgrad(c, hexrgb("#AECFFF"), hexrgb("#84E7D4")), 0.85)
 
 
 def piece_icons():
     S = 192
     M = S / 2
-    r = 22
-    E = 86  # arm end distance from centre
+    r = 21
+    E = 76  # arm end distance from centre
 
     def arms(c, dirs, hub=(M, M)):
         d = None
@@ -404,7 +395,8 @@ def piece_icons():
         for dx, dy in dirs:
             cx, cy = M + dx * (E - 10), M + dy * (E - 10)
             hw, hh = (7, r + 6) if dx != 0 else (r + 6, 7)
-            c.fill(rbox(c, cx, cy, hw, hh, 3), vgrad(c, BRASS_L, BRASS))
+            c.fill(rbox(c, cx, cy, hw + 2, hh + 2, 4), BRASS_D)
+            c.fill(rbox(c, cx, cy - 1, hw, hh, 3), vgrad(c, BRASS_L, BRASS))
 
     def highlight(c, dirs):
         for dx, dy in dirs:
@@ -474,7 +466,6 @@ def piece_icons():
     c.fill(rbox(c, M, M, 44, 44, 16), hexrgb("#BFE3EE"), 0.6)
     for yy in (M - 16, M + 4, M + 24):
         c.fill(rbox(c, M, yy, 40, 1.6, 1), BRASS, 0.8)
-    c.fill(ring(c, M, M, 1, 0) + 999, WHITE)  # no-op keeps layout explicit
     c.fill(np.abs(rbox(c, M, M, 54, 54, 22)) - 3, BRASS)
     for dx, dy in [N, Ee, Ss, W]:
         cx, cy = M + dx * (E - 10), M + dy * (E - 10)
@@ -483,47 +474,57 @@ def piece_icons():
     save(c, "piece_reservoir")
 
 
-def logo():
-    """'Colorfall' wordmark: Fraunces letters glazed in the liquid palette with porcelain outline."""
-    font = ImageFont.truetype(os.path.join(FONTS, "Fraunces-SemiBold.ttf"), 300)
-    text = "Colorfall"
-    tmp = Image.new("L", (1800, 500), 0)
-    ImageDraw.Draw(tmp).text((40, 30), text, font=font, fill=255)
-    bbox = tmp.getbbox()
-    pad = 40
-    mask = tmp.crop((bbox[0] - pad, bbox[1] - pad, bbox[2] + pad, bbox[3] + pad))
-    W, H = mask.size
-    m = np.asarray(mask, np.float32) / 255.0
-    # per-letter colours along x
-    stops = [hexrgb(h) for h in ("#27DDE0", "#638DE8", "#A68AE9", "#E84DAB", "#E66B62", "#F3D64E", "#79D58B")]
-    xs = np.linspace(0, 1, W)
-    seg = xs * (len(stops) - 1)
-    i0 = np.clip(seg.astype(int), 0, len(stops) - 2)
-    t = (seg - i0)[:, None]
-    cols = np.array(stops)[i0] * (1 - t) + np.array(stops)[i0 + 1] * t
-    grad = np.broadcast_to(cols[None, :, :], (H, W, 3)).copy()
-    # vertical glaze: lighter top, deeper bottom
-    vy = np.linspace(0, 1, H)[:, None, None]
-    grad = grad * (1.12 - 0.3 * vy) + 0.06 * (1 - vy)
-    outline = np.asarray(mask.filter(ImageFilter.MaxFilter(17)), np.float32) / 255.0
-    shadow = np.asarray(mask.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(10)), np.float32) / 255.0
-    out = np.zeros((H, W, 4), np.float32)
+def logo(font_path):
+    """Ivory glaze, deep teal edge and a three-colour glass inlay."""
+    font = ImageFont.truetype(font_path, 205)
+    if "Variable" in str(font_path) or "[" in str(font_path):
+        font.set_variation_by_axes([66, 780, 55, 1])
+    word = "Colorfall"
+    x0, y0, x1, y1 = font.getbbox(word)
+    pad = 31
+    w, h = x1 - x0 + pad * 2, y1 - y0 + pad * 2 + 12
+    mask = Image.new("L", (w, h))
+    ImageDraw.Draw(mask).text((pad - x0, pad - y0), word, font=font, fill=255)
+    c = Canvas(w, h)
 
-    def over(rgb, a):
-        a = a[..., None]
-        out[..., :3] = rgb * a + out[..., :3] * (1 - a)
-        out[..., 3:4] = a + out[..., 3:4] * (1 - a)
+    def alpha(mask):
+        return np.asarray(mask, dtype=np.float32) / 255
 
-    sh = np.roll(shadow, 10, axis=0) * 0.35
-    over(np.zeros((H, W, 3)) + np.array(INK), sh)
-    over(np.zeros((H, W, 3)) + np.array(PAPER), outline)
-    over(np.zeros((H, W, 3)) + np.array(BRASS_L), np.clip(outline - np.asarray(mask.filter(ImageFilter.MaxFilter(11)), np.float32) / 255.0, 0, 1) * 0.9)
-    over(np.clip(grad, 0, 1), m)
-    # glossy highlight on upper half of the letters
-    hl = m * np.clip(1 - vy[..., 0] * 2.4, 0, 1) * 0.35
-    over(np.ones((H, W, 3)), hl)
-    Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8), "RGBA").save(os.path.join(OUT, "logo.png"))
+    shadow = Image.new("L", mask.size)
+    shadow.paste(mask.filter(ImageFilter.MaxFilter(23)), (0, 12))
+    c.over(hexrgb("#06292E"), alpha(shadow.filter(ImageFilter.GaussianBlur(7))) * 0.78)
+    c.over(hexrgb("#10666B"), alpha(mask.filter(ImageFilter.MaxFilter(23))))
+    c.over(hexrgb("#FFF5D7"), alpha(mask.filter(ImageFilter.MaxFilter(9))))
+    stops = np.array([hexrgb(tint) for tint in ("#9BE8D6", "#C7EEDD", "#F9BB9D", "#FFE5A0", "#9BE8D6")])
+    x = np.linspace(0, 1, w)
+    tones = np.stack([np.interp(x, np.linspace(0, 1, len(stops)), stops[:, i]) for i in range(3)], axis=-1)
+    t = np.clip((c.y - h * 0.24) / (h * 0.58), 0, 1)[..., None]
+    col = np.array(hexrgb("#FFF7E0")) * (1 - t) + tones * t
+    c.over(col, alpha(mask))
+    save(c, "logo")
 
+
+def reward_art():
+    for name, top, bottom, rim in (
+        ("reward_star", "#FFF4A1", "#F5AD47", "#AD6637"),
+        ("reward_empty", "#EEF2E8", "#C6D6CD", "#A2B6AA"),
+    ):
+        c = Canvas(160, 160)
+        star = polygon(c, star_pts(80, 80, 61, 32)) - 5
+        c.fill(star - 4, hexrgb(rim))
+        c.fill(star + 2.5, vgrad(c, hexrgb(top), hexrgb(bottom), 18, 135))
+        c.fill(np.abs(star + 7) - 0.8, WHITE, 0.52)
+        c.fill(circle(c, 66, 52, 4), WHITE, 0.8)
+        save(c, name)
+
+    c = Canvas(192, 192)
+    droplet = union(circle(c, 92, 108, 43), polygon(c, [(92, 36), (133, 94), (51, 94)]) - 5)
+    c.fill(droplet - 4, hexrgb("#28767A"))
+    c.fill(droplet, vgrad(c, hexrgb("#C8FFF0"), hexrgb("#4AC8C1"), 42, 155))
+    c.fill(arc(c, 91, 108, 32, 4, np.radians(125), np.radians(209)), WHITE, 0.85)
+    c.fill(polygon(c, star_pts(144, 47, 24, 8, 4)), hexrgb("#FFCA69"))
+    c.fill(circle(c, 51, 47, 5), hexrgb("#F9AB94"))
+    save(c, "retry_drop")
 
 def flourish():
     W, H = 512, 48
@@ -557,18 +558,23 @@ def symbols():
 
 
 def node():
-    """Level-map medallion: porcelain disc with brass rim (coloured, not tinted)."""
-    S = 192
-    c = Canvas(S, S)
-    c.fill(circle(c, S / 2, S / 2 + 6, S / 2 - 6), (0.55, 0.45, 0.32), 0.45, soft=6)
-    c.fill(circle(c, S / 2, S / 2, S / 2 - 8), vgrad(c, BRASS_L, BRASS_D, 8, S - 8))
-    c.fill(circle(c, S / 2, S / 2, S / 2 - 20), vgrad(c, PAPER, CREAM, 20, S - 20))
-    c.fill(ring(c, S / 2, S / 2, S / 2 - 30, 1.5), BRASS_L, 0.9)
-    c.fill(circle(c, 66, 58, 12), WHITE, 0.7)
-    save(c, "node")
-
+    for name, top, bottom, rim in (
+        ("node", "#FDFBF0", "#D7E5DB", "#BFA16A"),
+        ("node_current", "#8AF4D8", "#36AE9E", "#B2F7DE"),
+        ("node_done", "#FFF7DB", "#F4D497", "#DB9950"),
+        ("node_locked", "#DDE8E1", "#AABFBA", "#738D86"),
+    ):
+        c = Canvas(192, 192)
+        c.fill(circle(c, 96, 104, 85), hexrgb("#103F41"), 0.50, soft=6)
+        c.fill(circle(c, 96, 93, 86), hexrgb(rim))
+        c.fill(circle(c, 96, 89, 78), vgrad(c, hexrgb(top), hexrgb(bottom), 13, 171))
+        c.fill(ring(c, 96, 89, 72, 1.2), WHITE, 0.64)
+        save(c, name)
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--display-font", default=os.path.join(os.path.dirname(__file__), "Fonts", "Fraunces-Variable.ttf"))
+    args = parser.parse_args()
     panel()
     pill_set()
     circle_set()
@@ -577,7 +583,8 @@ if __name__ == "__main__":
     coin()
     hint_token()
     piece_icons()
-    logo()
+    logo(args.display_font)
+    reward_art()
     flourish()
     symbols()
     node()

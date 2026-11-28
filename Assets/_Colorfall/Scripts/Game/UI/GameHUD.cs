@@ -49,6 +49,8 @@ namespace Colorfall.UI
             var top = UIKit.Rect(Safe, "Top");
             UIKit.HBand(top, 1f, 0, 300, 0, 1f);
 
+            var heading = UIKit.Panel(top, "Level header", false);
+            UIKit.Place(heading, new Vector2(0.5f, 1), new Vector2(0, -99), new Vector2(640, 152));
             var back = UIKit.IconButton(top, "home", BtnStyle.Secondary, () => OnBack?.Invoke(), 128);
             UIKit.Place((RectTransform)back.transform, new Vector2(0, 1), new Vector2(100, -96), new Vector2(128, 128));
             var pause = UIKit.IconButton(top, "pause", BtnStyle.Secondary, () => OnPause?.Invoke(), 128);
@@ -71,7 +73,7 @@ namespace Colorfall.UI
             UIKit.Stretch(moves.rectTransform, 34, 150, 0, 0);
             for (int i = 0; i < 3; i++)
             {
-                var s = UIKit.Img(chip, "icon_star", Palette.BrassLight, "star" + i);
+                var s = UIKit.Img(chip, "reward_star", Color.white, "star" + i);
                 UIKit.Place(s.rectTransform, new Vector2(1, 0.5f), new Vector2(-122 + i * 44, 2), new Vector2(46, 46));
                 parStars[i] = s;
             }
@@ -82,7 +84,7 @@ namespace Colorfall.UI
 
             inventoryBar = UIKit.Rect(bottom, "Inventory");
             UIKit.HBand(inventoryBar, 0f, 205, 230, 30, 0f);
-            var invBg = UIKit.Img(inventoryBar, "card", new Color(1, 1, 1, 0.9f), "bg", true);
+            var invBg = UIKit.Img(inventoryBar, "panel", Color.white, "bg", true);
             UIKit.Stretch(invBg.rectTransform);
             var sh = UIKit.Img(inventoryBar, "shadow", new Color(0.2f, 0.15f, 0.1f, 0.25f), "shadow");
             UIKit.Stretch(sh.rectTransform, -40, -40, -30, -50);
@@ -107,8 +109,13 @@ namespace Colorfall.UI
                 slots[t] = slot;
             }
 
-            rotateHint = UIKit.Text(bottom, "Drag pipes onto the board · tap twice to rotate", 32, Palette.InkSoft);
-            UIKit.HBand(rotateHint.rectTransform, 0f, 448, 50, 40, 0f);
+            var guide = UIKit.Img(bottom, "pill_rim", Palette.Paper.WithAlpha(0.94f), "Control hint");
+            UIKit.HBand(guide.rectTransform, 0f, 446, 66, 112, 0f);
+            rotateHint = UIKit.Text(guide.transform, "Drag pipes onto the board · tap twice to rotate", 32, Palette.Ink);
+            UIKit.Stretch(rotateHint.rectTransform, 18, 18, 0, 0);
+            rotateHint.enableAutoSizing = true;
+            rotateHint.fontSizeMin = 23;
+            rotateHint.fontSizeMax = 32;
 
             resetBtn = UIKit.IconButton(bottom, "reset", BtnStyle.Secondary, () => OnReset?.Invoke(), 150);
             UIKit.Place((RectTransform)resetBtn.transform, new Vector2(0.5f, 0), new Vector2(-330, 100), new Vector2(150, 150));
@@ -117,7 +124,7 @@ namespace Colorfall.UI
             playBtn.Sound = "ui_play";
             hintBtn = UIKit.IconButton(bottom, "hint", BtnStyle.Brass, () => OnHint?.Invoke(), 150);
             UIKit.Place((RectTransform)hintBtn.transform, new Vector2(0.5f, 0), new Vector2(330, 100), new Vector2(150, 150));
-            hintBadge = UIKit.Badge(hintBtn.transform, "0", Palette.Cyan, new Vector2(0.86f, 0.86f), 62);
+            hintBadge = UIKit.Badge(hintBtn.transform, "0", Palette.Ink, new Vector2(0.86f, 0.86f), 62);
         }
 
         public bool IsOverInventory(Vector2 screen) =>
@@ -130,7 +137,7 @@ namespace Colorfall.UI
             moves.text = "Moves " + board.Moves + " / " + par;
             bool underPar = board.Moves <= par;
             for (int i = 0; i < 3; i++)
-                parStars[i].color = i == 0 || underPar ? Palette.Brass : new Color(0.6f, 0.6f, 0.62f, 0.45f);
+                parStars[i].sprite = UIKit.S(i == 0 || underPar ? "reward_star" : "reward_empty");
             hintBadge.text = hintTokens > 0 ? hintTokens.ToString() : "+";
         }
 
@@ -141,12 +148,12 @@ namespace Colorfall.UI
                 case PlayButtonMode.Play:
                     playBtn.SetLabel("Play");
                     playBtn.Icon.sprite = UIKit.S("icon_play");
-                    playBtn.Body.color = Palette.Cyan;
+                    playBtn.Body.color = Palette.ActionMint;
                     break;
                 case PlayButtonMode.Fast:
                     playBtn.SetLabel("Faster");
                     playBtn.Icon.sprite = UIKit.S("icon_fast");
-                    playBtn.Body.color = Palette.Blue;
+                    playBtn.Body.color = Palette.ActionBlue;
                     break;
                 case PlayButtonMode.Edit:
                     playBtn.SetLabel("Rebuild");
@@ -175,7 +182,7 @@ namespace Colorfall.UI
         public RectTransform PlayRect => (RectTransform)playBtn.transform;
         public RectTransform SlotRect(PieceType t) => slots.TryGetValue(t, out var s) ? (RectTransform)s.transform : null;
 
-        public void SetRotateHintVisible(bool on) { if (rotateHint) rotateHint.gameObject.SetActive(on); }
+        public void SetRotateHintVisible(bool on) { if (rotateHint) rotateHint.transform.parent.gameObject.SetActive(on); }
 
         /// <summary>Level intro tip banner (data-driven tutorial text); tap to dismiss.</summary>
         public void ShowTip(string text, float seconds = 0f)

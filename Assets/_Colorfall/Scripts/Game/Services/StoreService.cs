@@ -15,6 +15,7 @@ namespace Colorfall.Services
         public int Coins;
         public int Hints;
         public bool RemovesAds;
+        public int PassDays;      // Flow Pass: days added on purchase
         public string Badge;
     }
 
@@ -26,9 +27,11 @@ namespace Colorfall.Services
         public const string CoinsSmall = "coins_small";
         public const string CoinsMedium = "coins_medium";
         public const string CoinsLarge = "coins_large";
+        public const string FlowPass = "flow_pass";
 
         public static readonly ProductDef[] Products =
         {
+            new ProductDef { Id = FlowPass, Kind = ProductKind.Consumable, Title = "Flow Pass", Description = "30 days: 500 coins now, 100 coins + 1 hint every day, no ads between levels, an extra daily spin", FallbackPrice = "$4.99", Coins = 500, PassDays = 30, Badge = "30 DAYS" },
             new ProductDef { Id = StarterPack, Kind = ProductKind.NonConsumable, Title = "Starter Pack", Description = "No more interstitial ads, 1,000 coins and 10 hints", FallbackPrice = "$4.99", Coins = 1000, Hints = 10, RemovesAds = true, Badge = "BEST VALUE" },
             new ProductDef { Id = RemoveAds, Kind = ProductKind.NonConsumable, Title = "Remove Ads", Description = "No interstitial ads between levels. Optional reward videos stay available.", FallbackPrice = "$2.99", RemovesAds = true },
             new ProductDef { Id = CoinsSmall, Kind = ProductKind.Consumable, Title = "Pouch of Coins", Description = "500 coins", FallbackPrice = "$0.99", Coins = 500 },
@@ -64,6 +67,9 @@ namespace Colorfall.Services
 
         public Entitlements(SaveService save, EconomyService economy) { this.save = save; this.economy = economy; }
 
+        /// <summary>Set by the App: adds Flow Pass days (kept out of this class so purchases stay in one place).</summary>
+        public Action<int> ExtendPass;
+
         public bool Owns(string id) => save.Data.ownedProducts.Contains(id);
 
         public void Grant(string id)
@@ -76,6 +82,7 @@ namespace Colorfall.Services
                 save.Data.ownedProducts.Add(id);
             }
             ApplyFlags(p);
+            if (p.PassDays > 0) ExtendPass?.Invoke(p.PassDays);
             if (p.Coins > 0) economy.AddCoins(p.Coins, "iap_" + id);
             if (p.Hints > 0) economy.AddHints(p.Hints, "iap_" + id);
             save.Save();

@@ -17,6 +17,9 @@ namespace Colorfall.Shell
         string[] steps;
         int scale = 1;
 
+        /// <summary>True while an automated screenshot run is active (no surprise popups).</summary>
+        public static bool Active { get; private set; }
+
         public static void TryStart(App app)
         {
             var args = Environment.GetCommandLineArgs();
@@ -27,6 +30,7 @@ namespace Colorfall.Shell
                 if (args[i] == "-cfScript") script = args[i + 1];
             }
             if (dir == null) return;
+            Active = true;
             Directory.CreateDirectory(dir);
             var d = app.gameObject.AddComponent<CaptureDirector>();
             d.outDir = dir;
@@ -76,6 +80,31 @@ namespace Colorfall.Shell
                         if (parts[0] == "store") UI.StorePopup.Show(canvas.transform); else UI.SettingsPopup.Show(canvas.transform);
                         yield return new WaitForSecondsRealtime(1f);
                         yield return Shot(name);
+                        break;
+                    }
+                    case "rewards":
+                    case "daily":
+                    case "spin":
+                    case "pass":
+                    {
+                        foreach (var open in FindObjectsByType<UI.Popup>(FindObjectsSortMode.None)) open.Close();
+                        yield return new WaitForSecondsRealtime(0.4f);
+                        var canvas = FindFirstObjectByType<Menu.MenuController>().GetComponentInChildren<Canvas>();
+                        if (parts[0] == "rewards") UI.RewardsPopup.Show(canvas.transform);
+                        else if (parts[0] == "daily") UI.DailyBonusPopup.Show(canvas.transform);
+                        else if (parts[0] == "spin") UI.SpinPopup.Show(canvas.transform);
+                        else UI.PassPopup.Show(canvas.transform);
+                        yield return new WaitForSecondsRealtime(1f);
+                        yield return Shot(name);
+                        if (parts.Length > 1 && parts[1] == "run")
+                        {
+                            // press the popup's main action (Collect / Spin) and capture the result
+                            var popup = FindFirstObjectByType<UI.Popup>();
+                            foreach (var b in popup.GetComponentsInChildren<UI.CFButton>())
+                                if (b.Label != null && (b.Label.text == "Collect" || b.Label.text == "Spin")) { b.OnClick?.Invoke(); break; }
+                            yield return new WaitForSecondsRealtime(parts[0] == "spin" ? 4.8f : 1.2f);
+                            yield return Shot(name + "_after");
+                        }
                         break;
                     }
                     case "level":

@@ -219,6 +219,7 @@ namespace Colorfall.Visual
             var pos = end - dir * atFromEnd;
             var rot = Quaternion.FromToRotation(Vector3.up, dir);
             MeshKit.Torus(b, pos, rot, GlassR + 0.008f, r, 22, 8);
+            MeshKit.Torus(b, pos + dir * 0.029f, rot, GlassR + 0.004f, r * 0.47f, 22, 6);
         }
 
         static void Foot(MeshBuilder b, Vector3 at, float h)

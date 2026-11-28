@@ -10,6 +10,9 @@ namespace Colorfall.Services
         RewardedExtraHint,
         RewardedDoubleCoins,
         RewardedFreeCoins,
+        RewardedDailyDouble,
+        RewardedSpin,
+        RewardedFreeHint,
         InterstitialLevelBreak,
     }
 
@@ -32,6 +35,10 @@ namespace Colorfall.Services
         public string LiveRewardedExtraHint = "";
         public string LiveRewardedDoubleCoins = "";
         public string LiveRewardedFreeCoins = "";
+        // Optional extra units (each falls back to Rewarded_FreeCoins, then Rewarded_Hint, when left empty)
+        public string LiveRewardedDailyDouble = "";
+        public string LiveRewardedSpin = "";
+        public string LiveRewardedFreeHint = "";
         public string LiveInterstitial = "";
 
         /// <summary>Release builds use live ids only when all of them are filled in; otherwise test ids.</summary>
@@ -43,6 +50,8 @@ namespace Colorfall.Services
         public float MinSecondsBetweenInterstitials = 180f;
         public float MinSecondsAfterRewarded = 90f;
 
+        static string Or(string a, string b) => string.IsNullOrEmpty(a) ? b : a;
+
         public string UnitId(AdPlacement p)
         {
             if (UseTestAds) return p.IsRewarded() ? TestRewarded : TestInterstitial;
@@ -52,6 +61,9 @@ namespace Colorfall.Services
                 case AdPlacement.RewardedExtraHint: return string.IsNullOrEmpty(LiveRewardedExtraHint) ? LiveRewardedHint : LiveRewardedExtraHint;
                 case AdPlacement.RewardedDoubleCoins: return string.IsNullOrEmpty(LiveRewardedDoubleCoins) ? LiveRewardedHint : LiveRewardedDoubleCoins;
                 case AdPlacement.RewardedFreeCoins: return string.IsNullOrEmpty(LiveRewardedFreeCoins) ? LiveRewardedHint : LiveRewardedFreeCoins;
+                case AdPlacement.RewardedDailyDouble: return Or(LiveRewardedDailyDouble, UnitId(AdPlacement.RewardedFreeCoins));
+                case AdPlacement.RewardedSpin: return Or(LiveRewardedSpin, UnitId(AdPlacement.RewardedFreeCoins));
+                case AdPlacement.RewardedFreeHint: return Or(LiveRewardedFreeHint, UnitId(AdPlacement.RewardedHint));
                 default: return LiveInterstitial;
             }
         }
@@ -83,10 +95,13 @@ namespace Colorfall.Services
 
         public bool AdsRemoved => save.Data.removeAds;
 
+        /// <summary>The Flow Pass also switches interstitials off while it's active.</summary>
+        public bool PassActive => RewardsLogic.PassActive(save.Data, DayClock.Today);
+
         public bool InterstitialDue()
         {
             var d = save.Data;
-            if (d.removeAds) return false;
+            if (d.removeAds || PassActive) return false;
             if (d.lifetimeCompleted < cfg.MinLifetimeLevelsBeforeInterstitials) return false;
             if (d.completedSinceInterstitial < cfg.LevelsBetweenInterstitials) return false;
             if (Now - d.lastInterstitialUtc < cfg.MinSecondsBetweenInterstitials) return false;

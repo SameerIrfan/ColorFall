@@ -27,6 +27,9 @@ namespace Colorfall.Shell
         public Entitlements Entitlements { get; private set; }
         public IStoreService Store { get; private set; }
         public GamesHub Games { get; private set; }
+        public RewardsService Rewards { get; private set; }
+        /// <summary>The daily bonus pops up by itself at most once per app session.</summary>
+        public bool DailyPopupShownThisSession;
         public Overlay Overlay { get; private set; }
 
         /// <summary>Global level number to open when the Game scene loads.</summary>
@@ -62,6 +65,8 @@ namespace Colorfall.Shell
             AdsConfig = new AdsConfig();
             AdPolicy = new AdPolicy(Save, AdsConfig);
             Entitlements = new Entitlements(Save, Economy);
+            Rewards = new RewardsService(Save, Economy, Analytics);
+            Entitlements.ExtendPass = days => Rewards.ExtendPass(days);
             Ads = AdServiceFactory.Create(AdsConfig);
             Store = StoreServiceFactory.Create(Entitlements);
             Games = new GamesHub(PlayGamesFactory.Create(), Save, Progress);
