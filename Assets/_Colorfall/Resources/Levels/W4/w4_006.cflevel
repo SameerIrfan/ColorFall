@@ -1,0 +1,24 @@
+id: w4_006
+name: Golden Kite
+number: 6
+world: 4
+reservoir: 120
+inventory: R=1 T=1 L=3 I=5
+S1: orange 60 E
+S2: orange 60 W
+S3: violet 120 N
+D1: orange 60 S
+D2: orange 60 S
+D3: violet 120 S
+grid:
+D1 S1 .. S2 D2 __
+.. .. .. D3 .. __
+__ __ .. S3 .. ..
+__ .. .. i1 .. __
+.. __ ## .. .. __
+solution:
+D1 S1 R2 S2 D2 __
+L0 I1 T3 D3 I0 __
+__ __ I0 S3 I0 ..
+__ .. L0 i1 L3 __
+.. __ ## .. .. __

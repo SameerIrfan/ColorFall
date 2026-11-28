@@ -1,0 +1,22 @@
+id: w3_087
+name: Ancient Passage
+number: 87
+world: 3
+inventory: M=3 L=11 I=3
+S1: yellow 60 E
+S2: magenta 60 S
+S3: magenta 60 S
+S4: cyan 60 E
+D1: violet 240 S
+grid:
+.. .. .. ## D1 ..
+S1 .. .. .. .. ##
+.. .. .. .. .. S2
+S3 .. __ .. .. ..
+.. .. .. S4 .. ..
+solution:
+.. .. .. ## D1 ..
+S1 L2 L1 L2 I0 ##
+.. M1 L3 M1 L3 S2
+S3 I0 __ L0 L2 I0
+L0 L3 .. S4 M0 L3

@@ -1,0 +1,25 @@
+id: w1_114
+name: Sunlit Glade
+number: 114
+world: 1
+inventory: M=1 T=1 L=5 I=8
+S1: magenta 90 S
+S2: yellow 90 N
+S3: magenta 360 E
+D1: magenta 180 S
+D2: red 180 S
+D3: magenta 180 W
+grid:
+.. D1 S1 D2 .. ..
+## .. .. .. .. D3
+.. .. .. .. .. ##
+.. .. S2 .. .. ..
+.. .. S3 .. .. ..
+.. .. .. .. .. ..
+solution:
+.. D1 S1 D2 .. ..
+## I0 M1 L3 L1 D3
+.. I0 I0 .. I0 ##
+.. I0 S2 .. I0 ..
+.. I0 S3 T2 L3 ..
+.. L0 I1 L3 .. ..

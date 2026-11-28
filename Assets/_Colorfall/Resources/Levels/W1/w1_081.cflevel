@@ -1,0 +1,25 @@
+id: w1_081
+name: Dewy Terrace
+number: 81
+intro: Tip: fixed pipes are part of the answer. Build around them.
+world: 1
+inventory: T=1 L=5 I=7
+S1: cyan 180 N
+S2: green 120 N
+S3: cyan 360 W
+D1: cyan 180 S
+D2: green 120 S
+D3: cyan 180 S
+D4: cyan 180 S
+grid:
+.. ## D1 D2 ..
+D3 D4 .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+.. .. .. S3 ..
+solution:
+.. ## D1 D2 ..
+D3 D4 I0 I0 ..
+I0 I0 I0 L0 L2
+S1 I0 I0 .. S2
+.. L0 T0 S3 ..

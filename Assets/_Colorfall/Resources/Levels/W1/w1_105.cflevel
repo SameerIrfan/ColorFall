@@ -1,0 +1,27 @@
+id: w1_105
+name: Lantern Greenhouse
+number: 105
+world: 1
+inventory: T=2 L=8 I=4
+S1: cyan 60 E
+S2: yellow 60 E
+S3: yellow 60 E
+S4: yellow 60 E
+S5: yellow 60 N
+D1: yellow 120 S
+D2: yellow 120 S
+D3: cyan 60 W
+grid:
+.. D1 D2 S1 D3
+.. .. .. .. ..
+.. .. .. S2 ..
+## .. .. .. ..
+.. S3 .. .. i0
+.. .. S4 .. S5
+solution:
+.. D1 D2 S1 D3
+.. I0 L0 I1 L2
+.. L0 L2 S2 T3
+## .. T1 L2 I0
+.. S3 L3 I0 i0
+.. .. S4 L3 S5

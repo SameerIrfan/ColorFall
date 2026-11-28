@@ -1,0 +1,22 @@
+id: w1_064
+name: Winding Greenhouse
+number: 64
+world: 1
+inventory: M=1 L=6 I=7
+S1: yellow 120 W
+S2: magenta 60 N
+S3: yellow 60 W
+D1: yellow 120 S
+D2: red 120 S
+grid:
+.. .. .. D1 ..
+.. .. D2 .. ..
+.. .. .. .. ##
+.. .. .. .. S1
+S2 .. .. .. S3
+solution:
+.. .. .. D1 ..
+.. .. D2 I0 ..
+.. .. I0 I0 ##
+L1 L2 I0 L0 S1
+S2 L0 M0 I1 S3

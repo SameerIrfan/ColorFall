@@ -1,0 +1,30 @@
+id: w4_082
+name: The Hidden Terrace
+number: 82
+world: 4
+inventory: M=2 T=1 L=5 I=13
+S1: red 90 W
+S2: blue 120 E
+S3: blue 90 W
+S4: cyan 60 S
+S5: magenta 60 W
+D1: violet 180 S
+D2: blue 240 S
+grid:
+.. .. .. S1 D1 __ D2
+.. .. .. .. l3 __ i0
+.. .. S2 .. .. .. ..
+.. S3 S4 .. __ __ __
+## .. .. .. .. __ __
+__ __ .. .. .. __ ##
+__ __ .. __ __ .. __
+__ __ .. S5 .. __ __
+solution:
+L1 I1 I1 S1 D1 __ D2
+M1 I1 I1 I1 l3 __ i0
+I0 .. S2 T2 I1 I1 L3
+L0 S3 S4 I0 __ __ __
+## .. M1 L3 .. __ __
+__ __ I0 .. .. __ ##
+__ __ I0 __ __ .. __
+__ __ L0 S5 .. __ __

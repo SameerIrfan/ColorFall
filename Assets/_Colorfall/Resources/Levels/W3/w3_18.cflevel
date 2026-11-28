@@ -1,0 +1,24 @@
+id: w3_18
+name: Twilight Forge
+world: 3
+number: 18
+intro: Blue is made in the corner. Red is shared down the middle.
+inventory: M=3 Y=1 I=7 L=2
+S1: yellow 120 N
+S2: red 240 N
+S3: cyan 60 N
+S4: magenta 60 S
+D1: orange 240 S
+D2: violet 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. S4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 S4
+.. I0 .. .. .. I0 I0
+L1 M0 I1 Y0 I1 M0 M3
+S1 .. .. S2 .. .. S3

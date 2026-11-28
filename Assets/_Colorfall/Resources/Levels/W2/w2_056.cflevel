@@ -1,0 +1,23 @@
+id: w2_056
+name: Smoky Loft
+number: 56
+world: 2
+inventory: M=1 T=1 L=8 I=6
+S1: cyan 90 S
+S2: green 240 E
+S3: yellow 90 N
+D1: green 180 S
+D2: green 120 S
+D3: green 120 S
+grid:
+S1 D1 D2 .. ..
+.. .. .. ## D3
+.. .. .. .. ..
+.. S2 .. .. ..
+S3 .. l0 .. ..
+solution:
+S1 D1 D2 .. ..
+I0 I0 I0 ## D3
+M1 L3 L0 L2 I0
+I0 S2 L2 T1 L3
+S3 .. l0 L3 ..

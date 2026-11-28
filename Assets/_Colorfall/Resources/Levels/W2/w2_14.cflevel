@@ -1,0 +1,25 @@
+id: w2_14
+name: Clockwork
+world: 2
+number: 14
+intro: Around the gears and back again.
+inventory: Y=1 L=4 I=4 M=2
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+D1: green 240 S
+D2: blue 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. ## .. .. ..
+S2 .. .. ## .. .. S3
+.. .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. S1 .. .. ..
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. ## .. I0 ..
+S2 M0 L2 ## L1 M0 S3
+.. .. I0 ## I0 .. ..
+.. .. L0 Y0 L3 .. ..
+.. .. .. S1 .. .. ..

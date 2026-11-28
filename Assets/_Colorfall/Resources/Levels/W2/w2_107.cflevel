@@ -1,0 +1,24 @@
+id: w2_107
+name: Ticking Condenser
+number: 107
+world: 2
+inventory: M=2 Y=1 L=9 I=7
+S1: magenta 60 W
+S2: magenta 120 E
+S3: yellow 120 W
+S4: cyan 60 N
+D1: red 120 S
+D2: red 120 S
+D3: blue 120 W
+grid:
+D1 ## D2 .. .. ## ..
+.. .. .. .. i1 .. D3
+.. .. .. i0 .. .. S1
+.. .. .. .. .. .. ..
+S2 .. S3 .. .. .. S4
+solution:
+D1 ## D2 .. .. ## ..
+I0 .. I0 L1 i1 I1 D3
+I0 .. I0 i0 L1 I1 S1
+L0 Y0 L3 L0 M3 L1 L2
+S2 M0 S3 .. L0 L3 S4

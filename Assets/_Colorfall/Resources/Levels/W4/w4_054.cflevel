@@ -1,0 +1,30 @@
+id: w4_054
+name: Weightless Perch
+number: 54
+world: 4
+inventory: M=2 T=1 L=9 I=4
+S1: yellow 120 S
+S2: red 60 S
+S3: red 120 W
+S4: yellow 60 E
+D1: orange 60 S
+D2: orange 60 W
+D3: orange 240 E
+grid:
+__ __ D1 __ __
+.. __ i0 __ ..
+.. __ .. .. D2
+D3 .. .. .. ..
+S1 .. .. .. ##
+.. l3 S2 .. __
+.. S3 .. .. ..
+S4 .. .. __ __
+solution:
+__ __ D1 __ __
+.. __ i0 __ ..
+.. __ I0 L1 D2
+D3 L2 T1 L3 ..
+S1 I0 L0 L2 ##
+M1 l3 S2 I0 __
+L0 S3 M1 L3 ..
+S4 I1 L3 __ __

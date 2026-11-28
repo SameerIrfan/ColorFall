@@ -1,0 +1,21 @@
+id: w1_098
+name: Whispering Fern
+number: 98
+world: 1
+inventory: M=1 T=1 L=5 I=9
+S1: yellow 60 S
+S2: yellow 60 S
+S3: magenta 120 N
+D1: red 240 S
+grid:
+S1 .. D1 .. ..
+.. S2 .. ## ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. S3
+solution:
+S1 .. D1 .. ..
+I0 S2 I0 ## ..
+I0 I0 I0 L1 L2
+I0 I0 L0 M3 I0
+L0 T0 I1 L3 S3

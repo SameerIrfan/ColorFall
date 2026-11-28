@@ -1,0 +1,18 @@
+id: w1_054
+name: The Spring Orchid
+number: 54
+world: 1
+inventory: M=1 L=6 I=8
+S1: yellow 90 E
+S2: cyan 90 W
+D1: green 180 S
+grid:
+.. .. .. ## D1 ..
+.. S1 .. S2 .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+solution:
+L1 I1 L2 ## D1 ..
+I0 S1 M0 S2 I0 ..
+L0 I1 I1 I1 L3 ..
+.. .. .. .. .. ..

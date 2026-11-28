@@ -1,0 +1,22 @@
+id: w1_045
+name: The Velvet Fountain
+number: 45
+world: 1
+inventory: T=1 L=7 I=3
+S1: yellow 120 S
+S2: yellow 120 N
+D1: yellow 240 S
+grid:
+.. S1 .. D1
+.. .. .. ..
+.. .. .. ..
+.. .. .. ..
+.. .. .. ##
+S2 .. .. ..
+solution:
+.. S1 .. D1
+L1 L3 .. I0
+I0 L1 I1 L3
+L0 T3 .. ..
+L1 L3 .. ##
+S2 .. .. ..

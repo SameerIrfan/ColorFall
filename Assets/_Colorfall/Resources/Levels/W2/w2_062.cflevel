@@ -1,0 +1,23 @@
+id: w2_062
+name: Ironwood Flywheel
+number: 62
+world: 2
+inventory: M=1 Y=1 L=8 I=4
+S1: yellow 60 S
+S2: yellow 240 W
+S3: magenta 60 N
+D1: red 120 S
+D2: yellow 120 W
+D3: yellow 120 W
+grid:
+D1 .. .. l2 .. D2
+.. .. S1 .. .. S2
+.. .. .. .. .. D3
+.. .. .. .. .. ..
+.. .. ## .. .. S3
+solution:
+D1 L1 I1 l2 L1 D2
+L0 L3 S1 I0 Y3 S2
+.. .. M1 L3 L0 D3
+.. .. L0 I1 I1 L2
+.. .. ## .. .. S3

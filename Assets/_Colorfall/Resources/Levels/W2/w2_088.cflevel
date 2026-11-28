@@ -1,0 +1,25 @@
+id: w2_088
+name: Measured Cog
+number: 88
+world: 2
+reservoir: 240
+inventory: M=1 R=2 L=5 I=11
+S1: magenta 90 S
+S2: magenta 60 E
+S3: magenta 60 W
+S4: magenta 120 S
+S5: cyan 90 E
+D1: magenta 240 S
+D2: blue 180 S
+grid:
+.. .. .. D1 ## D2 ..
+.. .. .. .. ## .. S1
+.. .. S2 .. S3 .. ..
+.. .. S4 .. .. .. ..
+.. .. .. .. S5 .. ..
+solution:
+.. .. .. D1 ## D2 ..
+.. L1 I1 L3 ## I0 S1
+.. I0 S2 R2 S3 I0 I0
+.. I0 S4 I0 .. I0 I0
+.. L0 R3 L3 S5 M0 L3

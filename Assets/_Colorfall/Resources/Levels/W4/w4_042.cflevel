@@ -1,0 +1,29 @@
+id: w4_042
+name: Rainbow Haven
+number: 42
+world: 4
+reservoir: 120
+inventory: M=1 R=1 T=1 L=6 I=7
+S1: green 240 W
+S2: cyan 60 E
+S3: yellow 60 S
+S4: cyan 60 E
+S5: yellow 60 E
+D1: green 240 S
+D2: green 240 S
+grid:
+D1 ## D2 __ __ __
+.. .. .. ## __ __
+.. S1 .. __ __ __
+__ l1 .. .. .. __
+S2 .. .. S3 .. __
+S4 .. .. .. .. ..
+__ S5 i1 .. .. ..
+solution:
+D1 ## D2 __ __ __
+I0 .. I0 ## __ __
+L0 S1 I0 __ __ __
+__ l1 M0 I1 L2 __
+S2 T0 L2 S3 I0 __
+S4 I1 L3 R1 L3 ..
+__ S5 i1 L3 .. ..

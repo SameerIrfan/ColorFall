@@ -1,0 +1,23 @@
+id: w4_025
+name: Hidden Cliff
+number: 25
+world: 4
+inventory: M=1 T=1 L=6 I=8
+S1: red 60 S
+S2: green 90 S
+S3: green 90 E
+S4: blue 60 N
+D1: green 180 S
+D2: violet 120 W
+grid:
+.. __ .. .. D1 l1 D2
+__ __ .. .. .. .. S1
+__ ## __ __ .. .. ..
+S2 __ __ .. .. .. ..
+.. .. .. .. S3 .. S4
+solution:
+.. __ .. .. D1 l1 D2
+__ __ .. .. I0 I0 S1
+__ ## __ __ I0 L0 M3
+S2 __ __ L1 T0 L2 I0
+L0 I1 I1 L3 S3 L3 S4

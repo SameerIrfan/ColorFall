@@ -1,0 +1,21 @@
+id: w2_043
+name: The Steady Flywheel
+number: 43
+world: 2
+inventory: M=1 Y=1 L=5 I=6
+S1: magenta 120 S
+S2: yellow 120 W
+D1: red 120 S
+D2: red 120 S
+grid:
+D1 .. .. .. .. ## ..
+.. .. .. .. D2 ## ..
+.. .. .. .. .. .. ..
+S1 .. .. .. .. .. ..
+.. .. .. .. i1 S2 ..
+solution:
+D1 .. .. .. .. ## ..
+I0 .. .. .. D2 ## ..
+L0 Y0 I1 I1 L3 .. ..
+S1 L0 L2 .. .. .. ..
+L0 I1 M0 I1 i1 S2 ..

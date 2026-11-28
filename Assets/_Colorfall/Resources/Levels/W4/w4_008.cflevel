@@ -1,0 +1,23 @@
+id: w4_008
+name: Sky Outpost
+number: 8
+world: 4
+inventory: T=2 L=7 I=4
+S1: orange 60 E
+S2: orange 60 N
+D1: orange 60 S
+D2: orange 60 S
+grid:
+D1 __ .. D2 ..
+.. .. .. .. ##
+l0 .. .. __ ..
+__ __ .. __ ..
+__ __ .. .. ..
+__ S1 .. .. S2
+solution:
+D1 __ .. D2 ..
+I0 L1 I1 L3 ##
+l0 T0 L2 __ ..
+__ __ I0 __ ..
+__ __ I0 L1 L2
+__ S1 T0 L3 S2

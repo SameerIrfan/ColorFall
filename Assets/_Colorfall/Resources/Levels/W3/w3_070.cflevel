@@ -1,0 +1,31 @@
+id: w3_070
+name: Echoing Lode
+number: 70
+world: 3
+reservoir: 120
+inventory: R=1 T=2 L=6 I=6
+S1: magenta 240 E
+S2: orange 180 N
+S3: magenta 120 E
+S4: magenta 60 S
+S5: violet 60 N
+S6: violet 60 N
+S7: magenta 60 W
+D1: violet 120 S
+D2: magenta 240 S
+D3: orange 180 S
+D4: magenta 240 S
+grid:
+.. D1 .. .. D2 D3
+.. .. D4 S1 .. S2
+.. .. l0 .. .. ..
+.. .. ## S3 .. ..
+.. .. .. S4 .. ..
+.. S5 S6 .. .. S7
+solution:
+.. D1 .. .. D2 D3
+.. I0 D4 S1 L3 S2
+.. I0 l0 I1 I1 L2
+.. I0 ## S3 I1 T3
+.. R0 L2 S4 L1 L3
+.. S5 S6 L0 T0 S7

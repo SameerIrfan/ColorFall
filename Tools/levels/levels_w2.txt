@@ -1,0 +1,505 @@
+=== w2_01
+id: w2_01
+name: The Brass Tank
+world: 2
+number: 1
+intro: A Reservoir holds 120 drops. Anything more overflows.
+reservoir: 120
+inventory: R=2 L=4 I=2
+S1: cyan 120 N
+S2: cyan 120 N
+D1: cyan 120 S
+D2: cyan 120 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+L1 L3 .. L0 L2
+R0 .. .. .. R0
+S1 .. .. .. S2
+=== w2_02
+id: w2_02
+name: Pooling
+world: 2
+number: 2
+intro: Three small springs fill one big flask.
+reservoir: 240
+inventory: R=1 I=4
+S1: cyan 80 E
+S2: cyan 80 N
+S3: cyan 80 W
+D1: cyan 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S3
+.. .. S2 .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 R0 I1 S3
+.. .. S2 .. ..
+=== w2_03
+id: w2_03
+name: Measured Pour
+world: 2
+number: 3
+intro: Each flask needs an exact amount. Split, then merge.
+inventory: Y=1 L=3 I=5 T=1
+S1: cyan 120 N
+S2: cyan 120 N
+D1: cyan 180 S
+D2: cyan 60 S
+grid:
+.. D2 .. .. D1 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. S1 .. .. S2 ..
+solution:
+.. D2 .. .. D1 ..
+L1 L3 .. .. I0 ..
+I0 .. .. .. I0 ..
+L0 Y0 I1 I1 T3 ..
+.. S1 .. .. S2 ..
+=== w2_04
+id: w2_04
+name: Gear Train
+world: 2
+number: 4
+intro: The fixed brass pipes are part of the route.
+inventory: I=2 L=5
+S1: magenta 120 E
+D1: magenta 120 S
+grid:
+.. .. .. .. ## D1
+.. .. .. .. i1 ..
+.. ## .. .. ## ..
+.. .. .. i0 .. ..
+.. ## .. .. .. ..
+S1 .. .. ## .. ..
+solution:
+.. .. .. .. ## D1
+.. .. .. L1 i1 L3
+.. ## .. I0 ## ..
+.. .. .. i0 .. ..
+.. ## L1 L3 .. ..
+S1 I1 L3 ## .. ..
+=== w2_05
+id: w2_05
+name: Copper Lines
+world: 2
+number: 5
+intro: Split a split to share one spring four ways.
+inventory: Y=3 L=6 I=6
+S1: cyan 120 N
+D1: cyan 30 S
+D2: cyan 30 S
+D3: cyan 30 S
+D4: cyan 30 S
+grid:
+D1 .. D2 .. D3 .. D4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. S1 .. .. ..
+solution:
+D1 .. D2 .. D3 .. D4
+I0 .. I0 .. I0 .. I0
+L0 Y0 L3 .. L0 Y0 L3
+.. L0 I1 Y0 I1 L3 ..
+.. .. .. S1 .. .. ..
+=== w2_06
+id: w2_06
+name: Workbench
+world: 2
+number: 6
+intro: Pool the Cyan, then mix it with Yellow.
+reservoir: 120
+inventory: R=1 L=1 I=3 M=1
+S1: cyan 60 E
+S2: cyan 60 N
+S3: yellow 120 W
+D1: green 240 S
+grid:
+.. .. .. D1 .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. S3
+S1 .. .. .. .. ..
+.. S2 .. .. .. ..
+solution:
+.. .. .. D1 .. ..
+.. .. .. I0 .. ..
+.. L1 I1 M0 I1 S3
+S1 R0 .. .. .. ..
+.. S2 .. .. .. ..
+=== w2_07
+id: w2_07
+name: Tight Quarters
+world: 2
+number: 7
+intro: Little room, few pieces. Think it through.
+inventory: M=1 I=1 L=3
+S1: yellow 120 E
+S2: magenta 120 W
+D1: red 240 E
+grid:
+D1 .. .. ##
+.. .. .. ..
+S1 .. .. S2
+## .. .. ..
+solution:
+D1 L2 .. ##
+.. L0 L2 ..
+S1 I1 M0 S2
+## .. .. ..
+=== w2_08
+id: w2_08
+name: Two Machines
+world: 2
+number: 8
+inventory: Y=1 L=4 I=8 M=1
+S1: cyan 120 N
+S2: yellow 120 N
+S3: magenta 120 N
+D1: cyan 60 S
+D2: cyan 60 S
+D3: red 240 S
+grid:
+D1 .. D2 .. .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. S1 .. .. S2 .. S3
+solution:
+D1 .. D2 .. .. D3 ..
+I0 .. I0 .. .. I0 ..
+I0 .. I0 .. .. I0 ..
+L0 Y0 L3 .. .. I0 ..
+.. I0 .. .. L1 M0 L2
+.. S1 .. .. S2 .. S3
+=== w2_09
+id: w2_09
+name: The Long Pipe
+world: 2
+number: 9
+intro: Only six corners for a winding route.
+inventory: I=9 L=6
+S1: cyan 120 E
+D1: cyan 120 E
+grid:
+D1 .. .. ..
+## ## ## ..
+.. .. i1 ..
+.. ## ## ##
+.. .. .. ..
+## ## ## ..
+S1 i1 .. ..
+solution:
+D1 I1 I1 L2
+## ## ## I0
+L1 I1 i1 L3
+I0 ## ## ##
+L0 I1 I1 L2
+## ## ## I0
+S1 i1 I1 L3
+=== w2_10
+id: w2_10
+name: The Crystal Fountain
+world: 2
+number: 10
+intro: Three springs, two new colours.
+inventory: Y=1 M=2 L=2 I=8
+S1: yellow 120 N
+S2: cyan 240 N
+S3: magenta 120 N
+D1: green 240 S
+D2: blue 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+.. I0 .. ## .. I0 ..
+.. I0 .. .. .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3
+=== w2_11
+id: w2_11
+name: Recipe Book
+world: 2
+number: 11
+intro: Not every chamber belongs in the machine.
+inventory: I=4 L=4 M=2
+S1: cyan 120 N
+S2: yellow 120 N
+S3: magenta 120 N
+D1: red 240 S
+D2: cyan 120 S
+grid:
+D2 .. .. .. D1
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. S2 .. S3
+solution:
+D2 .. .. .. D1
+I0 .. .. .. I0
+I0 .. .. L1 L3
+I0 .. L1 M0 L2
+S1 .. S2 .. S3
+=== w2_12
+id: w2_12
+name: Assembly Line
+world: 2
+number: 12
+intro: Mix, store, then share.
+reservoir: 240
+inventory: M=1 R=1 Y=1 I=7 L=2
+S1: cyan 120 E
+S2: yellow 120 W
+D1: green 120 S
+D2: green 120 S
+grid:
+D1 .. .. .. D2
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+D1 .. .. .. D2
+I0 .. .. .. I0
+L0 I1 Y0 I1 L3
+.. .. I0 .. ..
+.. .. R0 .. ..
+S1 I1 M0 I1 S2
+=== w2_13
+id: w2_13
+name: Shared Supply
+world: 2
+number: 13
+intro: One Yellow spring above, two chambers below.
+inventory: Y=1 L=4 M=2 I=2
+S1: cyan 120 E
+S2: yellow 240 S
+S3: magenta 120 W
+D1: green 240 N
+D2: red 240 N
+grid:
+.. .. .. S2 .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. .. .. .. S3
+.. .. .. .. .. .. ..
+.. D1 .. .. .. D2 ..
+solution:
+.. .. .. S2 .. .. ..
+.. .. L1 Y2 L2 .. ..
+S1 M2 L3 .. L0 M2 S3
+.. I0 .. .. .. I0 ..
+.. D1 .. .. .. D2 ..
+=== w2_14
+id: w2_14
+name: Clockwork
+world: 2
+number: 14
+intro: Around the gears and back again.
+inventory: Y=1 L=4 I=4 M=2
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+D1: green 240 S
+D2: blue 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. ## .. .. ..
+S2 .. .. ## .. .. S3
+.. .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. S1 .. .. ..
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. ## .. I0 ..
+S2 M0 L2 ## L1 M0 S3
+.. .. I0 ## I0 .. ..
+.. .. L0 Y0 L3 .. ..
+.. .. .. S1 .. .. ..
+=== w2_15
+id: w2_15
+name: Overflow Room
+world: 2
+number: 15
+intro: No spills allowed. Mind the Reservoir's capacity.
+waste: 0
+reservoir: 120
+inventory: R=1 T=1 I=6
+S1: cyan 120 E
+S2: cyan 60 W
+D1: cyan 180 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 T0 I1 S2
+=== w2_16
+id: w2_16
+name: Copper Garden
+world: 2
+number: 16
+intro: Five lamps, one spring.
+inventory: X=1 Y=2 I=9
+S1: cyan 300 N
+D1: cyan 100 S
+D2: cyan 50 S
+D3: cyan 50 N
+D4: cyan 50 S
+D5: cyan 50 N
+grid:
+.. .. .. D1 .. .. ..
+.. D2 .. .. .. D4 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. D3 .. S1 .. D5 ..
+solution:
+.. .. .. D1 .. .. ..
+.. D2 .. I0 .. D4 ..
+.. I0 .. I0 .. I0 ..
+.. Y3 I1 X0 I1 Y1 ..
+.. I0 .. I0 .. I0 ..
+.. D3 .. S1 .. D5 ..
+=== w2_17
+id: w2_17
+name: The Foundry
+world: 2
+number: 17
+intro: Every piece has exactly one place.
+reservoir: 120
+inventory: R=1 I=6 L=3 M=1 Y=1
+S1: cyan 60 E
+S2: cyan 60 N
+S3: yellow 120 W
+D1: green 120 S
+D2: green 120 S
+grid:
+.. .. D1 .. D2 .. ..
+## .. .. ## .. .. ##
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. S3
+## .. ## ## ## .. ..
+S1 .. .. .. .. ## ..
+.. S2 .. ## .. .. ..
+solution:
+.. .. D1 .. D2 .. ..
+## .. I0 ## I0 .. ##
+.. .. L0 Y0 L3 .. ..
+.. L1 I1 M0 I1 I1 S3
+## I0 ## ## ## .. ..
+S1 R0 .. .. .. ## ..
+.. S2 .. ## .. .. ..
+=== w2_18
+id: w2_18
+name: Night Shift
+world: 2
+number: 18
+intro: Store the Blue, then light three lamps.
+reservoir: 240
+inventory: M=1 R=1 X=1 I=7 L=2
+S1: magenta 120 E
+S2: cyan 120 W
+D1: blue 80 S
+D2: blue 80 S
+D3: blue 80 S
+grid:
+.. .. .. D1 .. .. ..
+.. D2 .. .. .. D3 ..
+.. .. .. .. .. .. ..
+## .. .. .. .. .. ##
+S1 .. .. .. .. .. S2
+.. .. .. .. .. .. ..
+solution:
+.. .. .. D1 .. .. ..
+.. D2 .. I0 .. D3 ..
+.. L0 I1 X0 I1 L3 ..
+## .. .. R0 .. .. ##
+S1 I1 I1 M0 I1 I1 S2
+.. .. .. .. .. .. ..
+=== w2_19
+id: w2_19
+name: Master Craftsman
+world: 2
+number: 19
+intro: Everything you have learned, in one machine.
+reservoir: 240
+inventory: M=2 Y=1 R=1 L=2 I=8
+S1: cyan 120 E
+S2: yellow 120 W
+S3: magenta 120 E
+S4: cyan 120 W
+D1: green 120 S
+D2: green 120 S
+D3: blue 240 S
+grid:
+D1 .. D2 .. .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. i0 ..
+.. .. .. ## .. .. ..
+.. i0 .. .. .. .. ..
+S1 .. S2 .. S3 .. S4
+solution:
+D1 .. D2 .. .. D3 ..
+I0 .. I0 .. .. I0 ..
+I0 .. I0 ## .. i0 ..
+L0 Y0 L3 ## .. I0 ..
+.. i0 .. .. .. R0 ..
+S1 M0 S2 .. S3 M0 S4
+=== w2_20
+id: w2_20
+name: The Great Restoration
+world: 2
+number: 20
+intro: Bring colour back to the whole workshop.
+reservoir: 240
+inventory: Y=2 M=2 R=1 X=1 L=4 I=9
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+D1: green 120 S
+D2: green 120 S
+D3: blue 80 S
+D4: blue 80 S
+D5: blue 80 S
+grid:
+D1 .. D2 .. D3 D5 D4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S2 .. .. .. .. .. S3
+.. .. .. S1 .. .. ..
+solution:
+D1 .. D2 .. D3 D5 D4
+I0 .. I0 .. I0 I0 I0
+L0 Y0 L3 .. L0 X0 L3
+.. I0 .. .. .. R0 ..
+S2 M0 I1 Y0 I1 M0 S3
+.. .. .. S1 .. .. ..

@@ -1,0 +1,21 @@
+id: w1_077
+name: Fresh Glade
+number: 77
+world: 1
+inventory: M=1 T=1 L=5 I=5
+S1: magenta 240 E
+S2: cyan 240 W
+D1: blue 240 S
+D2: blue 240 S
+grid:
+S1 .. .. S2 D1 ..
+D2 .. .. .. .. ..
+.. .. .. .. ## ..
+.. .. l3 .. .. ..
+.. .. .. .. .. ##
+solution:
+S1 M2 I1 S2 D1 ..
+D2 I0 L1 I1 L3 ..
+I0 L0 T3 .. ## ..
+L0 I1 l3 .. .. ..
+.. .. .. .. .. ##

@@ -1,0 +1,28 @@
+id: w4_039
+name: Hanging Skydock
+number: 39
+world: 4
+inventory: M=1 Y=1 T=1 L=7 I=5
+S1: cyan 60 S
+S2: cyan 60 N
+S3: cyan 120 N
+S4: yellow 120 E
+D1: cyan 60 S
+D2: cyan 60 S
+D3: green 240 W
+grid:
+## __ __ __ D1 S1
+__ __ ## D2 .. ..
+__ __ __ .. .. S2
+__ __ .. .. .. D3
+__ .. __ i0 .. ..
+.. .. __ .. .. S3
+__ S4 .. .. .. __
+solution:
+## __ __ __ D1 S1
+__ __ ## D2 Y3 T3
+__ __ __ L0 L3 S2
+__ __ .. L1 I1 D3
+__ .. __ i0 L1 L2
+.. .. __ L0 M3 S3
+__ S4 I1 I1 L3 __

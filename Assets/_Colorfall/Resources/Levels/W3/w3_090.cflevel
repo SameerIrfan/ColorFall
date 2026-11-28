@@ -1,0 +1,25 @@
+id: w3_090
+name: Winding Shard
+number: 90
+world: 3
+inventory: M=2 Y=1 T=1 L=9 I=4
+S1: cyan 60 E
+S2: yellow 60 S
+S3: cyan 120 E
+S4: magenta 60 W
+S5: yellow 60 N
+D1: red 120 S
+D2: cyan 120 S
+D3: green 120 S
+grid:
+D1 ## D2 ## D3 .. ..
+.. .. .. .. .. .. ..
+.. .. S1 .. .. __ ..
+S2 i0 S3 .. .. .. ..
+.. .. S4 .. .. .. S5
+solution:
+D1 ## D2 ## D3 .. ..
+L0 L2 L0 L2 I0 .. ..
+.. I0 S1 T3 I0 __ ..
+S2 i0 S3 Y1 I0 L1 L2
+L0 M0 S4 L0 M0 L3 S5

@@ -1,0 +1,23 @@
+id: w4_010
+name: Wandering Cove
+number: 10
+world: 4
+inventory: M=1 T=1 L=3 I=7
+S1: yellow 120 S
+S2: cyan 60 W
+S3: cyan 60 E
+D1: green 240 S
+grid:
+__ .. __ D1 .. S1
+__ .. .. l0 .. ..
+__ .. __ __ __ ..
+__ __ __ .. ## ..
+__ .. .. .. .. ..
+.. .. S2 S3 .. ..
+solution:
+__ .. __ D1 .. S1
+__ .. .. l0 I1 M3
+__ .. __ __ __ I0
+__ __ __ .. ## I0
+__ L1 I1 I1 I1 T3
+.. L0 S2 S3 I1 L3

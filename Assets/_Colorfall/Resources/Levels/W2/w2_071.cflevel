@@ -1,0 +1,28 @@
+id: w2_071
+name: Ironwood Assembly
+number: 71
+world: 2
+reservoir: 120
+inventory: R=2 L=9 I=6
+S1: cyan 60 S
+S2: green 60 N
+S3: blue 60 S
+S4: cyan 60 S
+S5: blue 60 N
+D1: cyan 120 S
+D2: green 60 S
+D3: blue 120 S
+grid:
+.. ## D1 S1 D2 ##
+.. .. .. .. S2 D3
+.. .. .. .. S3 i0
+.. .. .. .. .. ..
+S4 .. .. .. .. ..
+.. .. .. S5 .. ..
+solution:
+.. ## D1 S1 D2 ##
+.. L1 L3 I0 S2 D3
+.. L0 R3 L3 S3 i0
+.. .. I0 .. R1 L3
+S4 .. I0 L1 L3 ..
+L0 I1 L3 S5 .. ..

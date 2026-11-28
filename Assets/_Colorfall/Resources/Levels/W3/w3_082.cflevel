@@ -1,0 +1,26 @@
+id: w3_082
+name: The Twilight Stalactite
+number: 82
+world: 3
+inventory: M=3 L=5 I=4
+S1: cyan 60 W
+S2: magenta 120 N
+S3: magenta 120 W
+S4: magenta 60 N
+S5: yellow 60 E
+S6: magenta 60 W
+D1: violet 240 S
+D2: magenta 120 S
+D3: magenta 120 W
+grid:
+.. S1 .. .. ##
+.. D1 D2 .. ..
+.. .. S2 .. D3
+.. .. .. .. S3
+S4 S5 .. .. S6
+solution:
+L1 S1 .. .. ##
+I0 D1 D2 .. ..
+I0 I0 S2 L1 D3
+M1 M0 L2 L0 S3
+S4 S5 M0 I1 S6

@@ -1,0 +1,26 @@
+id: w3_089
+name: Glowing Well
+number: 89
+world: 3
+inventory: M=1 Y=1 T=1 L=8 I=6
+S1: green 60 N
+S2: orange 480 E
+S3: yellow 60 E
+S4: magenta 60 W
+D1: orange 240 S
+D2: orange 240 S
+D3: green 60 S
+D4: red 60 S
+D5: red 60 W
+grid:
+D1 D2 .. D3 D4 .. ..
+.. .. .. S1 .. .. ..
+.. S2 .. .. l3 .. D5
+.. .. .. .. .. .. ..
+.. ## S3 .. .. .. S4
+solution:
+D1 D2 .. D3 D4 .. ..
+I0 L0 L2 S1 I0 .. ..
+I0 S2 T3 L1 l3 L1 D5
+L0 I1 L3 L0 Y0 L3 ..
+.. ## S3 I1 M0 I1 S4

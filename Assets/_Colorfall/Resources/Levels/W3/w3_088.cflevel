@@ -1,0 +1,27 @@
+id: w3_088
+name: Echoing Arch
+number: 88
+world: 3
+inventory: M=2 T=2 L=7 I=5
+S1: yellow 60 S
+S2: magenta 60 N
+S3: blue 90 W
+S4: blue 90 N
+S5: yellow 60 E
+S6: yellow 60 W
+D1: orange 240 S
+D2: blue 180 S
+grid:
+.. .. D1 ## ..
+D2 S1 .. .. ..
+.. .. .. .. ..
+.. S2 .. .. ..
+.. S3 .. i1 ..
+S4 S5 .. .. S6
+solution:
+.. .. D1 ## ..
+D2 S1 L0 L2 ..
+I0 M1 L2 I0 ..
+I0 S2 L0 M0 L2
+T1 S3 L1 i1 L3
+S4 S5 T0 I1 S6

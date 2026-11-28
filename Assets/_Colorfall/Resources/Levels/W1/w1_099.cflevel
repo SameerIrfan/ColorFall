@@ -1,0 +1,25 @@
+id: w1_099
+name: Secret Petal
+number: 99
+world: 1
+inventory: M=1 T=1 L=8 I=6
+S1: cyan 60 E
+S2: cyan 60 E
+S3: magenta 120 E
+D1: blue 240 S
+grid:
+D1 .. ## S1 .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. S2 ..
+.. ## .. .. .. ..
+.. S3 .. .. ## ##
+.. .. .. .. .. ..
+solution:
+D1 .. ## S1 L2 ..
+L0 I1 I1 L2 T1 L2
+.. .. L1 M0 L3 I0
+.. .. I0 .. S2 L3
+.. ## I0 .. .. ..
+.. S3 L3 .. ## ##
+.. .. .. .. .. ..

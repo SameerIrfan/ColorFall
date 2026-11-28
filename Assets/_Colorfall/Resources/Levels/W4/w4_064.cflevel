@@ -1,0 +1,26 @@
+id: w4_064
+name: Rainbow Orchard
+number: 64
+world: 4
+inventory: M=2 Y=1 L=8 I=5
+S1: yellow 90 S
+S2: magenta 90 N
+S3: yellow 180 W
+D1: orange 180 S
+D2: orange 180 S
+grid:
+.. __ __ D1 __
+D2 __ __ .. ..
+.. .. __ .. __
+.. .. .. .. __
+S1 .. .. .. __
+.. .. .. .. ##
+S2 .. .. .. S3
+solution:
+.. __ __ D1 __
+D2 __ __ I0 ..
+L0 L2 __ I0 __
+.. I0 .. I0 __
+S1 L0 Y0 L3 __
+M1 L2 L0 L2 ##
+S2 L0 I1 M0 S3

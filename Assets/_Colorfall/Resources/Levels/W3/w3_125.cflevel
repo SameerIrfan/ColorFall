@@ -1,0 +1,31 @@
+id: w3_125
+name: Hollow Throne
+number: 125
+world: 3
+inventory: M=4 L=9 I=10
+S1: magenta 180 E
+S2: yellow 60 S
+S3: red 60 W
+S4: cyan 60 E
+S5: magenta 60 W
+S6: yellow 60 N
+S7: magenta 60 N
+D1: magenta 180 S
+D2: orange 120 S
+D3: violet 240 S
+grid:
+.. D1 D2 __ .. D3 ..
+S1 .. .. .. .. .. ##
+S2 l1 .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. S3 .. S4 .. S5 ..
+.. .. .. .. l0 .. ..
+S6 ## .. S7 ## .. ##
+solution:
+.. D1 D2 __ .. D3 ..
+S1 L3 I0 .. .. I0 ##
+S2 l1 L3 .. .. I0 ..
+M1 L3 L1 I1 I1 M0 L2
+L0 S3 I0 S4 M2 S5 I0
+L1 I1 M0 L2 l0 I1 L3
+S6 ## .. S7 ## .. ##

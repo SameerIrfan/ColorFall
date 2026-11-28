@@ -1,0 +1,29 @@
+id: w4_124
+name: Misty Cloud
+number: 124
+world: 4
+inventory: M=4 L=12 I=8
+S1: yellow 60 W
+S2: cyan 60 W
+S3: magenta 60 N
+S4: magenta 60 N
+S5: magenta 90 N
+S6: yellow 90 E
+D1: violet 240 S
+D2: red 180 S
+grid:
+D1 .. .. S1 .. S2 D2
+.. S3 .. .. .. .. ..
+.. .. .. .. S4 .. __
+__ __ __ ## .. .. ..
+__ .. .. .. .. .. ..
+__ __ __ __ __ .. S5
+__ __ __ __ S6 .. ##
+solution:
+D1 L1 M2 S1 L1 S2 D2
+I0 S3 L0 M2 M3 L1 L3
+L0 I1 I1 L3 S4 I0 __
+__ __ __ ## L1 M0 L2
+__ .. .. .. L0 L2 I0
+__ __ __ __ __ I0 S5
+__ __ __ __ S6 L3 ##

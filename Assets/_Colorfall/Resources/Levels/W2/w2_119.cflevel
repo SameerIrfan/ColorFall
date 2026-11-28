@@ -1,0 +1,30 @@
+id: w2_119
+name: Whirring Spindle
+number: 119
+world: 2
+inventory: M=1 Y=1 T=1 L=8 I=9
+S1: green 120 W
+S2: yellow 180 N
+S3: cyan 180 W
+D1: green 60 S
+D2: green 180 S
+D3: green 60 E
+D4: green 180 E
+grid:
+.. .. D1 D2 ..
+D3 .. .. .. ..
+.. .. .. S1 ..
+D4 .. .. .. ..
+.. .. .. .. ..
+## .. .. .. ##
+.. .. .. .. ..
+S2 ## .. .. S3
+solution:
+.. .. D1 D2 ..
+D3 L2 I0 L0 L2
+.. L0 T0 S1 I0
+D4 I1 I1 Y0 L3
+.. .. .. I0 ..
+## .. .. I0 ##
+L1 I1 L2 I0 ..
+S2 ## L0 M0 S3

@@ -1,0 +1,25 @@
+id: w2_10
+name: The Crystal Fountain
+world: 2
+number: 10
+intro: Three springs, two new colours.
+inventory: Y=1 M=2 L=2 I=8
+S1: yellow 120 N
+S2: cyan 240 N
+S3: magenta 120 N
+D1: green 240 S
+D2: blue 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+.. I0 .. ## .. I0 ..
+.. I0 .. .. .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3

@@ -1,0 +1,22 @@
+id: w1_063
+name: Mossy Orchid
+number: 63
+world: 1
+inventory: Y=1 L=4 I=5
+S1: magenta 360 W
+S2: cyan 240 N
+D1: magenta 180 S
+D2: cyan 240 S
+D3: magenta 180 S
+grid:
+.. D1 D2 D3
+.. .. .. ..
+.. S1 S2 ..
+.. .. .. ..
+.. .. .. ..
+solution:
+.. D1 D2 D3
+L1 L3 I0 I0
+Y3 S1 S2 I0
+L0 I1 I1 L3
+.. .. .. ..

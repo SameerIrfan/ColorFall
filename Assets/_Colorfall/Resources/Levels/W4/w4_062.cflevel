@@ -1,0 +1,26 @@
+id: w4_062
+name: Windy Orchard
+number: 62
+world: 4
+inventory: M=3 L=7 I=5
+S1: cyan 60 E
+S2: magenta 60 W
+S3: yellow 60 E
+S4: magenta 60 N
+D1: violet 240 S
+grid:
+D1 S1 .. i1 S2
+.. .. .. S3 l2
+.. .. .. .. ..
+__ .. .. .. ..
+## __ __ .. ..
+__ __ __ .. ..
+__ .. __ S4 __
+solution:
+D1 S1 M2 i1 S2
+L0 L2 I0 S3 l2
+.. L0 M3 .. I0
+__ .. L0 I1 M3
+## __ __ .. I0
+__ __ __ L1 L3
+__ .. __ S4 __

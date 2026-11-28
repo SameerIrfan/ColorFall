@@ -1,0 +1,23 @@
+id: w3_07
+name: Glow Worms
+world: 3
+number: 7
+intro: One Yellow spring, two recipes.
+inventory: M=2 Y=1 I=5 L=2
+S1: cyan 120 E
+S2: red 120 W
+S3: yellow 240 N
+D1: green 240 S
+D2: orange 240 S
+grid:
+.. D1 .. .. D2 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+.. .. S3 .. .. ..
+solution:
+.. D1 .. .. D2 ..
+.. I0 .. .. I0 ..
+.. I0 .. .. I0 ..
+S1 M0 Y0 I1 M0 S2
+.. .. S3 .. .. ..

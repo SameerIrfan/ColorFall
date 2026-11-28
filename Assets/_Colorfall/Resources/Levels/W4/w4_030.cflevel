@@ -1,0 +1,25 @@
+id: w4_030
+name: High Cloud
+number: 30
+world: 4
+inventory: M=1 T=1 L=8 I=5
+S1: blue 60 E
+S2: violet 60 N
+S3: red 60 E
+S4: violet 60 E
+D1: violet 120 S
+D2: violet 120 E
+grid:
+__ __ D1 ## __ ..
+__ __ .. .. i1 ..
+D2 .. S1 .. .. ..
+.. .. .. .. S2 ..
+.. __ __ .. __ ..
+.. .. S3 .. S4 ..
+solution:
+__ __ D1 ## __ ..
+__ __ L0 I1 i1 L2
+D2 L2 S1 L2 L1 T3
+.. L0 I1 M3 S2 I0
+.. __ __ I0 __ I0
+.. .. S3 L3 S4 L3

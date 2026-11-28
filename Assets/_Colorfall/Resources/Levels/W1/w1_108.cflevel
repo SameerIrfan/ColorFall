@@ -1,0 +1,23 @@
+id: w1_108
+name: The Velvet Trellis
+number: 108
+world: 1
+inventory: M=1 Y=1 L=8 I=8
+S1: magenta 120 S
+S2: cyan 120 E
+D1: blue 120 S
+D2: blue 120 W
+grid:
+.. D1 .. .. .. ..
+## .. .. .. ## ..
+.. .. .. .. .. D2
+.. .. .. .. .. S1
+.. .. .. .. .. ..
+## .. .. S2 .. ..
+solution:
+.. D1 .. .. .. ..
+## I0 .. .. ## ..
+.. I0 .. .. L1 D2
+.. I0 L1 I1 L3 S1
+.. I0 Y3 I1 I1 M3
+## L0 L3 S2 I1 L3

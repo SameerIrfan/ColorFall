@@ -1,0 +1,32 @@
+id: w4_118
+name: Soaring Waterfall
+number: 118
+world: 4
+reservoir: 120
+inventory: M=2 Y=1 R=1 L=7 I=11
+S1: yellow 60 W
+S2: yellow 60 W
+S3: magenta 120 S
+S4: yellow 240 S
+S5: yellow 120 E
+D1: orange 240 S
+D2: yellow 120 S
+D3: orange 240 S
+grid:
+D1 D2 __ D3 ## __ __
+.. .. S1 .. __ .. ..
+.. .. S2 .. .. .. __
+.. .. .. .. .. __ __
+__ __ ## .. .. __ __
+__ __ __ __ i0 __ S3
+.. S4 __ .. .. .. ..
+__ l0 .. .. S5 .. ..
+solution:
+D1 D2 __ D3 ## __ __
+I0 R0 S1 I0 __ .. ..
+I0 L0 S2 Y3 L2 .. __
+L0 I1 I1 L3 I0 __ __
+__ __ ## .. I0 __ __
+__ __ __ __ i0 __ S3
+.. S4 __ L1 M0 I1 M3
+__ l0 I1 L3 S5 I1 L3

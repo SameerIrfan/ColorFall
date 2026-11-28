@@ -1,0 +1,23 @@
+id: w3_023
+name: Sunken Lantern
+number: 23
+world: 3
+inventory: M=1 T=1 L=5 I=5
+S1: red 120 E
+S2: yellow 120 W
+S3: orange 180 E
+D1: orange 120 S
+D2: orange 180 S
+D3: orange 120 S
+grid:
+D1 S1 .. S2 D2
+.. .. .. D3 ..
+.. .. .. .. ..
+.. .. ## S3 ..
+.. .. .. .. ..
+solution:
+D1 S1 M2 S2 D2
+L0 I1 T3 D3 I0
+.. .. L0 L3 I0
+.. .. ## S3 L3
+.. .. .. .. ..

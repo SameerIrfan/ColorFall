@@ -1,0 +1,20 @@
+id: w1_03
+name: Fixed Stones
+world: 1
+number: 3
+intro: Brass-plated pipes are fixed in place. Build around them.
+inventory: I=3 L=2
+S1: cyan 120 N
+D1: cyan 120 S
+grid:
+.. .. .. D1 ..
+.. .. .. .. ..
+.. i1 .. .. ##
+.. .. ## .. ..
+S1 .. .. .. ..
+solution:
+.. .. .. D1 ..
+.. .. .. I0 ..
+L1 i1 I1 L3 ##
+I0 .. ## .. ..
+S1 .. .. .. ..

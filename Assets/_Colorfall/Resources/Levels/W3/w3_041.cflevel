@@ -1,0 +1,25 @@
+id: w3_041
+name: The Echoing Passage
+number: 41
+world: 3
+inventory: M=1 T=1 L=7 I=6
+S1: cyan 120 S
+S2: yellow 120 N
+S3: green 60 N
+S4: green 60 N
+D1: green 240 S
+D2: green 120 S
+grid:
+D1 S1 .. .. ## D2
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. l0 .. ..
+.. .. .. .. .. ..
+.. S2 ## S3 S4 ..
+solution:
+D1 S1 .. .. ## D2
+L0 M3 .. L1 I1 L3
+.. I0 L1 T3 .. ..
+.. I0 I0 l0 L2 ..
+.. I0 L0 L2 I0 ..
+.. S2 ## S3 S4 ..

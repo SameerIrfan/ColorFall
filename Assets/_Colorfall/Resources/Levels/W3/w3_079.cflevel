@@ -1,0 +1,27 @@
+id: w3_079
+name: Velvet Spire
+number: 79
+world: 3
+reservoir: 120
+inventory: M=1 R=1 T=1 L=6 I=8
+S1: yellow 240 S
+S2: red 60 E
+S3: red 60 W
+S4: yellow 120 N
+S5: blue 60 W
+D1: orange 240 S
+D2: yellow 120 S
+D3: blue 60 S
+D4: yellow 120 S
+grid:
+## D1 D2 S1 S2 .. S3
+D3 .. .. .. D4 .. l2
+.. .. .. .. .. S4 ..
+.. .. .. .. i1 .. ..
+.. S5 .. __ .. .. ..
+solution:
+## D1 D2 S1 S2 R2 S3
+D3 I0 L0 T3 D4 M1 l2
+I0 I0 .. L0 L3 S4 I0
+I0 L0 I1 I1 i1 I1 L3
+L0 S5 .. __ .. .. ..

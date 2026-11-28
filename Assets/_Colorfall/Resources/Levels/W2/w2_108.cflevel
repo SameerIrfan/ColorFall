@@ -1,0 +1,24 @@
+id: w2_108
+name: Humming Clock
+number: 108
+world: 2
+inventory: M=1 T=2 L=7 I=8
+S1: magenta 60 S
+S2: cyan 480 W
+S3: cyan 60 N
+D1: cyan 120 S
+D2: blue 120 S
+D3: cyan 120 S
+D4: cyan 240 S
+grid:
+.. D1 .. .. .. D2 S1
+.. l3 D3 D4 .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. ## ..
+.. .. .. .. .. S2 S3
+solution:
+.. D1 .. .. .. D2 S1
+L1 l3 D3 D4 .. I0 I0
+I0 .. I0 L0 L2 L0 M3
+L0 T2 L3 ## I0 ## I0
+.. L0 I1 I1 T0 S2 S3

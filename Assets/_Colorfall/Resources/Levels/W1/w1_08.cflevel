@@ -1,0 +1,21 @@
+id: w1_08
+name: Fork in the Glass
+world: 1
+number: 8
+intro: A T-Junction can split a stream too.
+inventory: T=1 I=3 L=2
+S1: cyan 120 N
+D1: cyan 60 S
+D2: cyan 60 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. S1 .. ..
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+.. L0 T2 L3 ..
+.. .. I0 .. ..
+.. .. S1 .. ..

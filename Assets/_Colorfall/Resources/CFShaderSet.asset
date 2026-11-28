@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ef12da5a095361d44b42b399a02415b9, type: 3}
+  m_Name: CFShaderSet
+  m_EditorClassIdentifier: Colorfall.Game::Colorfall.Visual.CFShaderSet
+  ceramic: {fileID: 4800000, guid: 07f644ab1f8382545a5491d91d9e2bfd, type: 3}
+  glass: {fileID: 4800000, guid: 99a8aa5b16b9af84d8bc39d0b365ecf2, type: 3}
+  liquid: {fileID: 4800000, guid: 9d20d0d9edfe5e1478d93f82906e0b85, type: 3}
+  background: {fileID: 4800000, guid: 20c23599b197c3e46aa3f12736d3b6dd, type: 3}
+  particle: {fileID: 4800000, guid: b64d1e48a818f0743b99f397f80ebf40, type: 3}
+  unlit: {fileID: 4800000, guid: 4b91cd9aca4998e4c9eeb9805eb31812, type: 3}

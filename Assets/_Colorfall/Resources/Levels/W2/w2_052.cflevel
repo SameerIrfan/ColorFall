@@ -1,0 +1,28 @@
+id: w2_052
+name: Copper Sprocket
+number: 52
+world: 2
+reservoir: 120
+inventory: R=1 T=1 L=4 I=8
+S1: magenta 60 S
+S2: yellow 60 W
+S3: yellow 120 N
+S4: yellow 60 E
+D1: yellow 240 S
+D2: magenta 60 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+## .. .. .. ..
+.. .. S1 .. ..
+.. i0 .. .. ..
+.. .. .. .. S2
+S3 S4 .. .. ##
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+## I0 .. I0 ..
+.. I0 S1 I0 ..
+.. i0 L0 L3 ..
+L1 T0 I1 R3 S2
+S3 S4 I1 L3 ##

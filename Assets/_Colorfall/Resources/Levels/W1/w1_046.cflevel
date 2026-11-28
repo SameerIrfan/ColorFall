@@ -1,0 +1,20 @@
+id: w1_046
+name: Sunlit Orchid
+number: 46
+world: 1
+inventory: T=1 L=5 I=3
+S1: yellow 120 N
+S2: cyan 60 E
+S3: cyan 60 W
+D1: yellow 120 S
+D2: cyan 120 W
+grid:
+## .. D1 .. ..
+.. .. .. .. D2
+S1 .. .. .. ..
+S2 .. .. S3 ..
+solution:
+## .. D1 .. ..
+L1 I1 L3 L1 D2
+S1 L1 I1 L3 ..
+S2 T0 I1 S3 ..

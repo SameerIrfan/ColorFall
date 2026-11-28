@@ -1,0 +1,26 @@
+id: w3_055
+name: Molten Shard
+number: 55
+world: 3
+inventory: M=1 T=2 L=7 I=5
+S1: orange 120 W
+S2: yellow 60 S
+S3: magenta 120 S
+S4: yellow 60 E
+D1: red 120 S
+D2: red 120 W
+D3: orange 120 E
+grid:
+D1 .. ## .. ..
+.. .. .. .. D2
+D3 S1 .. .. ..
+.. .. .. .. S2
+S3 .. l2 S4 ..
+.. .. .. .. l3
+solution:
+D1 .. ## .. ..
+L0 I1 L2 L1 D2
+D3 S1 I0 I0 ..
+.. L1 T0 L3 S2
+S3 L0 l2 S4 T3
+L0 I1 M0 I1 l3

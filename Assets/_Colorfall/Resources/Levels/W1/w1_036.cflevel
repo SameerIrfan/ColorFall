@@ -1,0 +1,23 @@
+id: w1_036
+name: The Wandering Daisy
+number: 36
+intro: Tip: open pipe ends spill. Every opening must lead somewhere.
+world: 1
+inventory: M=1 L=7 I=3
+S1: magenta 60 S
+S2: yellow 60 E
+D1: red 120 W
+grid:
+.. .. .. D1
+.. .. .. S1
+.. ## .. ..
+.. .. .. ..
+.. .. .. ..
+.. S2 .. ..
+solution:
+.. .. L1 D1
+.. .. I0 S1
+.. ## I0 I0
+.. .. L0 M3
+.. .. L1 L3
+.. S2 L3 ..

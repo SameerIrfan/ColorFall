@@ -1,0 +1,10 @@
+{
+ "panel": 70,
+ "card": 70,
+ "rounded": 70,
+ "rounded_small": 32,
+ "shadow": 110,
+ "pill_rim": 68,
+ "pill_body": 68,
+ "pill_gloss": 68
+}

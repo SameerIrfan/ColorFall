@@ -1,0 +1,28 @@
+id: w4_095
+name: The Cloudy Rope Bridge
+number: 95
+world: 4
+inventory: M=3 L=11 I=6
+S1: cyan 240 E
+S2: yellow 60 S
+S3: magenta 60 N
+S4: cyan 60 E
+S5: magenta 60 N
+D1: cyan 240 S
+D2: violet 240 W
+grid:
+__ D1 __ __ __ ..
+__ .. .. .. .. D2
+__ S1 l3 i0 __ S2
+__ .. .. .. .. ..
+__ __ .. .. .. S3
+## .. .. S4 .. ..
+.. __ .. .. .. S5
+solution:
+__ D1 __ __ __ ..
+__ L0 L2 L1 I1 D2
+__ S1 l3 i0 __ S2
+__ .. .. I0 L1 M3
+__ __ L1 M0 L3 S3
+## .. I0 S4 M2 L2
+.. __ L0 I1 L3 S5

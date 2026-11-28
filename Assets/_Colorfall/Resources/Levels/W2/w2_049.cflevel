@@ -1,0 +1,23 @@
+id: w2_049
+name: The Warm Manifold
+number: 49
+world: 2
+inventory: M=1 T=1 L=6 I=5
+S1: cyan 60 W
+S2: cyan 60 E
+S3: yellow 60 W
+S4: yellow 120 E
+D1: green 240 S
+D2: yellow 60 E
+grid:
+.. ## .. D1 l1 S1
+.. .. .. .. .. ..
+D2 .. .. .. S2 ..
+.. .. .. .. .. ..
+## .. .. S3 S4 ..
+solution:
+.. ## .. D1 l1 S1
+.. .. .. I0 L0 L2
+D2 I1 L2 I0 S2 T3
+.. .. I0 L0 I1 M3
+## .. L0 S3 S4 L3

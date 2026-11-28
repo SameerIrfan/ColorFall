@@ -1,0 +1,27 @@
+id: w1_122
+name: Mossy Pergola
+number: 122
+world: 1
+inventory: M=1 T=1 L=11 I=7
+S1: red 240 N
+S2: magenta 90 S
+S3: cyan 90 W
+S4: cyan 240 N
+D1: blue 180 S
+D2: red 240 S
+D3: cyan 120 S
+D4: cyan 120 W
+grid:
+D1 D2 D3 .. ..
+.. S1 .. .. D4
+.. .. .. .. ##
+S2 .. .. .. ..
+.. .. .. .. ..
+.. S3 .. S4 ..
+solution:
+D1 D2 D3 .. ..
+I0 S1 I0 L1 D4
+L0 L2 I0 I0 ##
+S2 I0 L0 T0 L2
+M1 L3 .. L1 L3
+L0 S3 .. S4 ..

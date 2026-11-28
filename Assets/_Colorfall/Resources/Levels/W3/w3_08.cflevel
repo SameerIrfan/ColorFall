@@ -1,0 +1,23 @@
+id: w3_08
+name: Prism Split
+world: 3
+number: 8
+intro: A Cross shares its stream between all three other openings.
+inventory: X=1 M=1 I=6 L=2 T=1
+S1: red 180 E
+S2: yellow 180 W
+D1: orange 120 S
+D2: orange 120 S
+D3: orange 120 S
+grid:
+.. .. D2 .. ..
+D1 .. .. .. D3
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D2 .. ..
+D1 .. I0 .. D3
+L0 I1 X0 I1 L3
+.. .. I0 .. ..
+S1 I1 M0 I1 S2

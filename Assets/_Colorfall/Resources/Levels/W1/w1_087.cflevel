@@ -1,0 +1,25 @@
+id: w1_087
+name: Spring Path
+number: 87
+world: 1
+inventory: T=2 L=5 I=4
+S1: red 60 N
+S2: magenta 60 N
+S3: magenta 60 N
+S4: magenta 60 E
+S5: magenta 60 N
+D1: red 60 S
+D2: magenta 120 S
+D3: magenta 120 E
+grid:
+.. .. ## D1 D2
+D3 .. .. S1 ..
+.. .. .. .. ..
+.. .. .. .. ..
+S2 S3 S4 .. S5
+solution:
+.. .. ## D1 D2
+D3 I1 L2 S1 I0
+.. .. I0 .. I0
+L1 T2 L3 L1 T3
+S2 S3 S4 L3 S5

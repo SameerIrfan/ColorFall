@@ -1,0 +1,24 @@
+id: w3_092
+name: The Winding Cavern
+number: 92
+world: 3
+inventory: M=2 Y=1 L=9 I=7
+S1: blue 120 E
+S2: yellow 60 E
+S3: magenta 60 W
+D1: violet 120 E
+D2: violet 120 S
+grid:
+D1 .. ## .. D2 ## ##
+.. i0 .. .. .. .. ..
+.. .. .. __ i0 .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. .. S2 .. S3
+solution:
+D1 L2 ## .. D2 ## ##
+.. i0 .. .. I0 .. ..
+L1 Y1 .. __ i0 .. ..
+I0 L0 I1 I1 L3 .. ..
+L0 I1 L2 L1 I1 L2 ..
+S1 I1 M0 L3 S2 M0 S3

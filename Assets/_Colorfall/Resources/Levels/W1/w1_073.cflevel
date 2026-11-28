@@ -1,0 +1,24 @@
+id: w1_073
+name: The Twin Bloom
+number: 73
+world: 1
+inventory: T=1 L=10 I=4
+S1: green 120 N
+S2: cyan 180 N
+S3: cyan 90 N
+S4: cyan 90 E
+D1: green 120 S
+D2: cyan 180 S
+D3: cyan 180 S
+grid:
+.. D1 D2 .. ..
+D3 S1 .. ## ..
+S2 .. .. .. ..
+.. .. .. .. ..
+S3 .. .. S4 ..
+solution:
+.. D1 D2 .. ..
+D3 S1 I0 ## ..
+S2 L1 L3 .. ..
+L1 T3 L1 I1 L2
+S3 L0 L3 S4 L3

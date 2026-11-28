@@ -1,0 +1,27 @@
+id: w4_041
+name: Soaring Perch
+number: 41
+world: 4
+reservoir: 120
+inventory: M=1 R=1 T=1 L=10 I=6
+S1: orange 60 W
+S2: orange 60 W
+S3: yellow 60 S
+S4: red 60 N
+D1: orange 240 S
+grid:
+__ __ D1 .. S1 __
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. __ __ .. S2
+S3 .. __ .. __ ..
+.. .. .. __ __ __
+S4 __ __ __ .. ##
+solution:
+__ __ D1 L1 S1 __
+L1 I1 L3 R2 L2 ..
+T1 I1 I1 L3 I0 ..
+L0 L2 __ __ L0 S2
+S3 I0 __ .. __ ..
+M1 L3 .. __ __ __
+S4 __ __ __ .. ##

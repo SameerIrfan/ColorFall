@@ -1,0 +1,28 @@
+id: w4_067
+name: Weightless Outpost
+number: 67
+world: 4
+inventory: M=2 T=1 L=9 I=6
+S1: yellow 180 S
+S2: cyan 90 W
+S3: cyan 180 N
+S4: yellow 90 E
+D1: green 180 S
+D2: green 180 S
+D3: green 180 S
+grid:
+.. .. D1 D2 D3 ..
+S1 .. .. .. .. __
+.. .. __ .. .. __
+.. .. __ .. __ __
+__ i0 ## .. l1 S2
+__ .. __ .. .. __
+.. S3 S4 .. .. ..
+solution:
+.. .. D1 D2 D3 ..
+S1 L1 T0 L3 I0 __
+M1 L3 __ L1 L3 __
+L0 L2 __ I0 __ __
+__ i0 ## I0 l1 S2
+__ I0 __ L0 M3 __
+.. S3 S4 I1 L3 ..

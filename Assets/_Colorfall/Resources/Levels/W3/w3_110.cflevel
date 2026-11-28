@@ -1,0 +1,28 @@
+id: w3_110
+name: Lantern Tunnel
+number: 110
+world: 3
+inventory: M=1 X=1 T=2 L=9 I=9
+S1: magenta 240 W
+S2: yellow 60 S
+S3: cyan 180 E
+D1: magenta 240 E
+D2: green 120 S
+D3: cyan 60 W
+D4: cyan 60 W
+grid:
+D1 .. .. D2 .. D3
+.. .. ## .. .. D4
+__ .. S1 .. .. ..
+.. ## .. .. .. ..
+.. S2 ## .. .. ..
+.. .. .. .. .. ..
+.. .. S3 .. .. ..
+solution:
+D1 L2 .. D2 L1 D3
+.. I0 ## I0 T1 D4
+__ L0 S1 I0 L0 L2
+.. ## .. I0 L1 T3
+.. S2 ## I0 I0 I0
+.. L0 I1 M0 X2 L3
+.. .. S3 I1 L3 ..

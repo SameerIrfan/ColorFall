@@ -1,0 +1,23 @@
+id: w3_026
+name: The Opal Seam
+number: 26
+world: 3
+inventory: M=1 T=1 L=5 I=6
+S1: yellow 60 E
+S2: red 60 W
+D1: orange 60 S
+D2: orange 60 S
+grid:
+.. .. .. D1 .. .. ##
+D2 .. .. i0 .. .. ..
+.. .. .. .. .. ## ..
+.. .. .. .. ## .. ..
+__ .. .. .. .. .. ..
+.. .. S1 .. .. .. S2
+solution:
+.. .. .. D1 .. .. ##
+D2 .. .. i0 .. .. ..
+L0 I1 L2 I0 .. ## ..
+.. .. T1 L3 ## .. ..
+__ .. L0 I1 I1 L2 ..
+.. .. S1 I1 I1 M0 S2

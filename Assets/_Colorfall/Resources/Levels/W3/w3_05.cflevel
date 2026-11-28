@@ -1,0 +1,23 @@
+id: w3_05
+name: Ember Pool
+world: 3
+number: 5
+intro: A Reservoir gathers two small springs into one stream.
+reservoir: 120
+inventory: R=1 M=1 I=5 L=1
+S1: red 60 E
+S2: red 60 W
+S3: yellow 120 S
+D1: orange 240 W
+grid:
+.. .. S3 .. ..
+.. .. .. .. ..
+.. .. .. .. D1
+## .. .. .. ##
+S1 .. .. .. S2
+solution:
+.. .. S3 .. ..
+.. .. I0 .. ..
+.. .. M1 I1 D1
+## .. I0 .. ##
+S1 I1 R0 I1 S2

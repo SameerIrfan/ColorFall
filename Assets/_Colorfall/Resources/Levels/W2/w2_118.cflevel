@@ -1,0 +1,27 @@
+id: w2_118
+name: Ticking Pressure Line
+number: 118
+world: 2
+reservoir: 120
+inventory: M=1 Y=1 R=1 L=10 I=7
+S1: yellow 240 S
+S2: blue 60 W
+S3: blue 60 N
+S4: cyan 60 E
+S5: yellow 60 W
+D1: blue 120 S
+D2: yellow 120 S
+D3: yellow 120 W
+D4: green 120 W
+grid:
+D1 .. .. D2 S1 .. D3
+.. ## .. .. .. .. ..
+.. .. .. .. ## .. D4
+.. .. .. .. S2 .. ..
+S3 .. .. .. S4 .. S5
+solution:
+D1 .. .. D2 S1 L1 D3
+I0 ## .. L0 Y2 L3 ..
+L0 I1 I1 L2 ## L1 D4
+L1 I1 L2 R0 S2 I0 ..
+S3 .. L0 L3 S4 M0 S5

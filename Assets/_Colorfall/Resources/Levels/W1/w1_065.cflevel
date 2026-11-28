@@ -1,0 +1,20 @@
+id: w1_065
+name: Winding Lawn
+number: 65
+world: 1
+inventory: M=1 L=4 I=10
+S1: yellow 60 S
+S2: cyan 60 N
+D1: green 120 S
+grid:
+S1 .. ## .. ..
+.. D1 .. .. ..
+.. .. .. .. S2
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+S1 .. ## .. ..
+I0 D1 L1 I1 L2
+I0 I0 I0 .. S2
+I0 I0 I0 .. ..
+L0 M0 L3 .. ..

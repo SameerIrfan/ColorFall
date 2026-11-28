@@ -1,0 +1,19 @@
+id: w1_100
+name: The Lantern Fern
+number: 100
+world: 1
+inventory: M=1 Y=1 L=8 I=7
+S1: yellow 240 N
+S2: cyan 240 N
+D1: green 240 S
+D2: green 240 S
+grid:
+D1 .. .. .. .. ..
+.. .. .. .. D2 S1
+.. .. .. S2 .. ..
+.. .. .. .. .. ##
+solution:
+D1 .. .. L1 I1 L2
+I0 L1 I1 M3 D2 S1
+Y3 L3 .. S2 I0 ..
+L0 I1 I1 I1 L3 ##

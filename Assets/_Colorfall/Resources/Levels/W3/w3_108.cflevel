@@ -1,0 +1,31 @@
+id: w3_108
+name: Starlit Hall
+number: 108
+world: 3
+inventory: M=4 L=6 I=7
+S1: yellow 60 E
+S2: magenta 60 W
+S3: red 90 S
+S4: yellow 120 N
+S5: red 60 E
+S6: yellow 60 W
+S7: blue 90 W
+D1: orange 240 S
+D2: violet 180 S
+D3: orange 120 S
+grid:
+S1 .. S2 D1 D2 S3
+D3 .. .. .. .. ..
+.. S4 S5 .. S6 i0
+.. .. .. l3 .. ..
+.. ## .. ## .. ##
+.. ## .. .. .. S7
+__ .. .. .. .. ..
+solution:
+S1 M2 S2 D1 D2 S3
+D3 M1 I1 L3 L0 M3
+I0 S4 S5 M2 S6 i0
+L0 I1 I1 l3 L1 L3
+.. ## .. ## I0 ##
+.. ## .. .. L0 S7
+__ .. .. .. .. ..

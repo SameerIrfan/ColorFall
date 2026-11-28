@@ -1,0 +1,26 @@
+id: w2_091
+name: Busy Toolbox
+number: 91
+world: 2
+inventory: M=1 Y=1 T=1 L=6 I=11
+S1: magenta 120 W
+S2: cyan 60 S
+S3: cyan 60 S
+D1: blue 120 S
+D2: blue 120 S
+grid:
+D1 .. ## D2 .. ..
+.. ## .. .. .. ..
+.. .. .. .. ## ..
+.. .. .. .. .. ..
+.. S1 .. .. .. S2
+.. .. .. .. S3 ..
+.. i1 .. i1 .. ..
+solution:
+D1 .. ## D2 .. ..
+I0 ## .. I0 .. ..
+I0 .. .. I0 ## ..
+L0 I1 Y0 L3 .. ..
+L1 S1 I0 .. .. S2
+M1 I1 L3 .. S3 I0
+L0 i1 I1 i1 T0 L3

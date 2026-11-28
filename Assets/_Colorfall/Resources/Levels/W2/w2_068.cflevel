@@ -1,0 +1,28 @@
+id: w2_068
+name: Busy Rivet
+number: 68
+world: 2
+inventory: M=1 T=2 L=3 I=7
+S1: yellow 120 W
+S2: red 60 N
+S3: magenta 60 E
+S4: magenta 60 W
+D1: red 120 S
+D2: red 120 S
+D3: red 60 E
+grid:
+## ## D1 .. ..
+.. .. .. .. D2
+.. .. .. ## ..
+D3 .. .. .. l3
+.. i0 .. .. S1
+.. .. .. .. ..
+.. S2 S3 .. S4
+solution:
+## ## D1 .. ..
+.. .. I0 .. D2
+.. .. I0 ## I0
+D3 L2 T1 I1 l3
+.. i0 I0 L1 S1
+.. I0 L0 M3 ..
+.. S2 S3 T0 S4

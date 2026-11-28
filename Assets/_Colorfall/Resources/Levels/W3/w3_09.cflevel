@@ -1,0 +1,22 @@
+id: w3_09
+name: Fault Line
+world: 3
+number: 9
+intro: Half the Red lights a lamp, the other half becomes Orange.
+inventory: Y=1 M=1 L=5 I=4
+S1: red 240 N
+S2: yellow 120 N
+D1: red 120 S
+D2: orange 240 S
+grid:
+D1 .. .. ## D2 ..
+.. .. .. ## .. ..
+.. .. .. .. i0 ..
+.. .. .. .. .. ..
+## .. S1 .. .. S2
+solution:
+D1 .. .. ## D2 ..
+L0 L2 .. ## I0 ..
+.. I0 .. .. i0 ..
+.. L0 Y0 I1 M0 L2
+## .. S1 .. .. S2

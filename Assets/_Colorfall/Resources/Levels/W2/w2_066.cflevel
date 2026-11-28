@@ -1,0 +1,26 @@
+id: w2_066
+name: Smoky Boiler
+number: 66
+intro: Tip: a Mixing Chamber only makes a full batch when both sides get equal amounts.
+world: 2
+reservoir: 240
+inventory: M=1 Y=1 R=1 L=5 I=4
+S1: green 120 S
+S2: green 120 W
+S3: cyan 60 N
+S4: yellow 60 E
+D1: green 120 S
+D2: green 120 S
+D3: green 120 E
+grid:
+.. .. ## D1 .. ..
+.. .. D2 .. .. ..
+D3 .. .. .. .. l2
+S1 .. S2 .. .. S3
+.. .. S4 .. .. ..
+solution:
+.. .. ## D1 .. ..
+.. .. D2 I0 .. ..
+D3 Y0 L3 I0 L1 l2
+S1 R0 S2 I0 I0 S3
+L0 L3 S4 M0 L3 ..

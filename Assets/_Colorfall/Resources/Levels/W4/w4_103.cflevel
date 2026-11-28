@@ -1,0 +1,29 @@
+id: w4_103
+name: Golden Cove
+number: 103
+world: 4
+inventory: M=1 Y=1 T=2 L=7 I=9
+S1: magenta 60 S
+S2: cyan 240 S
+S3: magenta 60 W
+S4: cyan 120 W
+D1: blue 120 S
+D2: cyan 120 S
+D3: cyan 120 S
+D4: blue 120 W
+grid:
+S1 D1 D2 S2 D3 __ __
+.. .. .. .. .. .. D4
+.. .. .. .. .. .. __
+.. S3 __ .. __ __ ..
+.. .. .. .. __ ## ..
+.. __ __ __ __ .. ##
+.. S4 __ __ __ .. __
+solution:
+S1 D1 D2 S2 D3 __ __
+I0 I0 L0 T0 L3 L1 D4
+I0 L0 I1 Y0 I1 L3 __
+T1 S3 __ I0 __ __ ..
+M1 I1 I1 L3 __ ## ..
+I0 __ __ __ __ .. ##
+L0 S4 __ __ __ .. __

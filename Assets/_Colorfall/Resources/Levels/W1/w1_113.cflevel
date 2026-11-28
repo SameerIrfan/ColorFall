@@ -1,0 +1,27 @@
+id: w1_113
+name: Morning Bud
+number: 113
+world: 1
+inventory: M=1 T=1 L=6 I=6
+S1: yellow 60 S
+S2: blue 180 E
+S3: blue 90 N
+S4: blue 90 N
+S5: cyan 60 N
+D1: blue 180 S
+D2: blue 180 S
+D3: green 120 W
+grid:
+.. D1 D2 .. ..
+.. .. .. .. D3
+## .. .. .. S1
+S2 .. .. .. ..
+.. .. .. .. ..
+.. S3 S4 S5 ..
+solution:
+.. D1 D2 .. ..
+.. I0 I0 L1 D3
+## I0 I0 I0 S1
+S2 L3 I0 L0 M3
+.. L1 T3 L1 L3
+.. S3 S4 S5 ..

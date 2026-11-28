@@ -1,0 +1,25 @@
+id: w2_061
+name: Oiled Toolbox
+number: 61
+world: 2
+inventory: M=2 L=10 I=4
+S1: magenta 60 E
+S2: cyan 60 N
+S3: magenta 60 W
+S4: yellow 60 E
+D1: blue 120 E
+D2: red 120 E
+grid:
+D1 .. .. S1 ..
+D2 .. .. .. ..
+.. .. i1 .. S2
+.. .. .. .. S3
+.. .. .. .. ..
+.. .. S4 .. ##
+solution:
+D1 I1 L2 S1 L2
+D2 L2 L0 I1 M3
+.. L0 i1 L2 S2
+.. .. L1 M0 S3
+.. .. L0 L2 ..
+.. .. S4 L3 ##

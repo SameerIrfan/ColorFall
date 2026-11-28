@@ -1,0 +1,29 @@
+id: w2_117
+name: Steady Pressure Line
+number: 117
+world: 2
+reservoir: 120
+inventory: M=1 R=1 T=1 L=14 I=4
+S1: blue 240 N
+S2: blue 120 E
+S3: cyan 60 S
+S4: magenta 60 W
+S5: yellow 60 E
+S6: yellow 60 W
+D1: blue 240 S
+D2: blue 240 E
+D3: yellow 120 W
+grid:
+## .. .. D1 .. ..
+.. ## .. .. .. S1
+D2 .. S2 .. .. D3
+S3 .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. S4 S5 .. S6
+solution:
+## .. .. D1 L1 L2
+.. ## .. L0 L3 S1
+D2 L2 S2 L2 L1 D3
+S3 L0 L2 I0 I0 ..
+I0 L1 T0 L3 I0 ..
+L0 M0 S4 S5 R0 S6

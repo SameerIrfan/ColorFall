@@ -1,0 +1,31 @@
+id: w4_106
+name: Lofty Balloon
+number: 106
+intro: Tip: open pipe ends spill. Every opening must lead somewhere.
+world: 4
+reservoir: 180
+inventory: M=2 Y=1 R=1 L=11 I=6
+S1: magenta 90 W
+S2: magenta 90 N
+S3: cyan 60 S
+S4: cyan 180 N
+S5: magenta 60 E
+D1: blue 120 S
+D2: blue 180 W
+D3: blue 180 W
+grid:
+D1 __ .. .. S1 .. D2
+.. .. .. S2 .. .. ..
+S3 .. .. i1 .. __ __
+.. .. S4 __ .. .. D3
+.. __ S5 .. .. ## __
+.. .. .. .. __ __ ##
+__ __ .. __ __ __ __
+solution:
+D1 __ L1 R3 S1 L1 D2
+L0 L2 I0 S2 L1 L3 ..
+S3 I0 M1 i1 Y1 __ __
+M1 L3 S4 __ L0 I1 D3
+I0 __ S5 L2 .. ## __
+L0 I1 I1 L3 __ __ ##
+__ __ .. __ __ __ __

@@ -1,0 +1,25 @@
+id: w2_065
+name: Measured Piston
+number: 65
+world: 2
+reservoir: 240
+inventory: M=2 R=1 L=6 I=5
+S1: magenta 60 S
+S2: cyan 60 N
+S3: cyan 60 S
+S4: magenta 60 E
+D1: blue 240 S
+grid:
+.. ## D1 .. .. S1
+## .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. S2
+S3 .. .. .. .. ..
+.. .. .. l3 S4 ..
+solution:
+.. ## D1 .. .. S1
+## .. L0 I1 L2 I0
+.. .. .. .. R0 M3
+.. .. .. .. I0 S2
+S3 .. .. L1 M0 L2
+L0 I1 I1 l3 S4 L3

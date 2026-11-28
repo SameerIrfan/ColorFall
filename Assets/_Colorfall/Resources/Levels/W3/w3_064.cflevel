@@ -1,0 +1,26 @@
+id: w3_064
+name: Amethyst Passage
+number: 64
+world: 3
+inventory: M=2 T=1 L=7 I=6
+S1: cyan 120 E
+S2: blue 60 S
+S3: yellow 120 N
+S4: blue 60 N
+S5: red 120 E
+D1: violet 240 S
+D2: green 240 E
+grid:
+S1 .. D1 .. .. .. ..
+D2 .. .. .. .. .. ..
+S2 S3 .. .. __ ## ..
+.. .. .. .. ## ## ..
+.. .. .. .. .. .. ..
+S4 l0 .. .. S5 .. ..
+solution:
+S1 L2 D1 .. .. .. ..
+D2 M3 I0 .. .. .. ..
+S2 S3 I0 .. __ ## ..
+T1 L2 I0 .. ## ## ..
+I0 M1 L3 L1 I1 L2 ..
+S4 l0 I1 L3 S5 L3 ..

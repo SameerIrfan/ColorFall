@@ -1,0 +1,25 @@
+id: w2_067
+name: Precise Lathe
+number: 67
+world: 2
+inventory: M=1 T=1 L=10 I=5
+S1: blue 90 W
+S2: magenta 90 W
+S3: cyan 90 N
+S4: blue 90 N
+D1: blue 180 S
+D2: blue 180 S
+grid:
+.. i1 .. D1 D2
+.. S1 .. .. ..
+.. .. .. S2 ..
+.. S3 .. .. ..
+.. .. .. .. ..
+.. S4 .. ## ..
+solution:
+L1 i1 L2 D1 D2
+T1 S1 L0 L3 I0
+I0 L1 M2 S2 I0
+I0 S3 L0 I1 L3
+L0 L2 .. .. ..
+.. S4 .. ## ..

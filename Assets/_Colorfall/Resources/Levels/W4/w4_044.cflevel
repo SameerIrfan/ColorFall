@@ -1,0 +1,27 @@
+id: w4_044
+name: Drifting Perch
+number: 44
+world: 4
+inventory: M=2 L=7 I=6
+S1: red 90 W
+S2: orange 180 E
+S3: blue 90 W
+S4: red 90 S
+S5: yellow 90 E
+D1: orange 180 S
+D2: violet 180 S
+D3: orange 180 W
+grid:
+__ D1 .. S1 D2 .. ..
+## .. .. .. .. .. D3
+S2 .. .. .. S3 .. __
+.. __ .. .. __ .. S4
+__ __ __ __ .. .. ..
+__ __ .. __ S5 .. ..
+solution:
+__ D1 L1 S1 D2 .. ..
+## I0 M1 I1 L3 L1 D3
+S2 L3 L0 I1 S3 I0 __
+.. __ .. .. __ I0 S4
+__ __ __ __ .. L0 M3
+__ __ .. __ S5 I1 L3

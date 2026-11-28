@@ -1,0 +1,31 @@
+id: w2_125
+name: Precise Toolbox
+number: 125
+world: 2
+inventory: M=2 T=2 L=9 I=9
+S1: cyan 60 S
+S2: cyan 240 S
+S3: green 240 W
+S4: yellow 240 W
+S5: green 120 N
+S6: yellow 60 W
+S7: blue 180 N
+D1: green 240 S
+D2: green 240 S
+D3: blue 180 S
+D4: green 240 S
+D5: green 240 E
+grid:
+D1 ## D2 .. .. .. ..
+.. .. .. .. D3 D4 ..
+D5 .. .. S1 .. .. ##
+S2 .. .. .. .. .. S3
+.. .. .. .. .. .. ..
+.. S4 S5 .. S6 S7 ..
+solution:
+D1 ## D2 .. .. .. ..
+L0 L2 I0 .. D3 D4 ..
+D5 T3 I0 S1 I0 I0 ##
+S2 I0 I0 I0 I0 L0 S3
+M1 L3 T1 M3 L0 L2 ..
+L0 S4 S5 L0 S6 S7 ..

@@ -1,0 +1,26 @@
+id: w4_075
+name: Wandering Waterfall
+number: 75
+world: 4
+inventory: M=3 L=7 I=5
+S1: yellow 120 S
+S2: yellow 60 S
+S3: red 60 W
+S4: yellow 60 E
+S5: magenta 60 W
+D1: orange 240 E
+D2: orange 120 S
+grid:
+D1 .. __ __ __ D2 __
+S1 .. __ __ __ .. S2
+.. .. ## .. __ .. ..
+.. .. __ __ .. l1 ..
+__ .. __ .. ## .. S3
+S4 .. .. .. S5 __ ..
+solution:
+D1 L2 __ __ __ D2 __
+S1 I0 __ __ __ I0 S2
+M1 L3 ## .. __ L0 M3
+L0 L2 __ __ .. l1 L3
+__ I0 __ .. ## L0 S3
+S4 M0 I1 I1 S5 __ ..

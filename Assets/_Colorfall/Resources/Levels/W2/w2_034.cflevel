@@ -1,0 +1,24 @@
+id: w2_034
+name: Gleaming Flywheel
+number: 34
+world: 2
+reservoir: 120
+inventory: M=1 R=1 L=8 I=2
+S1: magenta 120 N
+S2: cyan 60 E
+S3: cyan 60 W
+D1: blue 240 E
+grid:
+D1 .. ## .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+## l1 .. .. ..
+.. .. .. .. S1
+.. S2 .. .. S3
+solution:
+D1 L2 ## .. ..
+.. I0 .. .. ..
+.. L0 L2 .. ..
+## l1 M0 I1 L2
+.. L0 R3 L2 S1
+.. S2 L3 L0 S3

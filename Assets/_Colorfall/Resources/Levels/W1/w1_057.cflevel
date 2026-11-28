@@ -1,0 +1,22 @@
+id: w1_057
+name: Silver Seedling
+number: 57
+world: 1
+inventory: T=1 L=6 I=6
+S1: red 60 S
+S2: red 60 N
+D1: red 120 W
+grid:
+.. .. .. .. ##
+.. .. .. .. D1
+.. .. .. .. ..
+.. .. S1 ## ..
+S2 .. .. .. ..
+.. .. .. .. ..
+solution:
+.. L1 I1 L2 ##
+L1 T3 .. L0 D1
+I0 I0 .. .. ..
+I0 I0 S1 ## ..
+S2 L0 L3 .. ..
+.. .. .. .. ..

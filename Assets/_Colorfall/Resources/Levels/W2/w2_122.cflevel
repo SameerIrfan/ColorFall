@@ -1,0 +1,30 @@
+id: w2_122
+name: Old Loft
+number: 122
+world: 2
+inventory: M=1 T=2 L=9 I=10
+S1: magenta 60 E
+S2: cyan 60 W
+S3: red 90 N
+S4: red 90 N
+S5: cyan 120 E
+D1: blue 60 S
+D2: red 180 E
+D3: blue 60 W
+D4: cyan 120 E
+grid:
+.. D1 S1 .. .. S2
+.. .. .. .. .. ..
+D2 .. .. .. .. D3
+D4 .. .. .. .. ##
+.. .. S3 S4 S5 ..
+.. .. .. .. .. ..
+## ## .. .. .. ..
+solution:
+.. D1 S1 M2 I1 S2
+.. L0 I1 T0 L2 ..
+D2 I1 I1 L2 L0 D3
+D4 L2 L1 T3 .. ##
+.. I0 S3 S4 S5 L2
+.. L0 I1 I1 I1 L3
+## ## .. .. .. ..

@@ -1,0 +1,23 @@
+id: w3_027
+name: Lost Spring
+number: 27
+world: 3
+inventory: M=1 Y=1 L=6 I=6
+S1: magenta 120 S
+S2: orange 120 N
+S3: yellow 120 W
+D1: red 120 S
+D2: red 120 E
+D3: orange 120 S
+grid:
+.. ## .. .. D1
+D2 .. .. D3 ..
+S1 .. .. S2 i0
+.. .. .. .. ..
+.. .. S3 .. ..
+solution:
+.. ## .. .. D1
+D2 I1 L2 D3 I0
+S1 L1 Y1 S2 i0
+M1 L3 L0 I1 L3
+L0 I1 S3 .. ..

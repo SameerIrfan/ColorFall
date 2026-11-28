@@ -1,0 +1,22 @@
+id: w3_06
+name: Amethyst Lamp
+world: 3
+number: 6
+intro: No Blue spring here. Make it from Cyan and Magenta.
+inventory: M=2 L=2 I=4
+S1: cyan 120 E
+S2: magenta 120 W
+S3: red 240 W
+D1: violet 480 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. S3
+S1 .. S2 .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+.. L1 M0 I1 S3
+S1 M0 S2 .. ..

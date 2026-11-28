@@ -1,0 +1,480 @@
+=== w3_01
+id: w3_01
+name: First Ember
+world: 3
+number: 1
+intro: Red and Yellow make Orange. Feed one into each side of the chamber.
+inventory: M=1 I=4
+S1: red 120 E
+S2: yellow 120 W
+D1: orange 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 M0 I1 S2
+=== w3_02
+id: w3_02
+name: Violet Seam
+world: 3
+number: 2
+intro: Blue and Red make Violet.
+inventory: M=1 I=3 L=2
+S1: blue 120 E
+S2: red 120 N
+D1: violet 240 S
+grid:
+.. D1 .. .. ..
+.. .. .. .. ..
+S1 .. .. .. ..
+.. .. .. .. ..
+.. .. .. S2 ..
+solution:
+.. D1 .. .. ..
+.. I0 .. .. ..
+S1 M0 I1 L2 ..
+.. .. .. I0 ..
+.. .. .. S2 ..
+=== w3_03
+id: w3_03
+name: Twin Lanterns
+world: 3
+number: 3
+intro: Mix once, then share the Orange between two lanterns.
+inventory: M=1 Y=1 I=5 L=2
+S1: red 120 E
+S2: yellow 120 W
+D1: orange 120 S
+D2: orange 120 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+.. L0 Y0 L3 ..
+.. .. I0 .. ..
+S1 I1 M0 I1 S2
+=== w3_04
+id: w3_04
+name: Kindling
+world: 3
+number: 4
+intro: Mixed colours can be mixed again. Brew Red first, then add Yellow.
+inventory: M=2 I=4 L=1
+S1: yellow 120 E
+S2: magenta 120 W
+S3: yellow 240 S
+D1: orange 480 W
+grid:
+.. S3 .. .. ..
+.. .. .. .. D1
+.. .. .. .. ..
+S1 .. S2 .. ..
+solution:
+.. S3 .. .. ..
+.. M1 I1 I1 D1
+.. I0 .. .. ..
+S1 M0 S2 .. ..
+=== w3_05
+id: w3_05
+name: Ember Pool
+world: 3
+number: 5
+intro: A Reservoir gathers two small springs into one stream.
+reservoir: 120
+inventory: R=1 M=1 I=5 L=1
+S1: red 60 E
+S2: red 60 W
+S3: yellow 120 S
+D1: orange 240 W
+grid:
+.. .. S3 .. ..
+.. .. .. .. ..
+.. .. .. .. D1
+## .. .. .. ##
+S1 .. .. .. S2
+solution:
+.. .. S3 .. ..
+.. .. I0 .. ..
+.. .. M1 I1 D1
+## .. I0 .. ##
+S1 I1 R0 I1 S2
+=== w3_06
+id: w3_06
+name: Amethyst Lamp
+world: 3
+number: 6
+intro: No Blue spring here. Make it from Cyan and Magenta.
+inventory: M=2 L=2 I=4
+S1: cyan 120 E
+S2: magenta 120 W
+S3: red 240 W
+D1: violet 480 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. S3
+S1 .. S2 .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+.. L1 M0 I1 S3
+S1 M0 S2 .. ..
+=== w3_07
+id: w3_07
+name: Glow Worms
+world: 3
+number: 7
+intro: One Yellow spring, two recipes.
+inventory: M=2 Y=1 I=5 L=2
+S1: cyan 120 E
+S2: red 120 W
+S3: yellow 240 N
+D1: green 240 S
+D2: orange 240 S
+grid:
+.. D1 .. .. D2 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+.. .. S3 .. .. ..
+solution:
+.. D1 .. .. D2 ..
+.. I0 .. .. I0 ..
+.. I0 .. .. I0 ..
+S1 M0 Y0 I1 M0 S2
+.. .. S3 .. .. ..
+=== w3_08
+id: w3_08
+name: Prism Split
+world: 3
+number: 8
+intro: A Cross shares its stream between all three other openings.
+inventory: X=1 M=1 I=6 L=2 T=1
+S1: red 180 E
+S2: yellow 180 W
+D1: orange 120 S
+D2: orange 120 S
+D3: orange 120 S
+grid:
+.. .. D2 .. ..
+D1 .. .. .. D3
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D2 .. ..
+D1 .. I0 .. D3
+L0 I1 X0 I1 L3
+.. .. I0 .. ..
+S1 I1 M0 I1 S2
+=== w3_09
+id: w3_09
+name: Fault Line
+world: 3
+number: 9
+intro: Half the Red lights a lamp, the other half becomes Orange.
+inventory: Y=1 M=1 L=5 I=4
+S1: red 240 N
+S2: yellow 120 N
+D1: red 120 S
+D2: orange 240 S
+grid:
+D1 .. .. ## D2 ..
+.. .. .. ## .. ..
+.. .. .. .. i0 ..
+.. .. .. .. .. ..
+## .. S1 .. .. S2
+solution:
+D1 .. .. ## D2 ..
+L0 L2 .. ## I0 ..
+.. I0 .. .. i0 ..
+.. L0 Y0 I1 M0 L2
+## .. S1 .. .. S2
+=== w3_10
+id: w3_10
+name: Sunset Pair
+world: 3
+number: 10
+intro: Split the Red: Orange on one side, Violet on the other.
+inventory: M=2 Y=1 I=6 L=2
+S1: yellow 120 N
+S2: red 240 N
+S3: blue 120 N
+D1: orange 240 S
+D2: violet 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. ## .. .. ..
+.. .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. ## .. I0 ..
+.. I0 .. ## .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3
+=== w3_11
+id: w3_11
+name: Winding Seam
+world: 3
+number: 11
+intro: The long way round is the only way.
+inventory: M=1 I=10 L=6
+S1: red 120 E
+S2: yellow 120 W
+D1: orange 240 E
+grid:
+D1 .. .. .. .. ..
+## ## ## ## .. ..
+.. .. .. .. .. ..
+.. .. ## ## ## ##
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+solution:
+D1 I1 I1 I1 L2 ..
+## ## ## ## I0 ..
+.. L1 I1 I1 L3 ..
+.. I0 ## ## ## ##
+.. L0 L2 .. .. ..
+S1 I1 M0 I1 I1 S2
+=== w3_12
+id: w3_12
+name: Slow Ember
+world: 3
+number: 12
+intro: Three trickles of Red fill the pool before they meet the Yellow.
+reservoir: 240
+inventory: R=1 M=1 I=5 L=3
+S1: red 80 E
+S2: red 80 N
+S3: red 80 W
+S4: yellow 240 E
+D1: orange 480 S
+grid:
+.. .. .. .. D1
+.. S4 .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S3
+.. .. S2 .. ..
+solution:
+.. .. .. .. D1
+.. S4 L2 .. I0
+.. .. M1 I1 L3
+.. .. I0 .. ..
+S1 I1 R0 I1 S3
+.. .. S2 .. ..
+=== w3_13
+id: w3_13
+name: Royal Violet
+world: 3
+number: 13
+intro: Three springs, three chambers, one colour.
+inventory: M=3 Y=1 I=6 L=4
+S1: yellow 120 N
+S2: magenta 240 N
+S3: cyan 120 N
+D1: violet 480 S
+grid:
+.. .. .. D1 .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. .. .. D1 .. .. ..
+.. L1 I1 M0 I1 L2 ..
+.. I0 .. .. .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3
+=== w3_14
+id: w3_14
+name: Twin Furnaces
+world: 3
+number: 14
+intro: Brew the Red in the middle, then send it both ways.
+inventory: M=3 Y=1 I=6 L=1
+S1: yellow 120 E
+S2: magenta 120 W
+S3: yellow 120 E
+S4: blue 120 W
+D1: orange 240 S
+D2: violet 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+S3 .. .. .. .. .. S4
+.. S1 .. .. .. S2 ..
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+S3 M0 I1 Y0 I1 M0 S4
+.. S1 I1 M0 I1 S2 ..
+=== w3_15
+id: w3_15
+name: The Spectrum Vein
+world: 3
+number: 15
+intro: Green, Orange and Violet, side by side.
+inventory: M=3 Y=2 I=3 L=2
+S1: cyan 120 N
+S2: yellow 240 N
+S3: red 240 N
+S4: blue 120 N
+D1: green 240 S
+D2: orange 240 S
+D3: violet 240 S
+grid:
+.. D1 .. D2 .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. S2 .. S3 .. S4
+solution:
+.. D1 .. D2 .. D3 ..
+.. I0 .. I0 .. I0 ..
+L1 M0 Y0 M0 Y0 M0 L2
+S1 .. S2 .. S3 .. S4
+=== w3_16
+id: w3_16
+name: Deep Garden
+world: 3
+number: 16
+intro: Cyan feeds a Green garden and a Violet crystal.
+inventory: M=3 Y=1 I=6 L=2
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+S4: red 240 S
+D1: green 240 S
+D2: violet 480 W
+grid:
+## .. .. .. S4 .. ##
+.. .. .. .. .. .. ..
+.. .. D1 .. .. .. D2
+.. .. .. .. .. .. ..
+S2 .. .. .. .. .. S3
+## .. .. S1 .. .. ##
+solution:
+## .. .. .. S4 .. ##
+.. .. .. .. I0 .. ..
+.. .. D1 .. M1 I1 D2
+.. .. I0 .. I0 .. ..
+S2 I1 M0 Y0 M0 I1 S3
+## .. .. S1 .. .. ##
+=== w3_17
+id: w3_17
+name: Confluence
+world: 3
+number: 17
+intro: Two Orange streams join at the fixed junction.
+inventory: M=2 Y=1 I=6 L=3
+S1: red 120 E
+S2: yellow 240 N
+S3: red 120 W
+D1: orange 480 S
+grid:
+.. .. .. D1 .. .. ..
+.. .. .. t0 .. .. ..
+.. .. .. ## .. .. ..
+S1 .. .. .. .. .. S3
+.. .. .. S2 .. .. ..
+solution:
+.. .. .. D1 .. .. ..
+.. L1 I1 t0 I1 L2 ..
+.. I0 .. ## .. I0 ..
+S1 M0 I1 Y0 I1 M0 S3
+.. .. .. S2 .. .. ..
+=== w3_18
+id: w3_18
+name: Twilight Forge
+world: 3
+number: 18
+intro: Blue is made in the corner. Red is shared down the middle.
+inventory: M=3 Y=1 I=7 L=2
+S1: yellow 120 N
+S2: red 240 N
+S3: cyan 60 N
+S4: magenta 60 S
+D1: orange 240 S
+D2: violet 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. S4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 S4
+.. I0 .. .. .. I0 I0
+L1 M0 I1 Y0 I1 M0 M3
+S1 .. .. S2 .. .. S3
+=== w3_19
+id: w3_19
+name: The Geode
+world: 3
+number: 19
+intro: Brew Red, brew Orange, then light all three crystals.
+inventory: M=2 X=1 L=4 I=5
+S1: yellow 120 E
+S2: magenta 120 W
+S3: yellow 240 N
+D1: orange 160 S
+D2: orange 160 S
+D3: orange 160 S
+grid:
+## .. D1 D2 D3 .. ##
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. .. ..
+S1 .. S2 ## .. S3 ..
+solution:
+## .. D1 D2 D3 .. ##
+.. .. L0 X0 L3 .. ..
+.. L1 I1 M0 I1 L2 ..
+.. I0 .. ## .. I0 ..
+S1 M0 S2 ## .. S3 ..
+=== w3_20
+id: w3_20
+name: Heart of the Mountain
+world: 3
+number: 20
+intro: Every colour, every chamber. Wake the whole cavern.
+reservoir: 240
+inventory: R=1 X=1 M=4 Y=2 L=3 I=5
+S1: cyan 120 N
+S2: yellow 120 E
+S3: yellow 120 W
+S4: red 240 N
+S5: cyan 60 N
+S6: magenta 60 S
+D1: green 80 S
+D2: green 80 S
+D3: green 80 S
+D4: orange 240 S
+D5: violet 240 S
+grid:
+.. .. .. D4 .. D5 ..
+D1 D2 D3 .. .. .. ..
+.. .. .. .. .. .. S6
+.. .. .. .. .. .. ..
+S1 S2 .. S3 S4 .. S5
+solution:
+.. .. .. D4 .. D5 ..
+D1 D2 D3 I0 .. I0 ..
+L0 X0 L3 I0 .. I0 S6
+L1 M0 Y0 M0 Y0 M0 M3
+S1 S2 R0 S3 S4 .. S5

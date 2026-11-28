@@ -1,0 +1,25 @@
+id: w3_096
+name: Hollow Tunnel
+number: 96
+intro: Tip: when stuck, work backwards from each destination.
+world: 3
+inventory: M=2 T=1 L=11 I=7
+S1: yellow 60 W
+S2: magenta 60 W
+S3: blue 120 E
+D1: violet 120 S
+D2: violet 120 W
+grid:
+.. D1 ## .. .. D2
+.. .. .. .. .. ..
+.. S1 .. .. .. __
+.. .. .. .. .. ..
+.. .. S2 S3 .. ..
+## .. .. .. .. ..
+solution:
+.. D1 ## .. L1 D2
+.. L0 T2 I1 L3 ..
+L1 S1 I0 .. .. __
+I0 .. L0 I1 L2 ..
+L0 M2 S2 S3 M0 L2
+## L0 I1 I1 I1 L3

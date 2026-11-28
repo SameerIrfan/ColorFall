@@ -1,0 +1,20 @@
+id: w4_001
+name: Sky Beacon
+number: 1
+intro: The isles float apart. Pipes can only stand on solid ground.
+world: 4
+inventory: M=1 Y=1 L=4 I=4
+S1: red 60 E
+S2: blue 60 W
+D1: violet 60 S
+D2: violet 60 S
+grid:
+S1 .. .. S2 D1
+D2 .. .. .. ..
+.. .. __ .. ..
+.. .. __ __ __
+solution:
+S1 I1 M2 S2 D1
+D2 L1 Y2 I1 L3
+L0 L3 __ .. ..
+.. .. __ __ __

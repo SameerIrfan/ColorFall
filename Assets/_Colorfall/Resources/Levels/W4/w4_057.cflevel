@@ -1,0 +1,30 @@
+id: w4_057
+name: Golden Outpost
+number: 57
+world: 4
+inventory: M=1 T=2 L=5 I=8
+S1: magenta 240 S
+S2: blue 60 S
+S3: magenta 240 E
+S4: blue 60 E
+S5: red 60 W
+D1: violet 120 S
+D2: magenta 240 S
+D3: magenta 240 S
+D4: blue 60 W
+grid:
+__ D1 __ S1 D2 D3
+S2 .. S3 .. .. ..
+.. .. S4 .. .. D4
+.. .. __ .. __ ##
+.. .. .. __ __ ##
+.. __ .. __ .. __
+.. S5 __ __ __ __
+solution:
+__ D1 __ S1 D2 D3
+S2 I0 S3 T0 T0 L3
+I0 I0 S4 I1 I1 D4
+I0 I0 __ .. __ ##
+M1 L3 .. __ __ ##
+I0 __ .. __ .. __
+L0 S5 __ __ __ __

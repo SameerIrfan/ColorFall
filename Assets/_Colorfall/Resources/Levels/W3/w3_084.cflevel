@@ -1,0 +1,28 @@
+id: w3_084
+name: Opal Grotto
+number: 84
+world: 3
+inventory: M=2 Y=1 L=9 I=6
+S1: blue 60 N
+S2: yellow 60 S
+S3: yellow 120 E
+S4: magenta 60 N
+D1: blue 60 S
+D2: orange 120 S
+D3: orange 120 W
+grid:
+D1 ## D2 .. ..
+S1 l1 .. .. ..
+.. .. ## .. D3
+.. .. __ .. ..
+.. .. .. .. S2
+.. .. S3 .. ..
+.. .. i1 .. S4
+solution:
+D1 ## D2 .. ..
+S1 l1 L3 .. ..
+.. I0 ## L1 D3
+L1 Y1 __ I0 ..
+I0 L0 I1 L3 S2
+I0 .. S3 M2 M3
+L0 I1 i1 L3 S4

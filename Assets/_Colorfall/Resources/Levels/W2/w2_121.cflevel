@@ -1,0 +1,31 @@
+id: w2_121
+name: Busy Clock
+number: 121
+world: 2
+reservoir: 240
+inventory: R=3 L=8 I=11
+S1: magenta 240 N
+S2: yellow 120 W
+S3: magenta 240 S
+S4: yellow 60 S
+S5: yellow 120 W
+S6: yellow 120 W
+S7: yellow 60 E
+D1: magenta 240 S
+D2: yellow 240 S
+D3: magenta 240 S
+D4: yellow 240 S
+grid:
+## .. D1 D2 ## D3 D4
+.. .. .. .. .. S1 ..
+.. .. .. .. .. S2 ..
+.. S3 .. S4 l0 S5 ..
+.. l0 .. .. .. S6 ..
+S7 .. .. .. .. .. ..
+solution:
+## .. D1 D2 ## D3 D4
+.. .. I0 L0 L2 S1 I0
+.. .. I0 .. R0 S2 I0
+.. S3 I0 S4 l0 S5 I0
+.. l0 L3 R1 R2 S6 I0
+S7 I1 I1 L3 L0 I1 L3

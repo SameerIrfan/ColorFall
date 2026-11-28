@@ -1,0 +1,22 @@
+id: w2_055
+name: Clockwork Boiler
+number: 55
+world: 2
+reservoir: 240
+inventory: M=1 R=1 L=8 I=9
+S1: blue 120 S
+S2: cyan 60 W
+S3: magenta 60 N
+D1: blue 240 W
+grid:
+.. .. .. .. .. D1
+.. .. .. S1 .. ..
+## .. .. .. .. ..
+.. .. .. .. S2 ..
+S3 .. ## .. .. ..
+solution:
+.. .. L1 I1 I1 D1
+.. .. I0 S1 .. ..
+## .. L0 R3 I1 L2
+L1 I1 I1 M2 S2 I0
+S3 .. ## L0 I1 L3

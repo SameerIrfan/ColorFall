@@ -1,0 +1,29 @@
+id: w3_114
+name: Amethyst Grotto
+number: 114
+world: 3
+inventory: M=2 T=2 L=9 I=10
+S1: cyan 120 E
+S2: yellow 120 W
+S3: yellow 120 W
+S4: yellow 60 S
+S5: yellow 60 S
+S6: blue 60 E
+S7: red 60 W
+D1: green 240 S
+D2: yellow 240 S
+D3: violet 120 E
+grid:
+.. .. .. .. D1 D2 ..
+S1 .. S2 .. .. .. ..
+D3 .. l2 .. .. .. ..
+.. ## .. .. S3 S4 S5
+## .. .. .. .. .. ..
+__ S6 .. .. S7 l0 ..
+solution:
+.. L1 I1 L2 D1 D2 ..
+S1 M0 S2 L0 L3 I0 ..
+D3 I1 l2 L1 I1 L3 ..
+.. ## I0 T1 S3 S4 S5
+## .. I0 L0 I1 T3 I0
+__ S6 M0 I1 S7 l0 L3

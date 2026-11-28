@@ -1,0 +1,22 @@
+id: w4_048
+name: Breezy Harbor
+number: 48
+world: 4
+inventory: M=3 L=4 I=6
+S1: magenta 60 S
+S2: yellow 60 N
+S3: cyan 60 E
+S4: magenta 60 N
+D1: violet 240 S
+grid:
+D1 ## __ __ __ .. __
+.. .. __ __ __ __ ..
+S1 .. __ .. __ .. __
+.. .. .. l2 .. .. l2
+S2 S3 .. .. .. .. S4
+solution:
+D1 ## __ __ __ .. __
+L0 L2 __ __ __ __ ..
+S1 I0 __ .. __ .. __
+M1 M0 I1 l2 L1 I1 l2
+S2 S3 I1 M0 L3 .. S4

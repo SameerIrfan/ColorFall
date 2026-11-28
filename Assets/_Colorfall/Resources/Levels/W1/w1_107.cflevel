@@ -1,0 +1,23 @@
+id: w1_107
+name: Velvet Ivy
+number: 107
+world: 1
+inventory: Y=2 L=9 I=5
+S1: blue 360 W
+S2: yellow 360 W
+D1: yellow 180 S
+D2: blue 180 S
+D3: blue 180 S
+D4: yellow 180 W
+grid:
+.. D1 D2 D3 ##
+.. .. .. .. S1
+.. .. .. .. ..
+.. .. S2 .. D4
+.. .. .. .. ..
+solution:
+.. D1 D2 D3 ##
+L1 L3 I0 Y3 S1
+I0 .. L0 L3 ..
+Y3 I1 S2 L1 D4
+L0 I1 I1 L3 ..

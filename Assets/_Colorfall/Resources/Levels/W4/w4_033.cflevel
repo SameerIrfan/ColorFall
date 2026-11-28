@@ -1,0 +1,26 @@
+id: w4_033
+name: Kite Terrace
+number: 33
+world: 4
+reservoir: 240
+inventory: M=1 R=1 L=5 I=8
+S1: yellow 60 N
+S2: red 60 N
+S3: yellow 120 E
+S4: yellow 120 W
+D1: orange 120 S
+D2: yellow 240 S
+grid:
+.. D1 .. __ __ D2 ..
+__ .. .. __ .. .. ..
+__ __ i0 __ __ .. __
+.. .. .. .. .. .. __
+.. .. .. __ __ .. ##
+S1 S2 S3 .. .. .. S4
+solution:
+.. D1 .. __ __ D2 ..
+__ L0 L2 __ .. I0 ..
+__ __ i0 __ __ I0 __
+L1 L2 I0 .. .. I0 __
+I0 M1 L3 __ __ I0 ##
+S1 S2 S3 I1 I1 R0 S4

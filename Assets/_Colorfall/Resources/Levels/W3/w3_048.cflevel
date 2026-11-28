@@ -1,0 +1,22 @@
+id: w3_048
+name: Twilight Geode
+number: 48
+world: 3
+inventory: M=2 T=1 L=5 I=6
+S1: yellow 60 S
+S2: yellow 60 N
+S3: magenta 60 N
+S4: yellow 60 E
+D1: orange 240 S
+grid:
+.. D1 ## .. ..
+.. .. .. .. l2
+S1 .. .. .. ..
+.. i1 .. S2 ..
+S3 S4 .. .. ..
+solution:
+.. D1 ## .. ..
+.. I0 L1 I1 l2
+S1 L0 M3 L1 T3
+M1 i1 L3 S2 I0
+S3 S4 I1 I1 L3

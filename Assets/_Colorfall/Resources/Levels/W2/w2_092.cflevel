@@ -1,0 +1,26 @@
+id: w2_092
+name: Tinker's Regulator
+number: 92
+world: 2
+reservoir: 240
+inventory: M=1 R=2 L=9 I=5
+S1: yellow 120 N
+S2: cyan 80 E
+S3: magenta 60 E
+S4: magenta 60 W
+S5: cyan 80 E
+S6: cyan 80 N
+D1: red 240 S
+D2: cyan 240 W
+grid:
+.. .. .. .. D1 .. ##
+.. .. .. .. .. .. D2
+.. .. .. .. .. .. ##
+S1 .. .. .. S2 .. ..
+S3 .. S4 S5 .. .. S6
+solution:
+.. .. .. .. D1 .. ##
+.. .. L1 I1 L3 L1 D2
+L1 I1 M0 L2 .. I0 ##
+S1 L1 I1 L3 S2 R0 L2
+S3 R0 S4 S5 I1 L3 S6

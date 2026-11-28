@@ -1,0 +1,31 @@
+id: w4_111
+name: Paper Atoll
+number: 111
+world: 4
+inventory: M=2 Y=1 T=1 L=7 I=13
+S1: yellow 120 E
+S2: yellow 60 S
+S3: magenta 90 S
+S4: yellow 120 N
+S5: cyan 90 E
+S6: cyan 60 N
+D1: yellow 120 S
+D2: blue 180 S
+D3: green 120 S
+D4: yellow 120 E
+grid:
+## D1 S1 .. D2 S2 D3
+__ .. .. .. .. .. ..
+__ .. S3 S4 .. .. ..
+D4 .. .. .. .. .. ..
+S5 .. .. __ __ .. __
+__ __ __ __ __ .. ..
+__ .. __ __ ## S6 __
+solution:
+## D1 S1 L2 D2 S2 D3
+__ Y3 I1 T3 I0 I0 I0
+__ I0 S3 S4 I0 M1 L3
+D4 L3 M1 I1 L3 I0 ..
+S5 I1 L3 __ __ I0 __
+__ __ __ __ __ I0 ..
+__ .. __ __ ## S6 __

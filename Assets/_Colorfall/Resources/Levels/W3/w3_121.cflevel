@@ -1,0 +1,28 @@
+id: w3_121
+name: The Starlit Gallery
+number: 121
+world: 3
+inventory: M=4 T=1 L=6 I=9
+S1: magenta 90 E
+S2: yellow 90 W
+S3: cyan 90 E
+S4: magenta 90 W
+S5: magenta 90 E
+S6: yellow 90 W
+D1: violet 180 S
+D2: red 180 S
+D3: violet 180 W
+grid:
+.. D1 S1 .. S2 D2
+.. .. __ .. .. l3
+.. .. .. .. .. D3
+## .. .. S3 .. S4
+.. .. i1 .. .. ..
+.. ## S5 .. .. S6
+solution:
+.. D1 S1 M2 S2 D2
+.. I0 __ L0 I1 l3
+.. I0 L1 I1 I1 D3
+## T1 L3 S3 M2 S4
+.. L0 i1 I1 M3 ..
+.. ## S5 I1 M0 S6

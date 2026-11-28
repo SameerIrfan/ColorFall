@@ -1,0 +1,28 @@
+id: w4_089
+name: The Lofty Rope Bridge
+number: 89
+world: 4
+inventory: M=3 L=8 I=7
+S1: red 120 S
+S2: magenta 60 S
+S3: red 60 S
+S4: cyan 60 N
+S5: yellow 60 W
+D1: orange 120 S
+D2: violet 240 W
+grid:
+__ .. D1 __ __ __
+## l1 .. S1 .. D2
+__ .. __ .. .. S2
+.. .. S3 .. .. ..
+.. .. .. .. .. S4
+__ .. .. .. .. S5
+__ __ .. __ .. __
+solution:
+__ .. D1 __ __ __
+## l1 L3 S1 L1 D2
+__ I0 __ I0 I0 S2
+.. I0 S3 L0 M0 M3
+.. I0 L0 M2 L2 S4
+__ L0 I1 L3 L0 S5
+__ __ .. __ .. __

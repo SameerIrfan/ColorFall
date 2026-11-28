@@ -1,0 +1,31 @@
+id: w4_110
+name: Wandering Beacon
+number: 110
+world: 4
+inventory: M=2 Y=1 T=1 L=11 I=5
+S1: magenta 120 W
+S2: yellow 60 S
+S3: yellow 60 W
+S4: yellow 60 E
+S5: magenta 60 W
+D1: magenta 120 S
+D2: orange 120 S
+D3: orange 120 S
+grid:
+__ ## __ D1 __ __
+## __ D2 .. S1 D3
+__ __ .. .. .. ..
+__ __ .. .. __ ..
+__ __ __ .. .. __
+S2 .. __ .. .. ..
+.. l1 .. .. .. ..
+.. .. S3 S4 .. S5
+solution:
+__ ## __ D1 __ __
+## __ D2 L0 S1 D3
+__ __ L0 Y0 I1 L3
+__ __ .. I0 __ ..
+__ __ __ L0 L2 __
+S2 .. __ L1 M0 L2
+I0 l1 I1 L3 L1 L3
+L0 T0 S3 S4 M0 S5

@@ -1,0 +1,25 @@
+id: w4_018
+name: Sky Nest
+number: 18
+world: 4
+inventory: M=2 L=4 I=6
+S1: red 90 E
+S2: yellow 90 E
+S3: red 60 E
+S4: blue 60 E
+D1: violet 120 S
+D2: orange 180 E
+grid:
+S1 .. D1 ## __
+.. .. .. __ ..
+D2 .. .. __ ..
+S2 .. .. .. __
+S3 .. .. .. __
+__ S4 .. .. __
+solution:
+S1 L2 D1 ## __
+.. I0 I0 __ ..
+D2 M3 I0 __ ..
+S2 L3 I0 .. __
+S3 I1 M0 L2 __
+__ S4 I1 L3 __

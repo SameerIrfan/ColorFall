@@ -1,0 +1,30 @@
+id: w2_124
+name: Tinker's Boiler
+number: 124
+world: 2
+reservoir: 240
+inventory: R=2 T=1 L=12 I=9
+S1: yellow 60 N
+S2: cyan 60 E
+S3: cyan 60 W
+S4: yellow 80 E
+S5: yellow 80 E
+S6: yellow 80 E
+D1: cyan 120 S
+D2: yellow 120 S
+D3: yellow 60 S
+D4: yellow 120 W
+grid:
+D1 ## D2 .. D3 .. D4
+.. .. .. .. S1 .. ..
+.. S2 .. .. l2 .. ..
+.. .. .. S3 .. .. ..
+.. .. .. S4 .. .. ..
+## .. S5 .. l3 S6 ..
+solution:
+D1 ## D2 .. D3 L1 D4
+I0 .. L0 L2 S1 I0 ..
+I0 S2 L2 L0 l2 I0 ..
+I0 .. R2 S3 T1 L3 ..
+L0 I1 L3 S4 R0 I1 L2
+## .. S5 I1 l3 S6 L3

@@ -1,0 +1,22 @@
+id: w2_021
+name: Silvered Lathe
+number: 21
+world: 2
+reservoir: 240
+inventory: R=1 T=1 L=4 I=3
+S1: magenta 60 E
+S2: magenta 60 E
+S3: magenta 120 E
+D1: magenta 240 S
+grid:
+D1 .. .. ..
+.. .. .. ..
+S1 .. .. ..
+S2 .. .. ##
+S3 .. .. ..
+solution:
+D1 .. .. ..
+L0 I1 L2 ..
+S1 L2 I0 ..
+S2 T3 I0 ##
+S3 R1 L3 ..

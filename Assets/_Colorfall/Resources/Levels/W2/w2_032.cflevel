@@ -1,0 +1,21 @@
+id: w2_032
+name: Precise Loft
+number: 32
+world: 2
+inventory: M=1 Y=1 L=4 I=5
+S1: cyan 120 E
+S2: yellow 120 W
+D1: green 120 S
+D2: green 120 S
+grid:
+D1 .. ## .. D2
+.. .. .. .. ..
+.. .. i1 .. ..
+.. .. .. .. ..
+.. S1 .. .. S2
+solution:
+D1 .. ## .. D2
+I0 .. .. .. I0
+L0 Y0 i1 I1 L3
+.. L0 I1 L2 ..
+.. S1 I1 M0 S2

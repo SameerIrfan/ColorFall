@@ -1,0 +1,27 @@
+id: w2_102
+name: Midnight Lever
+number: 102
+world: 2
+reservoir: 240
+inventory: M=1 R=1 T=1 L=9 I=6
+S1: magenta 90 E
+S2: cyan 90 W
+S3: cyan 120 E
+S4: red 240 W
+S5: cyan 120 W
+D1: red 120 S
+D2: blue 180 E
+D3: red 120 S
+D4: cyan 240 E
+grid:
+S1 .. S2 D1 .. .. ..
+D2 .. D3 .. .. ## ..
+D4 .. .. .. .. .. ..
+## .. S3 .. .. S4 ..
+.. .. .. .. .. .. S5
+solution:
+S1 M2 S2 D1 .. .. ..
+D2 L3 D3 L0 L2 ## ..
+D4 L2 L0 I1 T3 .. ..
+## I0 S3 L2 L0 S4 ..
+.. L0 I1 R3 I1 I1 S5

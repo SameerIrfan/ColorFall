@@ -1,0 +1,26 @@
+id: w4_070
+name: Dawn Balloon
+number: 70
+world: 4
+inventory: M=3 L=6 I=9
+S1: red 120 N
+S2: cyan 60 E
+S3: magenta 60 E
+S4: cyan 60 W
+S5: magenta 60 E
+D1: violet 240 S
+D2: blue 120 S
+grid:
+D1 __ .. D2 .. __
+.. __ __ .. ## ..
+.. .. .. .. .. __
+.. .. S1 .. __ __
+.. .. S2 .. .. __
+S3 .. S4 S5 .. __
+solution:
+D1 __ .. D2 .. __
+I0 __ __ I0 ## ..
+I0 L1 L2 I0 .. __
+I0 I0 S1 I0 __ __
+L0 M3 S2 M0 L2 __
+S3 M0 S4 S5 L3 __

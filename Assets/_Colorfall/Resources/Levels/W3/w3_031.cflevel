@@ -1,0 +1,23 @@
+id: w3_031
+name: Opal Chamber
+number: 31
+world: 3
+inventory: M=1 T=1 L=6 I=5
+S1: violet 60 E
+S2: cyan 120 S
+S3: magenta 60 W
+S4: magenta 60 E
+D1: violet 60 S
+D2: blue 240 S
+grid:
+## .. .. .. .. ## D1
+.. .. .. D2 .. S1 ..
+.. .. .. .. .. .. S2
+.. .. .. .. S3 .. ..
+S4 .. .. .. .. .. ..
+solution:
+## .. .. .. .. ## D1
+.. .. .. D2 .. S1 L3
+.. .. .. L0 I1 L2 S2
+.. .. .. L1 S3 L0 M3
+S4 I1 I1 T0 I1 I1 L3

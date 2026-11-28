@@ -1,0 +1,26 @@
+id: w4_069
+name: Windy Harbor
+number: 69
+world: 4
+inventory: M=2 T=1 L=5 I=8
+S1: yellow 60 S
+S2: magenta 60 E
+S3: yellow 120 N
+D1: orange 120 S
+D2: orange 120 W
+grid:
+__ __ __ D1 __ __ ..
+__ .. __ l0 .. .. __
+.. .. .. __ .. __ __
+.. S1 .. .. .. .. D2
+.. .. .. __ __ __ __
+## .. .. __ .. .. __
+S2 .. S3 __ ## __ ..
+solution:
+__ __ __ D1 __ __ ..
+__ .. __ l0 L2 .. __
+L1 I1 L2 __ I0 __ __
+I0 S1 M1 I1 T0 I1 D2
+L0 M3 I0 __ __ __ __
+## I0 I0 __ .. .. __
+S2 L3 S3 __ ## __ ..

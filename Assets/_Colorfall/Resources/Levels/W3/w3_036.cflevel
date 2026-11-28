@@ -1,0 +1,24 @@
+id: w3_036
+name: The Dusky Tunnel
+number: 36
+intro: Tip: open pipe ends spill. Every opening must lead somewhere.
+world: 3
+inventory: M=2 L=5 I=5
+S1: blue 120 E
+S2: magenta 60 S
+S3: yellow 60 W
+D1: violet 240 W
+grid:
+S1 .. .. .. .. .. ..
+.. .. .. i1 .. .. D1
+S2 .. .. ## .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ##
+.. S3 .. ## .. .. ..
+solution:
+S1 I1 L2 .. .. .. ..
+.. .. M1 i1 I1 I1 D1
+S2 L1 L3 ## .. .. ..
+I0 I0 .. .. .. .. ..
+M1 L3 .. .. .. .. ##
+L0 S3 .. ## .. .. ..

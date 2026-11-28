@@ -1,0 +1,23 @@
+id: w2_13
+name: Shared Supply
+world: 2
+number: 13
+intro: One Yellow spring above, two chambers below.
+inventory: Y=1 L=4 M=2 I=2
+S1: cyan 120 E
+S2: yellow 240 S
+S3: magenta 120 W
+D1: green 240 N
+D2: red 240 N
+grid:
+.. .. .. S2 .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. .. .. .. S3
+.. .. .. .. .. .. ..
+.. D1 .. .. .. D2 ..
+solution:
+.. .. .. S2 .. .. ..
+.. .. L1 Y2 L2 .. ..
+S1 M2 L3 .. L0 M2 S3
+.. I0 .. .. .. I0 ..
+.. D1 .. .. .. D2 ..

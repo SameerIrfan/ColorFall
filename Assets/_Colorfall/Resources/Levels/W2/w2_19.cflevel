@@ -1,0 +1,28 @@
+id: w2_19
+name: Master Craftsman
+world: 2
+number: 19
+intro: Everything you have learned, in one machine.
+reservoir: 240
+inventory: M=2 Y=1 R=1 L=2 I=8
+S1: cyan 120 E
+S2: yellow 120 W
+S3: magenta 120 E
+S4: cyan 120 W
+D1: green 120 S
+D2: green 120 S
+D3: blue 240 S
+grid:
+D1 .. D2 .. .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. i0 ..
+.. .. .. ## .. .. ..
+.. i0 .. .. .. .. ..
+S1 .. S2 .. S3 .. S4
+solution:
+D1 .. D2 .. .. D3 ..
+I0 .. I0 .. .. I0 ..
+I0 .. I0 ## .. i0 ..
+L0 Y0 L3 ## .. I0 ..
+.. i0 .. .. .. R0 ..
+S1 M0 S2 .. S3 M0 S4

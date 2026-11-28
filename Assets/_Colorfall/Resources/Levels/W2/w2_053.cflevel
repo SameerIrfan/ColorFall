@@ -1,0 +1,22 @@
+id: w2_053
+name: Steady Cog
+number: 53
+world: 2
+inventory: Y=1 T=2 L=6 I=7
+S1: cyan 240 S
+S2: cyan 120 W
+S3: cyan 120 N
+D1: cyan 240 S
+D2: cyan 240 S
+grid:
+.. D1 S1 .. S2
+.. .. .. .. D2
+.. .. .. S3 ..
+.. .. .. .. l3
+## .. .. .. ..
+solution:
+.. D1 S1 L1 S2
+L1 L3 T1 T3 D2
+Y3 I1 L3 S3 I0
+L0 I1 I1 I1 l3
+## .. .. .. ..

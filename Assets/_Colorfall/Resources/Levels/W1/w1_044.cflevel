@@ -1,0 +1,18 @@
+id: w1_044
+name: Blossom Bower
+number: 44
+world: 1
+inventory: T=1 L=3 I=6
+S1: red 120 S
+D1: red 60 S
+D2: red 60 E
+grid:
+.. .. .. D1 S1
+D2 .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+.. .. .. D1 S1
+D2 L2 .. I0 I0
+.. I0 .. I0 I0
+.. L0 I1 T0 L3

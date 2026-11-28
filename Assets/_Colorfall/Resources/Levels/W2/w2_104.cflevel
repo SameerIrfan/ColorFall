@@ -1,0 +1,31 @@
+id: w2_104
+name: Golden Gauge
+number: 104
+world: 2
+reservoir: 120
+inventory: M=1 R=2 L=9 I=8
+S1: yellow 60 S
+S2: yellow 60 S
+S3: cyan 60 N
+S4: magenta 120 S
+S5: cyan 60 S
+D1: red 240 S
+D2: cyan 120 S
+grid:
+D1 S1 S2 D2 .. ..
+.. .. .. .. ## ..
+.. .. .. .. .. ..
+l0 .. .. .. .. ..
+## .. S3 i0 .. ..
+## .. S4 .. .. S5
+.. .. .. .. .. ..
+## .. .. .. .. ..
+solution:
+D1 S1 S2 D2 .. ..
+I0 R2 L3 I0 ## ..
+I0 I0 L1 L3 .. ..
+l0 M3 R0 L2 .. ..
+## I0 S3 i0 .. ..
+## I0 S4 I0 .. S5
+.. L0 L3 L0 I1 L3
+## .. .. .. .. ..

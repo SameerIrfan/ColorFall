@@ -1,0 +1,23 @@
+id: w1_082
+name: Winding Hedge
+number: 82
+world: 1
+inventory: M=1 T=1 L=6 I=4
+S1: yellow 120 W
+S2: cyan 120 W
+S3: green 120 S
+S4: green 120 E
+D1: green 240 S
+D2: green 240 W
+grid:
+.. .. D1 .. ..
+.. .. .. .. D2
+.. .. S1 .. ##
+.. S2 .. .. S3
+.. S4 .. .. ..
+solution:
+.. .. D1 .. ..
+.. L1 L3 L1 D2
+L1 M0 S1 I0 ##
+L0 S2 .. I0 S3
+.. S4 I1 T0 L3

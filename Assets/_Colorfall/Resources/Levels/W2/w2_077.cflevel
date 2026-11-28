@@ -1,0 +1,25 @@
+id: w2_077
+name: Golden Assembly
+number: 77
+world: 2
+reservoir: 240
+inventory: Y=1 R=2 L=6 I=9
+S1: cyan 60 S
+S2: cyan 240 E
+S3: cyan 60 W
+D1: cyan 240 S
+D2: cyan 120 S
+grid:
+.. .. D1 ## ..
+.. .. .. .. D2
+S1 .. .. .. ..
+.. .. ## .. ..
+i0 .. S2 .. ..
+.. .. S3 .. ..
+solution:
+.. .. D1 ## ..
+.. L1 L3 .. D2
+S1 R0 I1 L2 I0
+I0 I0 ## I0 I0
+i0 I0 S2 Y1 I0
+L0 R0 S3 L0 L3

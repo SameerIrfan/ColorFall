@@ -1,0 +1,26 @@
+id: w1_123
+name: Wandering Path
+number: 123
+world: 1
+inventory: M=1 T=2 L=7 I=7
+S1: cyan 90 E
+S2: magenta 90 W
+S3: cyan 60 W
+S4: cyan 60 N
+S5: blue 480 E
+D1: cyan 120 S
+D2: blue 240 S
+D3: blue 180 W
+D4: blue 240 W
+grid:
+.. D1 D2 .. .. D3
+.. .. .. S1 .. S2
+.. .. .. .. .. D4
+.. S3 .. .. ## ..
+S4 S5 .. .. .. ..
+solution:
+.. D1 D2 .. L1 D3
+L1 L3 I0 S1 M0 S2
+I0 .. I0 L1 I1 D4
+T1 S3 I0 I0 ## ..
+S4 S5 T0 L3 .. ..

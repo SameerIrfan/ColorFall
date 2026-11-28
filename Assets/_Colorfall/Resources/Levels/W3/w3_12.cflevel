@@ -1,0 +1,26 @@
+id: w3_12
+name: Slow Ember
+world: 3
+number: 12
+intro: Three trickles of Red fill the pool before they meet the Yellow.
+reservoir: 240
+inventory: R=1 M=1 I=5 L=3
+S1: red 80 E
+S2: red 80 N
+S3: red 80 W
+S4: yellow 240 E
+D1: orange 480 S
+grid:
+.. .. .. .. D1
+.. S4 .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S3
+.. .. S2 .. ..
+solution:
+.. .. .. .. D1
+.. S4 L2 .. I0
+.. .. M1 I1 L3
+.. .. I0 .. ..
+S1 I1 R0 I1 S3
+.. .. S2 .. ..

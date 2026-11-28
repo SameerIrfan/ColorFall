@@ -1,0 +1,23 @@
+id: w1_10
+name: Three Blossoms
+world: 1
+number: 10
+intro: Merge first, then share.
+inventory: T=1 X=1 I=8
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 80 S
+D2: cyan 80 E
+D3: cyan 80 W
+grid:
+.. .. .. D1 .. ..
+.. .. .. .. .. ..
+D2 .. .. .. .. D3
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+solution:
+.. .. .. D1 .. ..
+.. .. .. I0 .. ..
+D2 I1 I1 X0 I1 D3
+.. .. .. I0 .. ..
+S1 I1 I1 T0 I1 S2

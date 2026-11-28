@@ -1,0 +1,18 @@
+id: w1_030
+name: Twin Willow
+number: 30
+world: 1
+inventory: T=1 L=7 I=4
+S1: green 120 N
+S2: green 120 W
+D1: green 240 S
+grid:
+.. .. .. .. ## D1
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+solution:
+.. .. .. .. ## D1
+.. .. .. .. .. I0
+L1 I1 I1 L2 L1 L3
+S1 .. .. L0 T0 S2

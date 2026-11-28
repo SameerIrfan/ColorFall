@@ -1,0 +1,25 @@
+id: w3_091
+name: Quartz Lode
+number: 91
+world: 3
+inventory: M=1 Y=1 T=2 L=6 I=9
+S1: red 60 S
+S2: orange 120 N
+S3: red 60 N
+S4: blue 60 E
+S5: blue 60 W
+D1: violet 120 S
+D2: violet 120 E
+D3: orange 120 S
+grid:
+## .. .. .. __ D1 ..
+D2 .. .. .. D3 .. ..
+S1 .. .. .. S2 .. ##
+.. .. .. .. .. .. ..
+S3 S4 .. .. .. .. S5
+solution:
+## .. .. .. __ D1 ..
+D2 I1 I1 L2 D3 I0 ..
+S1 L1 I1 Y1 S2 I0 ##
+T1 M0 L2 L0 I1 L3 ..
+S3 S4 T0 I1 I1 I1 S5

@@ -1,0 +1,24 @@
+id: w4_065
+name: Hanging Garden
+number: 65
+world: 4
+inventory: M=2 T=1 L=8 I=5
+S1: yellow 60 S
+S2: yellow 120 E
+S3: magenta 60 E
+D1: orange 120 W
+D2: orange 120 S
+grid:
+.. .. .. __ .. D1
+__ __ .. __ .. D2
+## __ .. .. .. l3
+__ __ .. .. .. S1
+__ __ .. .. .. ..
+S2 .. .. .. S3 ..
+solution:
+.. .. .. __ L1 D1
+__ __ .. __ I0 D2
+## __ L1 I1 T0 l3
+__ __ I0 L1 L2 S1
+__ __ L0 M3 L0 M3
+S2 I1 I1 L3 S3 L3

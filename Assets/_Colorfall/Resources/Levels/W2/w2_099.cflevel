@@ -1,0 +1,28 @@
+id: w2_099
+name: Golden Still
+number: 99
+world: 2
+reservoir: 240
+inventory: M=1 Y=1 R=2 L=8 I=5
+S1: yellow 60 S
+S2: yellow 60 N
+S3: yellow 120 E
+S4: cyan 120 E
+D1: green 240 S
+D2: yellow 120 E
+grid:
+.. .. D1 .. .. ..
+.. .. .. l2 .. ..
+D2 .. .. .. .. ..
+S1 .. .. .. ## ##
+.. .. .. .. .. ..
+S2 .. .. .. .. ##
+S3 .. .. S4 .. ..
+solution:
+.. .. D1 .. .. ..
+.. .. L0 l2 .. ..
+D2 I1 L2 I0 .. ..
+S1 L1 Y1 I0 ## ##
+R1 R0 M1 L3 .. ..
+S2 I0 L0 I1 L2 ##
+S3 L3 .. S4 L3 ..

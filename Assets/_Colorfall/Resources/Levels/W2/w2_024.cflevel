@@ -1,0 +1,19 @@
+id: w2_024
+name: The Precise Assembly
+number: 24
+world: 2
+inventory: T=2 L=7 I=4
+S1: cyan 120 W
+S2: cyan 120 W
+D1: cyan 120 S
+D2: cyan 120 S
+grid:
+D1 .. S1 D2 ..
+.. .. S2 .. ##
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+D1 L1 S1 D2 ..
+I0 T1 S2 I0 ##
+I0 L0 T2 L3 ..
+L0 I1 L3 .. ..

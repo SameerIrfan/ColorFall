@@ -1,0 +1,27 @@
+id: w3_124
+name: Sleeping Arch
+number: 124
+world: 3
+inventory: M=3 T=1 L=11 I=10
+S1: magenta 60 E
+S2: magenta 60 S
+S3: cyan 60 E
+S4: yellow 60 S
+S5: yellow 120 E
+D1: violet 240 S
+D2: yellow 60 S
+D3: yellow 60 S
+grid:
+D1 S1 .. .. .. D2 D3
+.. .. .. .. .. .. ..
+S2 .. .. S3 .. .. ..
+.. .. ## .. .. .. l3
+.. .. S4 S5 .. ## ..
+.. .. .. .. .. .. __
+solution:
+D1 S1 M2 I1 L2 D2 D3
+L0 I1 M3 .. I0 I0 I0
+S2 L1 L3 S3 L3 I0 I0
+M1 L3 ## .. L1 T0 l3
+I0 .. S4 S5 L3 ## ..
+L0 I1 L3 .. .. .. __

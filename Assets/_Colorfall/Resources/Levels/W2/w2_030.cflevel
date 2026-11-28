@@ -1,0 +1,22 @@
+id: w2_030
+name: The Iron Boiler
+number: 30
+world: 2
+reservoir: 240
+inventory: R=2 L=5 I=6
+S1: yellow 120 N
+S2: yellow 60 W
+S3: yellow 60 E
+D1: yellow 240 S
+grid:
+.. .. .. ## D1
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. S2 .. ..
+S3 .. .. .. ..
+solution:
+.. .. .. ## D1
+.. .. .. .. I0
+L1 I1 I1 L2 I0
+S1 L1 S2 L0 R0
+S3 R1 I1 I1 L3

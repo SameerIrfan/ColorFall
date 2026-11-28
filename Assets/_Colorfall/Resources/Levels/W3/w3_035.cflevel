@@ -1,0 +1,20 @@
+id: w3_035
+name: Velvet Shard
+number: 35
+world: 3
+inventory: M=1 T=2 L=8 I=3
+S1: red 60 W
+S2: red 60 N
+S3: yellow 60 W
+S4: yellow 60 E
+D1: orange 240 W
+grid:
+.. .. .. .. .. D1
+.. S1 .. .. .. ..
+S2 .. .. .. S3 ..
+S4 .. .. .. ## ..
+solution:
+L1 I1 L2 L1 I1 D1
+T1 S1 M1 L3 .. ..
+S2 L1 L3 L1 S3 ..
+S4 T0 I1 L3 ## ..

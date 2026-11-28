@@ -1,0 +1,28 @@
+id: w3_077
+name: Ember Well
+number: 77
+world: 3
+reservoir: 120
+inventory: M=1 Y=1 R=1 T=1 L=11 I=7
+S1: red 60 S
+S2: orange 60 S
+S3: yellow 60 N
+S4: orange 60 N
+D1: orange 120 S
+D2: orange 120 S
+grid:
+.. D1 D2 ## ..
+__ .. .. .. ..
+## .. .. .. ..
+.. S1 .. i0 ..
+.. .. l2 .. S2
+.. .. .. .. ..
+S3 .. .. .. S4
+solution:
+.. D1 D2 ## ..
+__ I0 L0 I1 L2
+## L0 I1 Y0 L3
+.. S1 .. i0 ..
+.. L0 l2 I0 S2
+L1 M2 L3 T1 R3
+S3 L0 I1 L3 S4

@@ -1,0 +1,19 @@
+id: w1_12
+name: The Green Garden
+world: 1
+number: 12
+intro: Cyan and Yellow meet in a Mixing Chamber to make Green.
+inventory: M=1 I=4
+S1: cyan 120 E
+S2: yellow 120 W
+D1: green 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 M0 I1 S2

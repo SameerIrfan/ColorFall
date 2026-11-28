@@ -1,0 +1,25 @@
+id: w1_097
+name: Spring Bower
+number: 97
+world: 1
+inventory: M=1 T=1 L=5 I=6
+S1: cyan 60 N
+S2: yellow 120 W
+S3: magenta 120 W
+D1: cyan 60 S
+D2: red 120 S
+D3: red 120 S
+grid:
+.. .. .. D1 D2
+.. .. D3 S1 ..
+## ## .. .. ..
+.. S2 .. .. ..
+.. .. .. .. ..
+l0 S3 .. .. ..
+solution:
+.. .. .. D1 D2
+.. .. D3 S1 I0
+## ## L0 L2 I0
+L1 S2 .. I0 I0
+M1 I1 I1 T0 L3
+l0 S3 .. .. ..

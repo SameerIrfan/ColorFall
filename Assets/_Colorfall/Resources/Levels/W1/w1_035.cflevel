@@ -1,0 +1,20 @@
+id: w1_035
+name: Lantern Path
+number: 35
+world: 1
+inventory: T=1 L=8 I=4
+S1: blue 480 E
+D1: blue 240 E
+D2: blue 240 S
+grid:
+D1 .. .. ##
+.. .. .. D2
+.. S1 .. ..
+.. .. .. ..
+.. .. .. ..
+solution:
+D1 L2 .. ##
+L1 L3 .. D2
+I0 S1 T2 L3
+L0 I1 L3 ..
+.. .. .. ..

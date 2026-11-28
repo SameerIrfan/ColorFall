@@ -1,0 +1,20 @@
+id: w2_022
+name: Rattling Pump Room
+number: 22
+world: 2
+reservoir: 120
+inventory: R=1 T=1 L=4 I=6
+S1: cyan 60 S
+S2: cyan 120 N
+S3: cyan 60 N
+D1: cyan 240 S
+grid:
+## .. .. S1 D1
+.. .. .. .. ..
+.. .. S2 S3 ..
+.. .. i1 .. ..
+solution:
+## L1 L2 S1 D1
+.. I0 T1 R3 I0
+.. I0 S2 S3 I0
+.. L0 i1 I1 L3

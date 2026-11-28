@@ -1,0 +1,25 @@
+id: w1_109
+name: The Misty Terrace
+number: 109
+world: 1
+inventory: M=1 T=1 L=11 I=2
+S1: yellow 240 W
+S2: yellow 60 N
+S3: yellow 60 N
+S4: cyan 120 S
+S5: yellow 120 N
+D1: yellow 240 S
+D2: yellow 120 E
+D3: green 240 W
+grid:
+.. .. .. .. D1 ..
+D2 .. .. .. .. S1
+.. ## S2 S3 .. D3
+.. .. l1 .. .. S4
+.. .. S5 .. .. ..
+solution:
+.. L1 I1 L2 D1 ..
+D2 L3 L1 T3 L0 S1
+.. ## S2 S3 L1 D3
+.. .. l1 L2 I0 S4
+.. .. S5 L0 M0 L3

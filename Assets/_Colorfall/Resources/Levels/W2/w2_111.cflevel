@@ -1,0 +1,28 @@
+id: w2_111
+name: Silvered Spindle
+number: 111
+intro: Tip: count the drops. Splitters always halve, Crosses share three ways.
+world: 2
+reservoir: 480
+inventory: Y=1 R=2 L=10 I=8
+S1: yellow 240 N
+S2: yellow 120 S
+S3: yellow 240 S
+S4: yellow 240 E
+S5: yellow 120 N
+D1: yellow 240 S
+D2: yellow 240 S
+D3: yellow 240 S
+D4: yellow 240 S
+grid:
+D1 D2 D3 .. .. D4 ..
+.. .. S1 .. .. .. S2
+.. .. .. .. i0 S3 ..
+.. .. .. .. .. .. ..
+S4 .. .. ## .. .. S5
+solution:
+D1 D2 D3 .. .. D4 ..
+I0 I0 S1 L1 Y0 L3 S2
+I0 L0 I1 L3 i0 S3 I0
+L0 L2 .. .. I0 R2 R3
+S4 L3 .. ## L0 L3 S5

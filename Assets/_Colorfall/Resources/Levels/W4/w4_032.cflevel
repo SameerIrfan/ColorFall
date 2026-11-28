@@ -1,0 +1,27 @@
+id: w4_032
+name: The Dusk Atoll
+number: 32
+world: 4
+inventory: M=2 L=8 I=6
+S1: magenta 90 S
+S2: red 60 W
+S3: yellow 60 S
+S4: yellow 90 E
+D1: orange 120 S
+D2: red 180 S
+grid:
+.. __ D1 .. D2 ##
+.. __ .. .. .. S1
+__ .. __ .. .. ..
+__ .. .. .. S2 ..
+S3 __ .. S4 .. l3
+.. .. .. __ .. ..
+__ .. __ __ __ __
+solution:
+.. __ D1 .. D2 ##
+.. __ L0 L2 I0 S1
+__ .. __ I0 L0 M3
+__ .. L1 M0 S2 I0
+S3 __ I0 S4 I1 l3
+L0 I1 L3 __ .. ..
+__ .. __ __ __ __

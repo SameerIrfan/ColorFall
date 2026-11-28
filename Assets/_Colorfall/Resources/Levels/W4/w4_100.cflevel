@@ -1,0 +1,30 @@
+id: w4_100
+name: Hidden Terrace
+number: 100
+world: 4
+reservoir: 120
+inventory: M=1 Y=1 R=2 L=9 I=9
+S1: yellow 60 W
+S2: red 60 S
+S3: red 60 E
+S4: yellow 60 E
+D1: orange 120 S
+D2: orange 120 S
+grid:
+__ __ ## __ __ ## D1
+__ __ __ D2 __ .. i0
+__ __ __ .. .. .. ..
+.. .. S1 __ .. .. ..
+__ .. __ __ .. .. ..
+__ .. .. __ l1 .. S2
+__ .. .. __ .. S3 ..
+S4 .. .. .. .. .. ..
+solution:
+__ __ ## __ __ ## D1
+__ __ __ D2 __ .. i0
+__ __ __ L0 L2 .. I0
+.. L1 S1 __ I0 .. I0
+__ I0 __ __ L0 Y0 L3
+__ I0 .. __ l1 L3 S2
+__ L0 L2 __ I0 S3 R2
+S4 I1 R1 I1 M0 I1 L3

@@ -1,0 +1,25 @@
+id: w4_024
+name: The Silver Rookery
+number: 24
+world: 4
+reservoir: 120
+inventory: R=2 T=1 L=3 I=9
+S1: orange 60 S
+S2: orange 120 E
+S3: orange 60 W
+D1: orange 120 S
+D2: orange 120 S
+grid:
+__ D1 D2 __ __
+.. .. .. __ __
+.. S1 .. .. __
+.. .. .. .. __
+## .. .. __ ..
+S2 .. .. .. S3
+solution:
+__ D1 D2 __ __
+L1 L3 I0 __ __
+I0 S1 I0 .. __
+L0 R3 I0 .. __
+## I0 I0 __ ..
+S2 T0 R0 I1 S3

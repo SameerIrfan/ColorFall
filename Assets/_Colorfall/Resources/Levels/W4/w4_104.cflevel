@@ -1,0 +1,26 @@
+id: w4_104
+name: Bright Balloon
+number: 104
+world: 4
+reservoir: 120
+inventory: M=2 Y=1 R=1 L=8 I=8
+S1: magenta 60 W
+S2: blue 60 S
+S3: yellow 60 W
+S4: blue 60 N
+D1: violet 120 S
+D2: violet 120 W
+grid:
+## __ D1 .. __ __ __
+__ __ .. __ .. .. D2
+.. __ .. .. .. .. __
+__ .. S1 .. .. .. S2
+__ .. .. .. .. .. ..
+.. .. .. .. .. S3 S4
+solution:
+## __ D1 .. __ __ __
+__ __ I0 __ .. L1 D2
+.. __ L0 Y0 I1 L3 __
+__ L1 S1 L0 I1 L2 S2
+__ I0 L1 I1 I1 M0 R3
+.. L0 M0 I1 I1 S3 S4

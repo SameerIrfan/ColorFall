@@ -1,0 +1,20 @@
+id: w1_033
+name: Little Arbor
+number: 33
+world: 1
+inventory: T=1 L=6 I=3
+S1: magenta 360 E
+D1: magenta 180 S
+D2: magenta 180 S
+grid:
+.. .. D1 D2
+.. .. .. ..
+.. .. .. ..
+.. .. .. ..
+.. .. S1 ..
+solution:
+.. .. D1 D2
+.. .. I0 I0
+.. L1 T0 L3
+.. L0 I1 L2
+.. .. S1 L3

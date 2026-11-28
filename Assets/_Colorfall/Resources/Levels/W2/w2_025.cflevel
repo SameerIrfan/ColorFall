@@ -1,0 +1,21 @@
+id: w2_025
+name: Polished Cog
+number: 25
+world: 2
+inventory: M=1 Y=1 L=6 I=2
+S1: magenta 120 E
+S2: yellow 60 W
+D1: red 120 S
+D2: magenta 60 E
+grid:
+.. .. D1 .. ..
+.. .. .. .. ##
+D2 .. .. .. ..
+.. .. .. .. ..
+S1 .. .. i1 S2
+solution:
+.. .. D1 .. ..
+.. .. L0 L2 ##
+D2 Y0 L2 I0 ..
+.. I0 M1 L3 ..
+S1 L3 L0 i1 S2

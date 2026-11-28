@@ -1,0 +1,23 @@
+id: w2_086
+name: The Rattling Manifold
+number: 86
+world: 2
+reservoir: 240
+inventory: M=1 Y=1 R=1 L=10 I=8
+S1: yellow 120 E
+S2: magenta 240 N
+S3: yellow 120 N
+D1: red 240 E
+D2: red 240 W
+grid:
+D1 .. .. .. .. .. D2
+.. .. .. .. ## .. ..
+.. .. .. .. ## S1 ..
+.. .. .. .. .. .. ..
+.. S2 .. .. .. .. S3
+solution:
+D1 I1 I1 Y0 I1 I1 D2
+.. .. .. I0 ## .. ..
+.. .. .. I0 ## S1 L2
+.. L1 L2 L0 L2 L1 R3
+.. S2 L0 I1 M0 L3 S3

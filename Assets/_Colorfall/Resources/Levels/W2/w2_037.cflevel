@@ -1,0 +1,22 @@
+id: w2_037
+name: Clockwork Assembly
+number: 37
+world: 2
+reservoir: 240
+inventory: M=1 R=1 L=7 I=4
+S1: cyan 60 W
+S2: yellow 60 W
+S3: green 120 E
+D1: green 240 S
+grid:
+.. S1 .. D1 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. S2 .. .. ..
+S3 .. .. .. ##
+solution:
+L1 S1 .. D1 ..
+I0 L1 L2 I0 ..
+M1 L3 R1 L3 ..
+L0 S2 I0 .. ..
+S3 I1 L3 .. ##

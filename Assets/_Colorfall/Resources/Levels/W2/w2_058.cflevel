@@ -1,0 +1,23 @@
+id: w2_058
+name: Midnight Kettle
+number: 58
+world: 2
+inventory: M=1 T=1 L=8 I=7
+S1: red 60 E
+S2: cyan 90 N
+S3: yellow 90 W
+S4: red 60 W
+D1: green 180 S
+D2: red 120 S
+grid:
+.. .. .. D1 .. ## D2
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+i0 .. .. .. S1 .. ##
+S2 .. .. S3 .. .. S4
+solution:
+.. .. .. D1 .. ## D2
+.. .. .. I0 .. .. I0
+L1 L2 .. I0 .. L1 L3
+i0 M1 I1 L3 S1 T3 ##
+S2 L0 I1 S3 .. L0 S4

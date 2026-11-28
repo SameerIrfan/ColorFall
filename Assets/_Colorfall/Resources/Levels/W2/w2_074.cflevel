@@ -1,0 +1,25 @@
+id: w2_074
+name: The Patient Crank
+number: 74
+world: 2
+reservoir: 120
+inventory: M=1 R=1 T=1 L=9 I=6
+S1: magenta 120 S
+S2: magenta 60 N
+S3: cyan 60 S
+S4: magenta 60 N
+S5: cyan 60 E
+D1: magenta 120 S
+D2: blue 240 S
+grid:
+## D1 .. .. .. ..
+.. .. .. D2 .. ##
+.. .. .. .. .. S1
+S2 S3 S4 .. .. ..
+S5 .. .. .. .. ..
+solution:
+## D1 .. .. .. ..
+.. L0 L2 D2 .. ##
+L1 I1 T3 L0 L2 S1
+S2 S3 S4 .. L0 M3
+S5 R1 I1 I1 I1 L3

@@ -1,0 +1,31 @@
+id: w4_122
+name: Cloudy Perch
+number: 122
+world: 4
+inventory: M=2 Y=1 T=1 L=13 I=10
+S1: cyan 480 N
+S2: magenta 60 S
+S3: yellow 120 E
+S4: yellow 60 E
+D1: orange 120 E
+D2: orange 120 S
+D3: cyan 240 S
+D4: cyan 240 W
+grid:
+D1 l2 __ D2 __ D3 __
+__ .. __ .. __ .. __
+__ .. .. .. .. l3 __
+## __ .. .. .. l1 D4
+__ ## .. S1 .. .. S2
+.. __ .. S3 .. .. ..
+.. __ .. .. .. .. ..
+__ __ __ .. S4 .. ..
+solution:
+D1 l2 __ D2 __ D3 __
+__ I0 __ I0 __ I0 __
+__ L0 Y0 L3 L1 l3 __
+## __ I0 L1 T3 l1 D4
+__ ## I0 S1 L0 L3 S2
+.. __ I0 S3 M2 I1 M3
+.. __ L0 I1 L3 L1 L3
+__ __ __ .. S4 L3 ..

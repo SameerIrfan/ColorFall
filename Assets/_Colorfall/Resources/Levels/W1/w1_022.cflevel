@@ -1,0 +1,18 @@
+id: w1_022
+name: The Secret Orchid
+number: 22
+world: 1
+inventory: Y=1 L=5 I=1
+S1: cyan 240 W
+D1: cyan 120 S
+D2: cyan 120 W
+grid:
+.. D1 .. ..
+.. .. .. ..
+.. S1 .. D2
+.. .. .. ..
+solution:
+.. D1 .. ..
+L1 L3 .. ..
+Y3 S1 L1 D2
+L0 I1 L3 ..

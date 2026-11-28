@@ -1,0 +1,20 @@
+id: w1_037
+name: Winding Tulip
+number: 37
+world: 1
+inventory: M=1 L=1 I=9
+S1: cyan 60 S
+S2: magenta 60 W
+D1: blue 120 S
+grid:
+.. D1 .. .. ..
+S1 .. .. .. ..
+.. .. .. .. ##
+.. .. .. .. ..
+.. .. .. .. S2
+solution:
+.. D1 .. .. ..
+S1 I0 .. .. ..
+I0 I0 .. .. ##
+I0 I0 .. .. ..
+L0 M0 I1 I1 S2

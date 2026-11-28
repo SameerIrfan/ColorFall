@@ -1,0 +1,22 @@
+id: w3_025
+name: Starlit Spire
+number: 25
+world: 3
+reservoir: 360
+inventory: Y=1 R=1 L=3 I=8
+S1: orange 180 E
+S2: orange 180 E
+D1: orange 180 S
+D2: orange 180 E
+grid:
+.. .. .. .. .. D1
+.. ## .. .. .. ..
+D2 i1 .. .. .. ..
+S1 .. .. .. .. ..
+S2 .. .. .. .. ..
+solution:
+.. .. .. .. .. D1
+.. ## .. .. .. I0
+D2 i1 I1 I1 Y0 L3
+S1 I1 I1 L2 I0 ..
+S2 I1 I1 R1 L3 ..

@@ -1,0 +1,21 @@
+id: w3_042
+name: Glowing Gallery
+number: 42
+world: 3
+inventory: M=2 L=7 I=5
+S1: yellow 60 E
+S2: yellow 120 N
+S3: magenta 60 N
+D1: orange 240 S
+grid:
+## .. .. S1 .. ..
+.. .. D1 .. .. i0
+.. .. .. .. .. ..
+S2 .. .. .. .. ..
+.. .. .. .. .. S3
+solution:
+## .. .. S1 I1 L2
+.. .. D1 .. .. i0
+L1 L2 I0 .. .. I0
+S2 M1 L3 L1 I1 M3
+.. L0 I1 L3 .. S3

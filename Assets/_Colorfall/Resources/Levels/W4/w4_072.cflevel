@@ -1,0 +1,28 @@
+id: w4_072
+name: Bright Windmill
+number: 72
+world: 4
+inventory: M=1 Y=1 T=1 L=11 I=8
+S1: violet 120 S
+S2: red 60 E
+S3: blue 60 W
+D1: violet 120 S
+D2: violet 120 S
+grid:
+__ ## __ D1 __ __ __
+.. __ D2 .. __ __ ##
+__ l1 .. .. __ __ __
+.. .. __ .. __ .. __
+S1 .. .. .. __ __ ..
+.. .. .. __ .. .. __
+.. .. .. .. .. __ ##
+.. .. .. S2 .. S3 __
+solution:
+__ ## __ D1 __ __ __
+.. __ D2 I0 __ __ ##
+__ l1 L3 I0 __ __ __
+.. I0 __ I0 __ .. __
+S1 L0 Y0 L3 __ __ ..
+I0 L1 L3 __ .. .. __
+I0 I0 L1 I1 L2 __ ##
+L0 T0 L3 S2 M0 S3 __

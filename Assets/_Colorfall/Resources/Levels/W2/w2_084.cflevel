@@ -1,0 +1,26 @@
+id: w2_084
+name: The Precise Gasket
+number: 84
+world: 2
+inventory: T=3 L=11 I=6
+S1: yellow 120 N
+S2: yellow 120 N
+S3: yellow 240 N
+D1: yellow 240 S
+D2: yellow 240 S
+grid:
+D1 .. .. ## .. ..
+.. .. ## .. D2 ..
+l1 .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. S1 S2 i0
+.. S3 .. .. .. ..
+## .. .. ## .. ..
+solution:
+D1 .. .. ## .. ..
+L0 L2 ## .. D2 ..
+l1 T0 I1 I1 L3 ..
+L0 T2 L2 L1 T2 L2
+.. I0 I0 S1 S2 i0
+.. S3 L0 I1 I1 L3
+## .. .. ## .. ..

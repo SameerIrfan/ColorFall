@@ -1,0 +1,26 @@
+id: w2_070
+name: Smoky Pressure Line
+number: 70
+world: 2
+reservoir: 120
+inventory: Y=1 R=1 L=7 I=5
+S1: magenta 180 N
+S2: green 60 S
+S3: green 60 W
+S4: red 240 E
+D1: red 120 S
+D2: red 120 S
+D3: magenta 180 S
+D4: green 120 E
+grid:
+.. ## .. D1 D2 D3
+D4 .. .. .. .. S1
+S2 i0 .. .. .. ..
+.. .. .. .. .. ..
+.. .. S3 S4 .. ..
+solution:
+.. ## .. D1 D2 D3
+D4 L2 .. I0 I0 S1
+S2 i0 .. I0 L0 L2
+I0 I0 .. L0 Y0 L3
+L0 R0 S3 S4 L3 ..

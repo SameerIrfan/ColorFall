@@ -1,0 +1,22 @@
+id: w1_121
+name: Dewy Trellis
+number: 121
+world: 1
+inventory: M=2 Y=1 L=11 I=4
+S1: yellow 90 E
+S2: magenta 180 S
+S3: cyan 90 E
+D1: red 180 S
+D2: blue 180 S
+grid:
+D1 S1 .. D2 .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ##
+.. i0 S2 S3 .. ..
+.. .. .. .. .. ..
+solution:
+D1 S1 L2 D2 .. ..
+L0 I1 M3 L0 L2 ..
+.. L1 L3 .. I0 ##
+.. i0 S2 S3 M0 L2
+.. L0 Y2 I1 I1 L3

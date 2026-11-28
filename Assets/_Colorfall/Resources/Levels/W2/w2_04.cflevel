@@ -1,0 +1,22 @@
+id: w2_04
+name: Gear Train
+world: 2
+number: 4
+intro: The fixed brass pipes are part of the route.
+inventory: I=2 L=5
+S1: magenta 120 E
+D1: magenta 120 S
+grid:
+.. .. .. .. ## D1
+.. .. .. .. i1 ..
+.. ## .. .. ## ..
+.. .. .. i0 .. ..
+.. ## .. .. .. ..
+S1 .. .. ## .. ..
+solution:
+.. .. .. .. ## D1
+.. .. .. L1 i1 L3
+.. ## .. I0 ## ..
+.. .. .. i0 .. ..
+.. ## L1 L3 .. ..
+S1 I1 L3 ## .. ..

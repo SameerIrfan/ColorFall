@@ -1,0 +1,27 @@
+id: w4_119
+name: The Silver Steps
+number: 119
+world: 4
+inventory: M=3 Y=1 L=7 I=11
+S1: violet 60 N
+S2: cyan 60 E
+S3: magenta 120 E
+S4: yellow 60 E
+D1: violet 60 S
+D2: violet 240 E
+grid:
+__ __ __ __ __ __ D1
+__ ## .. ## __ __ ..
+__ __ .. .. .. __ S1
+D2 l2 .. S2 .. .. ..
+__ .. .. .. .. S3 ..
+.. .. .. .. l0 .. ..
+.. __ .. S4 .. .. l3
+solution:
+__ __ __ __ __ __ D1
+__ ## .. ## __ __ I0
+__ __ L1 I1 L2 __ S1
+D2 l2 I0 S2 M0 I1 L2
+__ I0 L0 M2 L2 S3 Y1
+.. L0 I1 L3 l0 I1 M3
+.. __ .. S4 I1 I1 l3

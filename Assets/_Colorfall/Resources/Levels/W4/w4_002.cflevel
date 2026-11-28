@@ -1,0 +1,24 @@
+id: w4_002
+name: The Kite Perch
+number: 2
+intro: Every colour you know, high above the clouds.
+world: 4
+inventory: T=2 L=6 I=3
+S1: cyan 60 W
+S2: cyan 60 W
+S3: cyan 120 W
+D1: cyan 240 S
+grid:
+.. __ D1 .. ..
+.. __ .. .. __
+## .. __ .. __
+.. .. .. .. __
+.. S1 l0 .. __
+.. S2 __ .. S3
+solution:
+.. __ D1 .. ..
+.. __ L0 L2 __
+## .. __ I0 __
+L1 I1 L2 I0 __
+T1 S1 l0 T3 __
+L0 S2 __ L0 S3

@@ -1,0 +1,21 @@
+id: w3_039
+name: Sleeping Prism
+number: 39
+world: 3
+inventory: Y=2 L=6 I=9
+S1: violet 360 S
+S2: cyan 480 E
+D1: violet 180 S
+D2: violet 180 S
+D3: cyan 240 S
+D4: cyan 240 S
+grid:
+D1 .. D2 D3 .. D4 ..
+.. S1 .. .. .. .. ..
+.. .. .. .. S2 .. ..
+## .. .. l0 .. .. ..
+solution:
+D1 .. D2 D3 .. D4 ..
+I0 S1 I0 I0 .. L0 L2
+L0 Y2 L3 I0 S2 I1 Y1
+## .. .. l0 I1 I1 L3

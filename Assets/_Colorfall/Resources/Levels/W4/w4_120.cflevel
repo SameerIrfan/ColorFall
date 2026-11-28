@@ -1,0 +1,31 @@
+id: w4_120
+name: Feathered Cloud
+number: 120
+world: 4
+inventory: M=3 Y=1 L=7 I=12
+S1: blue 60 E
+S2: red 60 W
+S3: magenta 60 W
+S4: cyan 60 W
+S5: red 120 E
+D1: violet 120 S
+D2: violet 120 S
+D3: violet 120 S
+grid:
+D1 __ S1 .. D2 __ ..
+.. __ .. l0 .. S2 D3
+l0 .. .. .. .. i1 ..
+__ __ __ __ .. .. __
+__ .. __ .. .. __ ##
+.. .. S3 __ .. __ ##
+.. .. .. .. .. .. __
+.. S4 __ S5 .. .. __
+solution:
+D1 __ S1 L2 D2 __ ..
+I0 __ .. l0 M0 S2 D3
+l0 I1 I1 I1 Y0 i1 L3
+__ __ __ __ I0 .. __
+__ .. __ .. I0 __ ##
+L1 I1 S3 __ I0 __ ##
+M1 I1 I1 I1 M0 L2 __
+L0 S4 __ S5 I1 L3 __

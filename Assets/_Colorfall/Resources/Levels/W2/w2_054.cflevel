@@ -1,0 +1,25 @@
+id: w2_054
+name: Burnished Piston
+number: 54
+world: 2
+reservoir: 120
+inventory: R=1 T=2 L=6 I=6
+S1: yellow 60 E
+S2: cyan 120 N
+S3: cyan 60 E
+S4: cyan 60 W
+S5: yellow 60 N
+D1: cyan 240 S
+D2: yellow 120 S
+grid:
+D1 D2 .. .. ..
+.. .. .. .. ..
+.. S1 .. .. ##
+.. .. .. l0 ..
+S2 S3 .. S4 S5
+solution:
+D1 D2 .. .. ..
+I0 L0 I1 L2 ..
+I0 S1 I1 T3 ##
+T1 I1 L2 l0 L2
+S2 S3 R0 S4 S5

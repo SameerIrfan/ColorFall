@@ -1,0 +1,19 @@
+id: w1_06
+name: Twin Pots
+world: 1
+number: 6
+intro: Liquid enters a Splitter only at its arrow.
+inventory: Y=1 L=1 I=2
+S1: cyan 120 W
+D1: cyan 60 E
+D2: cyan 60 N
+grid:
+.. .. .. .. ..
+D1 .. .. .. ..
+.. .. .. .. S1
+.. .. D2 .. ..
+solution:
+.. .. .. .. ..
+D1 I1 L2 .. ..
+.. .. Y3 I1 S1
+.. .. D2 .. ..

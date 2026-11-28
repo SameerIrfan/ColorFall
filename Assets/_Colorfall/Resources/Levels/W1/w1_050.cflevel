@@ -1,0 +1,20 @@
+id: w1_050
+name: The Amber Path
+number: 50
+world: 1
+inventory: Y=1 L=6 I=3
+S1: cyan 240 E
+D1: cyan 120 W
+D2: cyan 120 E
+grid:
+.. .. .. .. .. D1
+D2 .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. S1 ..
+.. .. ## .. ## ..
+solution:
+.. .. .. .. L1 D1
+D2 L2 .. .. Y3 L2
+.. L0 I1 I1 L3 I0
+.. .. .. .. S1 L3
+.. .. ## .. ## ..

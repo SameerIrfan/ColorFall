@@ -1,0 +1,30 @@
+id: w4_078
+name: Little Bridge
+number: 78
+world: 4
+inventory: M=2 T=1 L=7 I=10
+S1: red 60 S
+S2: magenta 60 S
+S3: cyan 120 S
+S4: blue 60 N
+S5: magenta 60 W
+D1: violet 120 S
+D2: blue 240 W
+grid:
+__ S1 .. D1 ## __
+.. .. __ .. .. __
+.. .. .. .. .. __
+.. __ __ __ .. D2
+.. .. __ S2 .. S3
+.. ## .. .. l0 ..
+S4 __ __ .. .. ..
+__ __ __ .. .. S5
+solution:
+__ S1 .. D1 ## __
+L1 L3 __ I0 .. __
+M1 I1 I1 L3 .. __
+I0 __ __ __ L1 D2
+I0 .. __ S2 I0 S3
+I0 ## .. I0 l0 M3
+S4 __ __ I0 L1 L3
+__ __ __ L0 T0 S5

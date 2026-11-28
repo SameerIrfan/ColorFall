@@ -1,0 +1,27 @@
+id: w2_076
+name: Ironwood Gasket
+number: 76
+world: 2
+inventory: M=1 Y=1 L=10 I=4
+S1: yellow 60 S
+S2: red 60 N
+S3: magenta 60 N
+D1: red 60 S
+D2: red 60 S
+D3: red 60 E
+grid:
+D1 D2 .. S1 ##
+.. .. .. .. ..
+S2 .. .. .. ..
+D3 .. .. l2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. S3 ##
+solution:
+D1 D2 .. S1 ##
+I0 I0 .. L0 L2
+S2 L0 L2 .. I0
+D3 L2 Y3 l2 I0
+.. L0 L3 L0 M3
+.. .. .. L1 L3
+.. .. .. S3 ##

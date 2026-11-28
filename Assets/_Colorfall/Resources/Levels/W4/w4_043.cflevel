@@ -1,0 +1,26 @@
+id: w4_043
+name: Dawn Orchard
+number: 43
+world: 4
+inventory: M=3 L=4 I=6
+S1: yellow 60 S
+S2: cyan 60 S
+S3: magenta 60 S
+S4: magenta 60 N
+D1: violet 240 S
+grid:
+.. D1 __ __ ..
+__ .. __ __ ..
+__ .. __ .. __
+S1 .. __ .. ##
+.. .. .. .. __
+i0 S2 .. __ S3
+S4 l0 .. .. ..
+solution:
+.. D1 __ __ ..
+__ I0 __ __ ..
+__ I0 __ .. __
+S1 I0 __ .. ##
+M1 M0 L2 .. __
+i0 S2 I0 __ S3
+S4 l0 M0 I1 L3

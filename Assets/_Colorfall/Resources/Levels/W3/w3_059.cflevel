@@ -1,0 +1,28 @@
+id: w3_059
+name: Twilight Lode
+number: 59
+world: 3
+inventory: M=2 T=1 L=7 I=4
+S1: cyan 60 W
+S2: violet 240 E
+S3: magenta 60 N
+S4: yellow 60 E
+S5: magenta 60 N
+D1: blue 120 S
+D2: violet 120 S
+D3: violet 120 S
+D4: red 120 E
+grid:
+.. D1 l1 S1 D2 D3
+## .. .. S2 .. ..
+D4 .. S3 S4 .. ..
+.. .. .. .. .. ..
+## ## .. .. __ S5
+.. .. .. .. .. ..
+solution:
+.. D1 l1 S1 D2 D3
+## L0 M3 S2 T0 L3
+D4 L2 S3 S4 M2 L2
+.. L0 I1 I1 L3 I0
+## ## .. .. __ S5
+.. .. .. .. .. ..

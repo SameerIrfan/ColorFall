@@ -1,0 +1,31 @@
+id: w3_103
+name: Hollow Cluster
+number: 103
+world: 3
+inventory: M=2 Y=1 T=1 L=8 I=7
+S1: orange 480 N
+S2: cyan 180 W
+S3: red 60 S
+S4: yellow 60 E
+S5: red 60 W
+S6: yellow 60 N
+D1: cyan 180 S
+D2: orange 240 S
+D3: orange 240 S
+D4: orange 240 W
+grid:
+.. .. D1 .. D2 ##
+.. .. .. D3 .. ..
+.. .. __ .. l3 S1
+.. .. .. .. .. D4
+## l0 S2 .. ## S3
+.. .. .. .. .. ..
+S4 .. .. .. S5 S6
+solution:
+.. .. D1 .. D2 ##
+.. L1 L3 D3 Y3 L2
+.. I0 __ L0 l3 S1
+.. I0 .. L1 I1 D4
+## l0 S2 I0 ## S3
+.. .. L1 T0 I1 M3
+S4 I1 M0 I1 S5 S6

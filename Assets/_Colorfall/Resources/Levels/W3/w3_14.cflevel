@@ -1,0 +1,22 @@
+id: w3_14
+name: Twin Furnaces
+world: 3
+number: 14
+intro: Brew the Red in the middle, then send it both ways.
+inventory: M=3 Y=1 I=6 L=1
+S1: yellow 120 E
+S2: magenta 120 W
+S3: yellow 120 E
+S4: blue 120 W
+D1: orange 240 S
+D2: violet 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+S3 .. .. .. .. .. S4
+.. S1 .. .. .. S2 ..
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+S3 M0 I1 Y0 I1 M0 S4
+.. S1 I1 M0 I1 S2 ..

@@ -1,0 +1,27 @@
+id: w4_046
+name: The High Nest
+number: 46
+intro: Tip: a Mixing Chamber only makes a full batch when both sides get equal amounts.
+world: 4
+inventory: M=2 T=1 L=6 I=7
+S1: yellow 120 N
+S2: red 120 N
+S3: red 60 S
+S4: yellow 60 E
+D1: orange 120 S
+D2: orange 120 S
+D3: orange 120 W
+grid:
+.. .. .. .. D1 __
+.. D2 .. .. .. ..
+S1 .. S2 S3 .. D3
+__ .. .. .. __ ..
+__ __ .. .. ## __
+__ __ S4 .. __ __
+solution:
+L1 I1 L2 .. D1 __
+I0 D2 M1 I1 T3 ..
+S1 I0 S2 S3 L0 D3
+__ L0 I1 M3 __ ..
+__ __ .. I0 ## __
+__ __ S4 L3 __ __

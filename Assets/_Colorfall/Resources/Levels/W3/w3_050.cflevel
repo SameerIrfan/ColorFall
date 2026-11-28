@@ -1,0 +1,22 @@
+id: w3_050
+name: Starlit Mine
+number: 50
+world: 3
+inventory: M=2 T=1 L=8 I=7
+S1: cyan 60 W
+S2: magenta 60 N
+S3: cyan 60 E
+S4: magenta 60 W
+D1: blue 240 S
+grid:
+.. .. S1 D1 .. ..
+.. .. .. .. .. ..
+.. S2 .. .. .. ..
+S3 .. .. S4 .. ..
+.. .. .. .. .. ##
+solution:
+.. L1 S1 D1 .. ..
+.. M1 L2 L0 I1 L2
+.. S2 L0 I1 T2 L3
+S3 I1 M2 S4 I0 ..
+.. .. L0 I1 L3 ##

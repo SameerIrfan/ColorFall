@@ -1,0 +1,21 @@
+id: w2_033
+name: The Ticking Pressure Line
+number: 33
+world: 2
+inventory: M=1 Y=1 L=7 I=3
+S1: cyan 120 E
+S2: magenta 120 W
+D1: blue 120 S
+D2: blue 120 W
+grid:
+D1 S1 .. .. S2
+.. .. .. .. D2
+## .. .. i0 ..
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+D1 S1 M2 I1 S2
+L0 L2 I0 L1 D2
+## Y3 L3 i0 ..
+.. L0 I1 L3 ..
+.. .. .. .. ..

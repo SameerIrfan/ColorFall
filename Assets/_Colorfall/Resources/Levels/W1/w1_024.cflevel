@@ -1,0 +1,20 @@
+id: w1_024
+name: Wandering Bud
+number: 24
+world: 1
+inventory: M=1 L=2 I=4
+S1: magenta 120 S
+S2: yellow 120 E
+D1: red 240 S
+grid:
+.. .. D1 ..
+.. .. .. ..
+.. ## .. S1
+.. .. .. ..
+S2 .. .. ..
+solution:
+.. .. D1 ..
+.. .. I0 ..
+.. ## I0 S1
+.. .. L0 M3
+S2 I1 I1 L3

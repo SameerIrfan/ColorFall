@@ -1,0 +1,22 @@
+id: w1_119
+name: Little Terrace
+number: 119
+world: 1
+inventory: M=1 Y=1 T=1 L=5 I=8
+S1: blue 240 E
+S2: cyan 120 E
+S3: magenta 120 W
+D1: blue 240 S
+D2: blue 240 E
+grid:
+.. .. ## D1 .. .. ..
+.. .. ## .. .. .. ..
+D2 i1 .. .. .. .. ..
+S1 .. .. .. .. .. ..
+S2 .. .. S3 .. .. ..
+solution:
+.. .. ## D1 .. .. ..
+.. .. ## L0 I1 L2 ..
+D2 i1 I1 I1 L2 I0 ..
+S1 T2 I1 I1 Y1 I0 ..
+S2 M0 I1 S3 L0 L3 ..

@@ -1,0 +1,25 @@
+id: w4_026
+name: Wandering Bridge
+number: 26
+world: 4
+inventory: M=1 T=1 L=7 I=5
+S1: violet 240 E
+S2: blue 60 N
+S3: red 60 W
+S4: violet 120 N
+D1: violet 240 S
+D2: violet 240 S
+grid:
+__ ## .. __ D1 __
+__ __ .. D2 .. ..
+__ __ .. .. .. ..
+.. __ S1 .. .. ..
+.. .. .. .. .. ..
+S2 __ .. .. S3 S4
+solution:
+__ ## .. __ D1 __
+__ __ .. D2 I0 ..
+__ __ .. I0 I0 ..
+.. __ S1 L3 T1 L2
+L1 I1 L2 L1 L3 I0
+S2 __ L0 M0 S3 S4

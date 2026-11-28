@@ -1,0 +1,28 @@
+id: w2_113
+name: Rattling Still
+number: 113
+world: 2
+inventory: M=1 Y=1 T=1 L=8 I=6
+S1: blue 60 N
+S2: magenta 90 N
+S3: cyan 60 E
+S4: magenta 60 W
+S5: magenta 90 W
+D1: blue 60 S
+D2: blue 60 S
+D3: magenta 180 S
+D4: blue 60 S
+grid:
+.. .. .. D1 D2 D3 ..
+## .. D4 .. .. .. ..
+.. .. .. S1 .. .. ..
+.. .. .. .. .. .. S2
+S3 .. S4 i0 .. .. S5
+## .. .. .. ## .. ..
+solution:
+.. .. .. D1 D2 D3 ..
+## .. D4 I0 I0 L0 L2
+.. .. I0 S1 I0 L1 T3
+.. .. L0 Y0 L3 I0 S2
+S3 M2 S4 i0 .. L0 S5
+## L0 I1 L3 ## .. ..

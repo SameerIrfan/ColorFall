@@ -1,0 +1,23 @@
+id: w1_20
+name: Reservoir Challenge
+world: 1
+number: 20
+intro: A Reservoir gathers streams, then releases them together.
+reservoir: 240
+inventory: R=1 Y=1 I=7 L=2
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 120 S
+D2: cyan 120 S
+grid:
+D1 .. .. .. D2
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+D1 .. .. .. D2
+I0 .. .. .. I0
+L0 I1 Y0 I1 L3
+.. .. I0 .. ..
+S1 I1 R0 I1 S2

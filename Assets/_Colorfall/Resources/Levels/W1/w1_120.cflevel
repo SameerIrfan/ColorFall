@@ -1,0 +1,27 @@
+id: w1_120
+name: Rain Pergola
+number: 120
+world: 1
+inventory: M=2 L=7 I=8
+S1: yellow 60 S
+S2: cyan 120 E
+S3: cyan 60 W
+S4: magenta 60 N
+S5: cyan 60 W
+D1: cyan 120 S
+D2: green 120 S
+D3: blue 120 S
+grid:
+.. .. D1 .. ..
+S1 S2 .. D2 D3
+.. .. .. .. ..
+l0 .. S3 ## ..
+.. .. .. .. ..
+S4 .. .. .. S5
+solution:
+.. .. D1 .. ..
+S1 S2 L3 D2 D3
+M1 I1 I1 L3 I0
+l0 I1 S3 ## I0
+L1 I1 L2 L1 L3
+S4 .. L0 M0 S5

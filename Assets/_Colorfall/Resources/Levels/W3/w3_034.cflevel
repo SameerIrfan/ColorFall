@@ -1,0 +1,23 @@
+id: w3_034
+name: The Violet Lantern
+number: 34
+world: 3
+inventory: M=2 L=10 I=3
+S1: cyan 120 S
+S2: magenta 60 S
+S3: yellow 60 S
+S4: magenta 120 W
+D1: blue 240 S
+D2: red 120 S
+grid:
+.. .. D1 .. .. ..
+## .. .. .. D2 ..
+S1 .. S2 .. .. ..
+.. .. .. .. S3 ..
+.. S4 .. .. .. ..
+solution:
+.. .. D1 .. .. ..
+## L1 L3 .. D2 ..
+S1 I0 S2 L1 L3 ..
+M1 L3 I0 I0 S3 ..
+L0 S4 L0 M0 L3 ..

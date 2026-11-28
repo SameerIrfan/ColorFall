@@ -1,0 +1,25 @@
+id: w2_063
+name: Golden Piston
+number: 63
+world: 2
+inventory: M=1 T=1 L=7 I=5
+S1: red 120 N
+S2: magenta 60 E
+S3: yellow 60 E
+S4: yellow 60 W
+S5: cyan 60 E
+D1: red 120 S
+D2: yellow 120 E
+D3: blue 120 S
+grid:
+.. ## .. D1 .. ..
+D2 .. .. .. .. D3
+.. .. .. .. .. ..
+.. .. S1 S2 .. ..
+S3 .. S4 S5 .. ..
+solution:
+.. ## .. D1 .. ..
+D2 L2 .. I0 .. D3
+.. I0 L1 L3 L1 L3
+.. I0 S1 S2 M0 L2
+S3 T0 S4 S5 I1 L3

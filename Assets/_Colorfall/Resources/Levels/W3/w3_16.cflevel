@@ -1,0 +1,26 @@
+id: w3_16
+name: Deep Garden
+world: 3
+number: 16
+intro: Cyan feeds a Green garden and a Violet crystal.
+inventory: M=3 Y=1 I=6 L=2
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+S4: red 240 S
+D1: green 240 S
+D2: violet 480 W
+grid:
+## .. .. .. S4 .. ##
+.. .. .. .. .. .. ..
+.. .. D1 .. .. .. D2
+.. .. .. .. .. .. ..
+S2 .. .. .. .. .. S3
+## .. .. S1 .. .. ##
+solution:
+## .. .. .. S4 .. ##
+.. .. .. .. I0 .. ..
+.. .. D1 .. M1 I1 D2
+.. .. I0 .. I0 .. ..
+S2 I1 M0 Y0 M0 I1 S3
+## .. .. S1 .. .. ##

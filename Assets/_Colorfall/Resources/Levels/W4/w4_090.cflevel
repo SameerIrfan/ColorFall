@@ -1,0 +1,25 @@
+id: w4_090
+name: Dawn Spire
+number: 90
+world: 4
+inventory: M=3 Y=1 L=5 I=5
+S1: cyan 60 S
+S2: magenta 60 N
+S3: yellow 60 E
+S4: magenta 60 W
+D1: violet 120 S
+D2: violet 120 S
+grid:
+D1 ## __ __ __ D2 __
+.. i1 .. .. .. .. ##
+__ .. .. __ .. __ __
+S1 i0 __ __ .. __ __
+.. .. .. __ .. __ ..
+S2 S3 .. .. .. i1 S4
+solution:
+D1 ## __ __ __ D2 __
+L0 i1 Y0 I1 I1 L3 ##
+__ L1 L3 __ .. __ __
+S1 i0 __ __ .. __ __
+M1 M0 L2 __ .. __ ..
+S2 S3 M0 I1 I1 i1 S4

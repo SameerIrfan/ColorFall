@@ -1,0 +1,23 @@
+id: w4_037
+name: Gusty Isle
+number: 37
+world: 4
+inventory: M=2 L=8 I=5
+S1: yellow 120 E
+S2: yellow 60 E
+S3: magenta 60 W
+D1: orange 240 S
+grid:
+__ D1 S1 .. .. ..
+.. l0 .. .. .. ..
+.. ## __ __ .. ..
+__ __ __ .. .. ..
+.. __ __ .. S2 ..
+.. __ __ .. S3 ..
+solution:
+__ D1 S1 I1 M2 L2
+.. l0 I1 I1 L3 I0
+.. ## __ __ L1 L3
+__ __ __ L1 M0 L2
+.. __ __ I0 S2 L3
+.. __ __ L0 S3 ..

@@ -1,0 +1,29 @@
+id: w1_125
+name: The Little Trellis
+number: 125
+world: 1
+inventory: M=1 Y=1 L=8 I=8
+S1: yellow 120 S
+S2: yellow 60 N
+S3: magenta 60 N
+S4: yellow 60 E
+S5: magenta 60 W
+D1: red 60 S
+D2: yellow 60 S
+D3: yellow 120 E
+D4: magenta 60 W
+D5: red 60 E
+grid:
+.. S1 D1 D2 .. ..
+D3 .. .. S2 .. D4
+D5 .. .. .. .. l2
+## .. .. .. ## ..
+.. .. .. .. .. S3
+S4 .. .. .. S5 ..
+solution:
+.. S1 D1 D2 .. ..
+D3 L3 I0 S2 L1 D4
+D5 L2 L0 L2 L0 l2
+## I0 .. I0 ## I0
+.. L0 Y0 L3 .. S3
+S4 I1 M0 I1 S5 ..

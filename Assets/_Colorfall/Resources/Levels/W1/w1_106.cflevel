@@ -1,0 +1,23 @@
+id: w1_106
+name: Velvet Lawn
+number: 106
+world: 1
+inventory: M=1 Y=1 L=10 I=3
+S1: yellow 120 E
+S2: magenta 120 W
+S3: green 180 E
+D1: red 120 S
+D2: green 180 S
+D3: red 120 S
+grid:
+## D1 S1 .. S2 D2 ..
+D3 .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. i1 .. S3 .. .. ##
+.. .. .. .. .. .. ..
+solution:
+## D1 S1 M2 S2 D2 ..
+D3 L0 L2 I0 L1 L3 ..
+I0 .. Y3 L3 I0 .. ..
+L0 i1 L3 S3 L3 .. ##
+.. .. .. .. .. .. ..

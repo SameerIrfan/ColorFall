@@ -1,0 +1,22 @@
+id: w1_18
+name: Limited Glass
+world: 1
+number: 18
+intro: Only the pieces in the tray. Plan before you build!
+inventory: I=6 L=4
+S1: cyan 120 E
+D1: cyan 120 W
+grid:
+.. .. .. .. D1
+.. ## .. .. ..
+.. .. .. ## ..
+## .. .. .. ..
+.. .. ## .. ..
+S1 .. .. .. ..
+solution:
+.. .. L1 I1 D1
+.. ## I0 .. ..
+.. .. I0 ## ..
+## .. L0 L2 ..
+.. .. ## I0 ..
+S1 I1 I1 L3 ..

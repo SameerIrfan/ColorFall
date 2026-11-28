@@ -1,0 +1,25 @@
+id: w2_060
+name: Quiet Pressure Line
+number: 60
+world: 2
+inventory: M=2 L=5 I=5
+S1: yellow 90 E
+S2: yellow 90 S
+S3: cyan 90 N
+S4: green 240 N
+S5: cyan 90 E
+D1: green 180 S
+D2: green 240 S
+D3: green 180 E
+grid:
+.. D1 S1 .. D2
+.. .. .. .. ..
+D3 .. S2 .. ..
+.. .. .. S3 S4
+S5 .. .. ## ..
+solution:
+.. D1 S1 L2 D2
+.. L0 I1 M3 I0
+D3 L2 S2 I0 I0
+.. L0 M3 S3 S4
+S5 I1 L3 ## ..

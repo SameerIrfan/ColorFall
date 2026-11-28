@@ -1,0 +1,30 @@
+id: w2_094
+name: Brass Still
+number: 94
+world: 2
+reservoir: 240
+inventory: M=1 Y=1 R=1 L=8 I=6
+S1: cyan 80 S
+S2: cyan 80 W
+S3: cyan 80 E
+S4: cyan 120 E
+S5: magenta 120 W
+D1: blue 120 S
+D2: blue 120 S
+D3: cyan 240 S
+grid:
+## .. D1 .. D2
+.. D3 .. .. ..
+.. .. S1 .. ..
+## .. .. S2 ..
+S3 .. .. .. ..
+.. .. .. i0 ..
+S4 .. .. .. S5
+solution:
+## .. D1 .. D2
+.. D3 L0 Y0 L3
+.. I0 S1 L0 L2
+## L0 R3 S2 I0
+S3 I1 L3 L1 L3
+.. .. .. i0 ..
+S4 I1 I1 M0 S5

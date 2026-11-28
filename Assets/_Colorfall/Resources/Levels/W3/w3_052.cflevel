@@ -1,0 +1,26 @@
+id: w3_052
+name: Echoing Spring
+number: 52
+world: 3
+inventory: M=2 Y=1 L=6 I=6
+S1: blue 90 S
+S2: magenta 240 S
+S3: red 90 N
+S4: cyan 240 W
+D1: blue 240 S
+D2: violet 180 E
+D3: blue 240 S
+grid:
+.. ## .. .. D1 ..
+D2 .. D3 .. i0 ##
+.. .. .. .. .. ..
+S1 .. S2 .. .. ..
+.. .. .. .. .. ..
+S3 .. .. .. S4 ..
+solution:
+.. ## .. .. D1 ..
+D2 L2 D3 .. i0 ##
+.. I0 L0 Y0 L3 ..
+S1 I0 S2 I0 .. ..
+M1 L3 M1 L3 .. ..
+S3 .. L0 I1 S4 ..

@@ -1,0 +1,24 @@
+id: w1_066
+name: Honey Glade
+number: 66
+intro: Tip: a Mixing Chamber only makes a full batch when both sides get equal amounts.
+world: 1
+inventory: T=2 L=7 I=4
+S1: cyan 120 N
+S2: cyan 60 E
+S3: cyan 60 N
+D1: cyan 240 S
+grid:
+## D1 .. .. ..
+.. .. ## .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. l2
+S2 .. .. .. S3
+solution:
+## D1 .. .. ..
+L1 L3 ## .. ..
+T1 L2 .. .. ..
+I0 I0 .. .. ..
+S1 I0 L1 I1 l2
+S2 T0 L3 .. S3

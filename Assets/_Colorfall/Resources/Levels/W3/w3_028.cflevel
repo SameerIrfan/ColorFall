@@ -1,0 +1,23 @@
+id: w3_028
+name: Dusky Hall
+number: 28
+world: 3
+inventory: M=1 Y=1 L=7 I=6
+S1: blue 240 E
+S2: red 240 N
+D1: violet 240 S
+D2: violet 240 W
+grid:
+.. D1 S1 .. ..
+.. .. .. .. S2
+.. .. .. .. D2
+.. .. .. .. ..
+.. .. .. .. ..
+.. ## .. .. ..
+solution:
+.. D1 S1 M2 L2
+.. I0 L1 L3 S2
+.. I0 I0 L1 D2
+.. Y3 L3 I0 ..
+.. L0 I1 L3 ..
+.. ## .. .. ..

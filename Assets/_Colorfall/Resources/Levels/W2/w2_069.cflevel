@@ -1,0 +1,27 @@
+id: w2_069
+name: Oiled Cog
+number: 69
+world: 2
+inventory: M=1 Y=1 L=7 I=4
+S1: cyan 180 N
+S2: cyan 180 N
+S3: yellow 120 S
+S4: magenta 120 N
+D1: cyan 180 S
+D2: cyan 180 S
+D3: red 120 S
+D4: red 120 W
+grid:
+.. .. .. D1 D2
+D3 ## .. S1 S2
+.. .. .. .. D4
+.. .. l0 .. S3
+.. .. .. .. ..
+S4 .. .. .. ..
+solution:
+.. .. .. D1 D2
+D3 ## .. S1 S2
+L0 I1 Y0 I1 D4
+.. .. l0 L2 S3
+L1 I1 L2 L0 M3
+S4 .. L0 I1 L3

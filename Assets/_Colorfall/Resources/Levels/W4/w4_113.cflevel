@@ -1,0 +1,27 @@
+id: w4_113
+name: Rainbow Garden
+number: 113
+world: 4
+inventory: M=3 Y=1 L=10 I=6
+S1: green 60 N
+S2: yellow 60 S
+S3: cyan 60 E
+S4: magenta 120 N
+D1: violet 240 S
+D2: green 60 S
+grid:
+.. __ __ ## D1 __ __
+D2 __ ## l1 .. .. __
+.. .. .. i0 .. .. ..
+__ .. S1 .. .. S2 ..
+__ .. __ __ .. .. ..
+__ __ __ __ i0 .. ..
+__ __ S3 .. .. .. S4
+solution:
+.. __ __ ## D1 __ __
+D2 __ ## l1 L3 .. __
+L0 I1 L2 i0 L1 I1 L2
+__ .. S1 L0 M3 S2 I0
+__ .. __ __ I0 M1 L3
+__ __ __ __ i0 Y3 L2
+__ __ S3 I1 M0 L3 S4

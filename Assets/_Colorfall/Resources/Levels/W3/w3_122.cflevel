@@ -1,0 +1,27 @@
+id: w3_122
+name: Gleaming Spire
+number: 122
+world: 3
+inventory: M=4 L=7 I=12
+S1: yellow 60 S
+S2: red 60 S
+S3: cyan 60 S
+S4: blue 60 W
+S5: magenta 60 N
+S6: magenta 60 W
+D1: violet 240 S
+D2: violet 120 S
+grid:
+__ ## .. D1 .. .. D2
+## .. S1 .. ## .. ..
+l1 .. l3 .. .. S2 ..
+.. .. .. .. .. .. ..
+.. .. S3 .. .. .. S4
+.. S5 .. .. .. .. S6
+solution:
+__ ## .. D1 .. .. D2
+## .. S1 I0 ## .. I0
+l1 I1 l3 I0 .. S2 I0
+M1 I1 I1 M0 L2 M1 L3
+L0 L2 S3 .. I0 L0 S4
+.. S5 L0 I1 M0 I1 S6

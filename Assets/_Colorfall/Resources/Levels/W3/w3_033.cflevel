@@ -1,0 +1,23 @@
+id: w3_033
+name: Silent Vein
+number: 33
+world: 3
+inventory: M=1 Y=1 L=7 I=4
+S1: magenta 60 E
+S2: blue 240 S
+S3: cyan 60 N
+D1: blue 120 S
+D2: blue 120 S
+D3: blue 120 S
+grid:
+.. .. .. S1 ..
+.. D1 D2 D3 ..
+.. .. .. .. ..
+.. S2 .. .. ..
+l0 .. .. S3 ##
+solution:
+.. .. .. S1 L2
+.. D1 D2 D3 I0
+L1 L3 I0 L0 M3
+I0 S2 I0 L1 L3
+l0 Y2 L3 S3 ##

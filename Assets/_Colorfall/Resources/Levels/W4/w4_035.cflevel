@@ -1,0 +1,23 @@
+id: w4_035
+name: Misty Waterfall
+number: 35
+world: 4
+inventory: M=1 Y=1 L=9 I=4
+S1: orange 360 W
+S2: cyan 90 W
+S3: yellow 90 N
+D1: orange 180 S
+D2: orange 180 S
+D3: green 180 E
+grid:
+__ .. D1 .. S1 D2 ..
+D3 .. .. .. .. .. __
+.. .. .. .. __ .. __
+.. .. S2 .. ## __ __
+S3 .. .. .. .. __ __
+solution:
+__ .. D1 L1 S1 D2 ..
+D3 L2 L0 Y2 I1 L3 __
+.. L0 I1 L2 __ .. __
+L1 M2 S2 I0 ## __ __
+S3 L0 I1 L3 .. __ __

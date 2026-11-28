@@ -1,0 +1,32 @@
+id: w4_112
+name: Calm Garden
+number: 112
+world: 4
+reservoir: 180
+inventory: M=1 R=2 T=1 L=14 I=7
+S1: blue 90 S
+S2: blue 90 W
+S3: cyan 90 N
+S4: cyan 90 E
+S5: magenta 180 N
+D1: blue 180 S
+D2: blue 180 W
+D3: blue 180 E
+grid:
+__ __ __ D1 S1 .. D2
+D3 l2 __ .. .. .. __
+__ .. .. .. .. .. __
+__ ## l0 .. .. S2 __
+.. .. .. .. .. __ __
+S3 .. .. .. .. ## __
+__ .. .. .. .. .. __
+S4 .. .. S5 __ __ __
+solution:
+__ __ __ D1 S1 L1 D2
+D3 l2 __ I0 R1 L3 __
+__ L0 T2 L3 I0 .. __
+__ ## l0 L2 L0 S2 __
+L1 L2 L1 M0 L2 __ __
+S3 I0 I0 L1 L3 ## __
+__ R1 L3 I0 .. .. __
+S4 L3 .. S5 __ __ __

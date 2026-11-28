@@ -1,0 +1,23 @@
+id: w3_102
+name: Winding Cluster
+number: 102
+world: 3
+inventory: M=3 Y=1 L=7 I=6
+S1: magenta 60 S
+S2: magenta 60 W
+S3: cyan 60 N
+S4: yellow 60 E
+D1: violet 120 E
+D2: violet 120 W
+grid:
+.. .. .. .. .. __
+D1 .. .. .. ## ..
+S1 ## i0 .. .. D2
+.. i1 .. .. .. S2
+S3 S4 .. .. .. ..
+solution:
+.. L1 Y0 L2 .. __
+D1 L3 I0 I0 ## ..
+S1 ## i0 L0 I1 D2
+M1 i1 M0 L2 L1 S2
+S3 S4 I1 M0 L3 ..

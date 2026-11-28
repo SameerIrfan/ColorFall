@@ -1,0 +1,441 @@
+=== w1_01
+id: w1_01
+name: First Flow
+world: 1
+number: 1
+tutorial: first_flow
+intro: Connect the spring to the flower, then press Play.
+inventory: I=2 L=1
+S1: cyan 120 E
+D1: cyan 120 S
+grid:
+.. .. .. ..
+.. .. D1 ..
+.. .. .. ..
+S1 .. .. ..
+solution:
+.. .. .. ..
+.. .. D1 ..
+.. .. I0 ..
+S1 I1 L3 ..
+=== w1_02
+id: w1_02
+name: Bend in the Path
+world: 1
+number: 2
+tutorial: guided
+intro: Corners turn the flow. Tap twice to rotate them.
+inventory: L=5 I=1
+S1: cyan 120 N
+D1: cyan 120 W
+grid:
+.. .. .. D1
+.. .. .. ..
+## .. .. ..
+.. .. .. ##
+S1 .. .. ..
+solution:
+.. .. L1 D1
+.. L1 L3 ..
+## I0 .. ..
+L1 L3 .. ##
+S1 .. .. ..
+=== w1_03
+id: w1_03
+name: Fixed Stones
+world: 1
+number: 3
+intro: Brass-plated pipes are fixed in place. Build around them.
+inventory: I=3 L=2
+S1: cyan 120 N
+D1: cyan 120 S
+grid:
+.. .. .. D1 ..
+.. .. .. .. ..
+.. i1 .. .. ##
+.. .. ## .. ..
+S1 .. .. .. ..
+solution:
+.. .. .. D1 ..
+.. .. .. I0 ..
+L1 i1 I1 L3 ##
+I0 .. ## .. ..
+S1 .. .. .. ..
+=== w1_04
+id: w1_04
+name: Garden Detour
+world: 1
+number: 4
+intro: Open pipe ends spill liquid. Spill nothing to earn the third star.
+inventory: I=7 L=5
+S1: cyan 120 W
+D1: cyan 120 E
+grid:
+D1 .. .. ..
+## ## .. ..
+.. .. .. ..
+.. ## ## ##
+.. .. .. S1
+solution:
+D1 I1 L2 ..
+## ## I0 ..
+L1 I1 L3 ..
+I0 ## ## ##
+L0 I1 I1 S1
+=== w1_05
+id: w1_05
+name: Two Destinations
+world: 1
+number: 5
+intro: A Splitter shares liquid equally between two routes.
+inventory: Y=1 L=2 I=3
+S1: cyan 120 N
+D1: cyan 60 S
+D2: cyan 60 S
+grid:
+D1 .. .. D2
+.. .. .. ..
+.. .. .. ..
+.. S1 .. ..
+solution:
+D1 .. .. D2
+I0 .. .. I0
+L0 Y0 I1 L3
+.. S1 .. ..
+=== w1_06
+id: w1_06
+name: Twin Pots
+world: 1
+number: 6
+intro: Liquid enters a Splitter only at its arrow.
+inventory: Y=1 L=1 I=2
+S1: cyan 120 W
+D1: cyan 60 E
+D2: cyan 60 N
+grid:
+.. .. .. .. ..
+D1 .. .. .. ..
+.. .. .. .. S1
+.. .. D2 .. ..
+solution:
+.. .. .. .. ..
+D1 I1 L2 .. ..
+.. .. Y3 I1 S1
+.. .. D2 .. ..
+=== w1_07
+id: w1_07
+name: Gathering Streams
+world: 1
+number: 7
+intro: Streams of the same colour can merge into one.
+inventory: T=1 I=4
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 T0 I1 S2
+=== w1_08
+id: w1_08
+name: Fork in the Glass
+world: 1
+number: 8
+intro: A T-Junction can split a stream too.
+inventory: T=1 I=3 L=2
+S1: cyan 120 N
+D1: cyan 60 S
+D2: cyan 60 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. S1 .. ..
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+.. L0 T2 L3 ..
+.. .. I0 .. ..
+.. .. S1 .. ..
+=== w1_09
+id: w1_09
+name: Three Ways
+world: 1
+number: 9
+inventory: X=1 I=4
+S1: cyan 120 N
+D1: cyan 40 S
+D2: cyan 40 E
+D3: cyan 40 W
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+D2 .. .. .. D3
+.. .. .. .. ..
+.. .. S1 .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+D2 I1 X0 I1 D3
+.. .. I0 .. ..
+.. .. S1 .. ..
+=== w1_10
+id: w1_10
+name: Three Blossoms
+world: 1
+number: 10
+intro: Merge first, then share.
+inventory: T=1 X=1 I=8
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 80 S
+D2: cyan 80 E
+D3: cyan 80 W
+grid:
+.. .. .. D1 .. ..
+.. .. .. .. .. ..
+D2 .. .. .. .. D3
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+solution:
+.. .. .. D1 .. ..
+.. .. .. I0 .. ..
+D2 I1 I1 X0 I1 D3
+.. .. .. I0 .. ..
+S1 I1 I1 T0 I1 S2
+=== w1_11
+id: w1_11
+name: Spilled Glass
+world: 1
+number: 11
+intro: This garden is precious: not a single drop may spill.
+waste: 0
+inventory: T=2 I=4 X=1
+S1: cyan 60 E
+S2: cyan 60 W
+D1: cyan 120 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+.. .. .. .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 T0 I1 S2
+.. .. .. .. ..
+=== w1_12
+id: w1_12
+name: The Green Garden
+world: 1
+number: 12
+intro: Cyan and Yellow meet in a Mixing Chamber to make Green.
+inventory: M=1 I=4
+S1: cyan 120 E
+S2: yellow 120 W
+D1: green 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 M0 I1 S2
+=== w1_13
+id: w1_13
+name: Spring Greens
+world: 1
+number: 13
+intro: Some of the Cyan goes to the mixer, the rest stays pure.
+inventory: Y=1 L=2 I=6 M=1
+S1: cyan 120 N
+S2: yellow 60 N
+D1: green 120 S
+D2: cyan 60 S
+grid:
+D2 .. .. .. D1 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. S1 .. .. .. S2
+solution:
+D2 .. .. .. D1 ..
+I0 .. .. .. I0 ..
+I0 .. .. .. I0 ..
+L0 Y0 I1 I1 M0 L2
+.. S1 .. .. .. S2
+=== w1_14
+id: w1_14
+name: Rose Bed
+world: 1
+number: 14
+intro: Yellow and Magenta make Red.
+inventory: M=1 I=1 L=3
+S1: yellow 120 S
+S2: magenta 120 W
+D1: red 240 N
+grid:
+.. .. .. .. ..
+S1 .. .. .. ..
+i0 .. .. .. S2
+.. .. .. .. ..
+.. .. D1 .. ..
+solution:
+.. .. .. .. ..
+S1 .. .. .. ..
+i0 .. .. L1 S2
+L0 I1 M2 L3 ..
+.. .. D1 .. ..
+=== w1_15
+id: w1_15
+name: Bluebells
+world: 1
+number: 15
+intro: Magenta and Cyan make Blue. Keep the extra Cyan for the other pot.
+inventory: L=2 Y=1 M=1 I=2
+S1: magenta 120 E
+S2: cyan 240 N
+D1: blue 240 S
+D2: cyan 120 N
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+S1 .. .. .. ..
+.. .. .. .. ..
+.. .. .. D2 S2
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+S1 I1 M0 L2 ..
+.. .. .. Y3 L2
+.. .. .. D2 S2
+=== w1_16
+id: w1_16
+name: Balanced Mix
+world: 1
+number: 16
+intro: Mix first, then share the new colour.
+inventory: M=1 Y=1 L=2 I=6
+S1: cyan 120 E
+S2: yellow 120 W
+D1: green 120 S
+D2: green 120 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+## .. .. .. ##
+S1 .. .. .. S2
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+.. L0 Y0 L3 ..
+## .. I0 .. ##
+S1 I1 M0 I1 S2
+=== w1_17
+id: w1_17
+name: Colour Wheel
+world: 1
+number: 17
+intro: One Yellow spring, two recipes.
+inventory: Y=1 M=2 L=2 I=6
+S1: cyan 120 N
+S2: yellow 240 N
+S3: magenta 120 N
+D1: green 240 S
+D2: red 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+.. I0 .. .. .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3
+=== w1_18
+id: w1_18
+name: Limited Glass
+world: 1
+number: 18
+intro: Only the pieces in the tray. Plan before you build!
+inventory: I=6 L=4
+S1: cyan 120 E
+D1: cyan 120 W
+grid:
+.. .. .. .. D1
+.. ## .. .. ..
+.. .. .. ## ..
+## .. .. .. ..
+.. .. ## .. ..
+S1 .. .. .. ..
+solution:
+.. .. L1 I1 D1
+.. ## I0 .. ..
+.. .. I0 ## ..
+## .. L0 L2 ..
+.. .. ## I0 ..
+S1 I1 I1 L3 ..
+=== w1_19
+id: w1_19
+name: Garden Maze
+world: 1
+number: 19
+inventory: I=6 L=4 T=1
+S1: cyan 120 N
+S2: yellow 120 N
+D1: cyan 120 S
+D2: yellow 120 S
+grid:
+D1 .. .. .. .. D2
+.. .. ## ## .. ..
+.. ## .. .. ## ..
+.. .. .. .. .. ..
+## .. ## ## .. ##
+.. S1 .. .. S2 ..
+solution:
+D1 .. .. .. .. D2
+I0 .. ## ## .. I0
+I0 ## .. .. ## I0
+L0 L2 .. .. L1 L3
+## I0 ## ## I0 ##
+.. S1 .. .. S2 ..
+=== w1_20
+id: w1_20
+name: Reservoir Challenge
+world: 1
+number: 20
+intro: A Reservoir gathers streams, then releases them together.
+reservoir: 240
+inventory: R=1 Y=1 I=7 L=2
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 120 S
+D2: cyan 120 S
+grid:
+D1 .. .. .. D2
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+D1 .. .. .. D2
+I0 .. .. .. I0
+L0 I1 Y0 I1 L3
+.. .. I0 .. ..
+S1 I1 R0 I1 S2

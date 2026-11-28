@@ -1,0 +1,24 @@
+id: w3_072
+name: Opal Stalactite
+number: 72
+world: 3
+inventory: M=2 Y=1 L=8 I=7
+S1: yellow 90 W
+S2: red 90 W
+S3: cyan 240 E
+S4: magenta 240 W
+D1: orange 180 S
+D2: blue 240 S
+D3: blue 240 S
+grid:
+.. S1 D1 D2 .. ..
+.. .. .. .. ## D3
+.. .. S2 .. .. ..
+.. .. .. .. .. ..
+S3 .. S4 .. .. ..
+solution:
+L1 S1 D1 D2 .. ..
+I0 L1 L3 I0 ## D3
+L0 M0 S2 I0 .. I0
+.. L1 I1 Y1 .. I0
+S3 M0 S4 L0 I1 L3

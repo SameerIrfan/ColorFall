@@ -1,0 +1,28 @@
+id: w3_094
+name: Prismatic Nook
+number: 94
+world: 3
+inventory: M=2 Y=1 L=10 I=9
+S1: orange 120 W
+S2: red 60 S
+S3: cyan 60 S
+S4: yellow 60 N
+S5: yellow 60 E
+D1: green 60 S
+D2: orange 120 S
+D3: orange 120 E
+D4: green 60 W
+grid:
+.. __ D1 D2 .. ##
+.. ## .. .. .. S1
+D3 .. .. .. .. D4
+S2 .. .. .. .. S3
+.. .. .. .. .. ..
+S4 .. l0 .. S5 ..
+solution:
+.. __ D1 D2 .. ##
+.. ## I0 L0 I1 S1
+D3 L2 I0 .. L1 D4
+S2 I0 I0 L1 L3 S3
+M1 L3 I0 Y3 I1 M3
+S4 .. l0 L3 S5 L3

@@ -1,0 +1,30 @@
+id: w4_085
+name: Lofty Spire
+number: 85
+world: 4
+inventory: M=1 Y=1 T=1 L=13 I=6
+S1: orange 60 N
+S2: yellow 120 E
+S3: magenta 60 E
+S4: magenta 60 W
+D1: red 120 S
+D2: red 120 S
+D3: orange 60 S
+grid:
+__ __ D1 ## D2 __
+D3 __ .. .. .. __
+.. .. .. .. .. __
+.. S1 .. .. .. __
+.. __ .. .. .. __
+__ .. __ .. .. ##
+__ __ .. .. .. ..
+__ S2 .. S3 .. S4
+solution:
+__ __ D1 ## D2 __
+D3 __ I0 L1 L3 __
+L0 L2 I0 I0 .. __
+.. S1 I0 Y3 L2 __
+.. __ L0 L3 I0 __
+__ .. __ L1 L3 ##
+__ __ L1 M0 L2 ..
+__ S2 L3 S3 T0 S4

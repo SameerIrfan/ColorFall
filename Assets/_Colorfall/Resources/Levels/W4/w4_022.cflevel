@@ -1,0 +1,26 @@
+id: w4_022
+name: Paper Updraft
+number: 22
+world: 4
+reservoir: 480
+inventory: R=2 T=1 L=6 I=3
+S1: yellow 160 S
+S2: yellow 80 S
+S3: yellow 160 E
+S4: yellow 80 N
+D1: yellow 240 S
+D2: yellow 240 W
+grid:
+__ __ D1 .. __
+.. .. .. .. ##
+__ .. .. .. D2
+__ .. .. S1 S2
+__ __ .. .. ..
+.. S3 .. .. S4
+solution:
+__ __ D1 .. __
+.. L1 L3 .. ##
+__ T1 I1 I1 D2
+__ L0 L2 S1 S2
+__ __ L0 R3 R3
+.. S3 I1 L3 S4

@@ -1,0 +1,21 @@
+id: w1_075
+name: The Tender Fountain
+number: 75
+world: 1
+inventory: M=1 Y=1 L=8 I=5
+S1: magenta 60 S
+S2: yellow 60 N
+D1: red 60 E
+D2: red 60 W
+grid:
+D1 .. .. .. ..
+.. i0 ## .. D2
+S1 .. .. .. ..
+.. .. .. .. ..
+S2 .. .. .. ##
+solution:
+D1 L2 .. .. ..
+.. i0 ## L1 D2
+S1 L0 L2 I0 ..
+M1 I1 Y1 I0 ..
+S2 .. L0 L3 ##

@@ -1,0 +1,23 @@
+id: w4_023
+name: Hidden Rookery
+number: 23
+world: 4
+inventory: M=2 L=10 I=1
+S1: yellow 120 W
+S2: yellow 60 E
+S3: magenta 60 E
+D1: orange 240 S
+grid:
+.. __ __ __ D1
+__ .. .. .. ..
+__ .. .. .. S1
+.. ## .. .. __
+__ __ .. .. ..
+S2 .. .. S3 ..
+solution:
+.. __ __ __ D1
+__ .. .. L1 L3
+__ .. L1 M0 S1
+.. ## L0 L2 __
+__ __ L1 M0 L2
+S2 I1 L3 S3 L3

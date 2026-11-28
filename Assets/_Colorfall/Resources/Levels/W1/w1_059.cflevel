@@ -1,0 +1,18 @@
+id: w1_059
+name: Velvet Path
+number: 59
+world: 1
+inventory: M=1 L=5 I=8
+S1: magenta 90 N
+S2: cyan 90 N
+D1: blue 180 S
+grid:
+.. .. .. .. D1
+.. .. .. .. ..
+## .. S1 S2 ..
+.. .. .. .. ..
+solution:
+.. .. L1 L2 D1
+.. L1 M3 I0 I0
+## I0 S1 S2 I0
+.. L0 I1 I1 L3

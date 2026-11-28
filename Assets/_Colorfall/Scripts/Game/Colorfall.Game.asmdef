@@ -1,0 +1,36 @@
+{
+    "name": "Colorfall.Game",
+    "rootNamespace": "Colorfall",
+    "references": [
+        "Colorfall.Core",
+        "Unity.InputSystem",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "UnityEngine.Purchasing",
+        "UnityEngine.Purchasing.Stores",
+        "Unity.Services.Core",
+        "Google.Play.Games"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "9.0.0",
+            "define": "COLORFALL_ADMOB"
+        },
+        {
+            "name": "com.unity.purchasing",
+            "expression": "4.10.0",
+            "define": "COLORFALL_IAP"
+        }
+    ],
+    "noEngineReferences": false
+}

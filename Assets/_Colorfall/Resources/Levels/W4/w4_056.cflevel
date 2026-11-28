@@ -1,0 +1,27 @@
+id: w4_056
+name: Golden Balloon
+number: 56
+world: 4
+reservoir: 120
+inventory: M=1 Y=1 R=1 L=9 I=6
+S1: yellow 120 E
+S2: magenta 60 W
+S3: magenta 60 E
+D1: red 120 S
+D2: red 120 S
+grid:
+.. .. __ __ __ D1 D2
+.. .. __ __ .. .. ..
+## __ ## __ .. __ ..
+__ .. .. .. .. .. ..
+S1 .. __ .. i1 l3 ..
+__ .. S2 .. __ __ ..
+S3 .. .. .. __ __ __
+solution:
+.. .. __ __ __ D1 D2
+.. .. __ __ L1 L3 I0
+## __ ## __ I0 __ I0
+__ L1 I1 L2 L0 Y0 L3
+S1 L3 __ M1 i1 l3 ..
+__ L1 S2 I0 __ __ ..
+S3 R1 I1 L3 __ __ __

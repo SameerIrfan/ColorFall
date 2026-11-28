@@ -1,0 +1,30 @@
+id: w4_108
+name: Floating Windmill
+number: 108
+world: 4
+reservoir: 180
+inventory: M=2 Y=1 R=1 L=11 I=6
+S1: yellow 90 W
+S2: yellow 90 E
+S3: magenta 90 E
+S4: yellow 90 W
+D1: orange 180 S
+D2: orange 180 S
+grid:
+__ D1 .. .. __ __
+__ .. __ __ D2 ..
+__ .. __ .. .. __
+.. .. .. .. __ ##
+__ __ .. .. .. ##
+.. .. .. .. .. __
+.. .. S1 .. .. __
+S2 .. S3 .. S4 __
+solution:
+__ D1 .. .. __ __
+__ I0 __ __ D2 ..
+__ I0 __ L1 L3 __
+.. L0 Y0 L3 __ ##
+__ __ L0 I1 L2 ##
+L1 I1 I1 L2 I0 __
+L0 R3 S1 M1 L3 __
+S2 L3 S3 M0 S4 __

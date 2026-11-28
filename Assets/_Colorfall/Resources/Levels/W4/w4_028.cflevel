@@ -1,0 +1,24 @@
+id: w4_028
+name: Little Orchard
+number: 28
+world: 4
+inventory: M=1 T=2 L=9 I=6
+S1: blue 60 W
+S2: red 60 N
+S3: violet 60 S
+S4: violet 60 W
+D1: violet 240 S
+grid:
+__ .. __ __ .. D1
+.. .. S1 .. .. l3
+.. .. .. .. __ ..
+S2 S3 .. .. __ __
+.. .. i1 .. .. __
+.. S4 ## .. __ __
+solution:
+__ .. __ __ .. D1
+L1 I1 S1 L1 I1 l3
+M1 I1 L2 I0 __ ..
+S2 S3 L0 T3 __ __
+L1 T0 i1 L3 .. __
+L0 S4 ## .. __ __

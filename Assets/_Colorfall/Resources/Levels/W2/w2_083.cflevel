@@ -1,0 +1,27 @@
+id: w2_083
+name: The Polished Still
+number: 83
+world: 2
+reservoir: 120
+inventory: Y=1 R=1 T=1 L=6 I=7
+S1: yellow 240 E
+S2: cyan 60 S
+S3: cyan 120 N
+S4: cyan 60 E
+D1: cyan 240 S
+D2: yellow 120 S
+D3: yellow 120 S
+grid:
+D1 D2 .. .. D3 ..
+.. l0 .. .. .. ..
+.. S1 .. .. .. ..
+.. .. .. .. .. ..
+.. .. S2 .. .. ##
+S3 S4 .. .. .. ##
+solution:
+D1 D2 .. .. D3 ..
+I0 l0 I1 Y0 L3 ..
+I0 S1 I1 L3 .. ..
+I0 L1 I1 L2 .. ..
+T1 L3 S2 I0 .. ##
+S3 S4 R1 L3 .. ##

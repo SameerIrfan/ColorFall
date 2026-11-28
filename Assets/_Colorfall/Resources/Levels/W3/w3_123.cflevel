@@ -1,0 +1,31 @@
+id: w3_123
+name: Hollow Nook
+number: 123
+world: 3
+inventory: M=3 Y=1 L=14 I=8
+S1: red 60 S
+S2: blue 60 N
+S3: magenta 240 E
+S4: yellow 60 E
+S5: blue 120 W
+S6: magenta 60 N
+D1: violet 120 S
+D2: magenta 120 W
+D3: violet 240 E
+D4: magenta 120 W
+grid:
+S1 D1 ## .. .. D2
+.. .. .. .. .. ..
+S2 S3 .. .. .. __
+D3 .. .. .. .. D4
+.. .. .. S4 .. ..
+## .. .. S5 .. ..
+.. .. .. .. .. S6
+solution:
+S1 D1 ## .. L1 D2
+M1 L3 L1 I1 L3 ..
+S2 S3 Y1 .. .. __
+D3 L2 L0 I1 I1 D4
+.. L0 L2 S4 M2 L2
+## L1 M0 S5 I0 I0
+.. L0 I1 I1 L3 S6

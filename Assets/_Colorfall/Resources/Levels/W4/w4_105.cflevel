@@ -1,0 +1,32 @@
+id: w4_105
+name: Hidden Lighthouse
+number: 105
+world: 4
+inventory: M=2 Y=1 L=7 I=8
+S1: blue 60 N
+S2: blue 180 N
+S3: yellow 180 N
+S4: yellow 90 E
+S5: magenta 90 W
+D1: orange 180 S
+D2: blue 60 S
+D3: blue 180 S
+D4: orange 180 W
+grid:
+.. D1 D2 D3 __ ##
+__ .. S1 S2 .. D4
+.. .. .. .. .. __
+__ __ .. .. .. l2
+__ __ .. .. __ i0
+__ __ __ .. .. S3
+.. .. __ .. .. ..
+S4 .. .. .. .. S5
+solution:
+.. D1 D2 D3 __ ##
+__ I0 S1 S2 L1 D4
+.. L0 Y0 I1 L3 __
+__ __ I0 L1 I1 l2
+__ __ L0 M3 __ i0
+__ __ __ I0 .. S3
+.. .. __ L0 L2 ..
+S4 I1 I1 I1 M0 S5

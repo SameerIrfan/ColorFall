@@ -1,0 +1,29 @@
+id: w4_099
+name: Cloudy Lagoon
+number: 99
+world: 4
+inventory: M=1 Y=1 T=2 L=10 I=8
+S1: blue 60 E
+S2: red 60 W
+S3: magenta 60 S
+S4: magenta 60 E
+S5: magenta 120 N
+D1: violet 120 S
+D2: magenta 120 S
+D3: magenta 120 S
+grid:
+__ D1 __ D2 __ __ D3
+__ .. __ l0 .. .. ..
+## .. S1 .. S2 .. __
+.. .. .. .. .. .. __
+__ __ .. i1 .. .. ..
+.. __ .. S3 .. .. ##
+__ S4 .. .. S5 __ __
+solution:
+__ D1 __ D2 __ __ D3
+__ I0 __ l0 I1 Y0 L3
+## I0 S1 M2 S2 I0 __
+.. L0 I1 L3 L1 L3 __
+__ __ L1 i1 T0 L2 ..
+.. __ I0 S3 L1 L3 ##
+__ S4 T0 L3 S5 __ __

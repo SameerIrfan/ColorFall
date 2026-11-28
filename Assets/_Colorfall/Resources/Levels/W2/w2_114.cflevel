@@ -1,0 +1,30 @@
+id: w2_114
+name: Spinning Foundry
+number: 114
+world: 2
+reservoir: 360
+inventory: Y=1 R=1 T=1 L=8 I=11
+S1: magenta 60 S
+S2: blue 60 S
+S3: magenta 120 S
+S4: magenta 120 E
+S5: magenta 60 N
+D1: magenta 180 S
+D2: magenta 180 S
+D3: blue 60 S
+grid:
+## D1 .. D2 ..
+D3 .. .. .. S1
+.. .. .. .. ..
+.. .. .. .. ..
+.. S2 .. S3 ..
+.. .. .. .. ..
+## .. S4 .. S5
+solution:
+## D1 .. D2 ..
+D3 I0 .. I0 S1
+I0 I0 .. I0 I0
+I0 L0 Y0 L3 I0
+I0 S2 I0 S3 I0
+L0 L3 L0 R3 T3
+## .. S4 L3 S5

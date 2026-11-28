@@ -1,0 +1,24 @@
+id: w3_19
+name: The Geode
+world: 3
+number: 19
+intro: Brew Red, brew Orange, then light all three crystals.
+inventory: M=2 X=1 L=4 I=5
+S1: yellow 120 E
+S2: magenta 120 W
+S3: yellow 240 N
+D1: orange 160 S
+D2: orange 160 S
+D3: orange 160 S
+grid:
+## .. D1 D2 D3 .. ##
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. ## .. .. ..
+S1 .. S2 ## .. S3 ..
+solution:
+## .. D1 D2 D3 .. ##
+.. .. L0 X0 L3 .. ..
+.. L1 I1 M0 I1 L2 ..
+.. I0 .. ## .. I0 ..
+S1 M0 S2 ## .. S3 ..

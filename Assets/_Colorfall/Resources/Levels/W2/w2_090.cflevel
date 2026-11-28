@@ -1,0 +1,29 @@
+id: w2_090
+name: Steady Lathe
+number: 90
+world: 2
+reservoir: 240
+inventory: Y=1 R=2 L=10 I=9
+S1: magenta 60 W
+S2: magenta 120 N
+S3: magenta 60 W
+D1: magenta 120 S
+D2: magenta 120 S
+grid:
+## D1 ## D2 ##
+## .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. S1 .. S2
+.. .. .. .. ..
+.. .. .. S3 ..
+solution:
+## D1 ## D2 ##
+## I0 .. I0 ..
+.. L0 Y0 L3 ..
+.. .. L0 L2 ..
+.. .. .. R0 L2
+L1 I1 S1 I0 S2
+R1 I1 I1 L3 ..
+L0 I1 I1 S3 ..

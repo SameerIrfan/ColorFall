@@ -1,0 +1,26 @@
+id: w4_092
+name: The Azure Bridge
+number: 92
+world: 4
+inventory: M=2 Y=1 L=8 I=9
+S1: yellow 120 S
+S2: magenta 60 S
+S3: yellow 60 W
+D1: orange 120 S
+D2: orange 120 S
+grid:
+__ D1 __ __ __ __ ..
+__ .. __ D2 __ __ __
+__ .. .. .. __ __ ..
+.. .. .. .. __ S1 ##
+S2 __ .. .. .. .. ..
+.. l1 .. .. .. .. ##
+.. .. S3 .. .. .. __
+solution:
+__ D1 __ __ __ __ ..
+__ I0 __ D2 __ __ __
+__ I0 .. I0 __ __ ..
+.. L0 Y0 L3 __ S1 ##
+S2 __ L0 I1 L2 I0 ..
+I0 l1 I1 L2 I0 I0 ##
+L0 M0 S3 L0 M0 L3 __

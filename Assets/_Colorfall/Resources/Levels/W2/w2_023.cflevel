@@ -1,0 +1,20 @@
+id: w2_023
+name: Smoky Flywheel
+number: 23
+world: 2
+reservoir: 120
+inventory: Y=1 R=1 L=5 I=4
+S1: yellow 60 E
+S2: yellow 60 E
+D1: yellow 60 S
+D2: yellow 60 S
+grid:
+S1 .. D1 .. ..
+S2 .. .. D2 ..
+l1 .. .. .. ..
+.. .. .. .. ##
+solution:
+S1 L2 D1 .. ..
+S2 R2 I0 D2 ..
+l1 Y2 L3 I0 ..
+L0 I1 I1 L3 ##

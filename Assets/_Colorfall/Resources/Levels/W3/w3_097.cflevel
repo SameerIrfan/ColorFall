@@ -1,0 +1,28 @@
+id: w3_097
+name: Lantern Well
+number: 97
+world: 3
+reservoir: 240
+inventory: M=1 R=1 T=2 L=9 I=9
+S1: yellow 240 W
+S2: magenta 120 W
+S3: magenta 60 W
+S4: magenta 60 W
+D1: red 240 S
+D2: red 240 S
+grid:
+## .. D1 .. D2 __
+.. ## .. .. .. ..
+.. .. .. .. .. ..
+.. .. S1 .. .. ..
+.. .. .. .. .. ##
+.. S2 .. i1 .. S3
+.. .. .. .. .. S4
+solution:
+## .. D1 .. D2 __
+.. ## I0 .. I0 ..
+.. .. L0 L2 I0 ..
+L1 M2 S1 T1 L3 ..
+I0 L0 I1 L3 .. ##
+R0 S2 L1 i1 I1 S3
+L0 I1 T0 I1 I1 S4

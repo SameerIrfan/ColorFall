@@ -1,0 +1,30 @@
+id: w4_121
+name: High Rookery
+number: 121
+intro: Tip: two streams of the same colour may share one pipe.
+world: 4
+inventory: M=4 L=10 I=7
+S1: magenta 60 S
+S2: yellow 60 N
+S3: red 90 E
+S4: cyan 60 S
+S5: blue 90 E
+S6: magenta 60 W
+D1: violet 240 S
+D2: violet 180 S
+grid:
+S1 __ D1 __ __ .. D2
+.. .. .. __ __ __ ..
+.. .. .. __ .. .. ..
+S2 .. S3 i1 .. .. ..
+S4 .. .. __ ## .. ..
+.. .. __ __ S5 l3 __
+.. .. S6 __ ## __ __
+solution:
+S1 __ D1 __ __ .. D2
+M1 L2 I0 __ __ __ I0
+I0 M1 L3 __ .. L1 L3
+S2 I0 S3 i1 I1 M0 L2
+S4 I0 .. __ ## L1 L3
+M1 L3 __ __ S5 l3 __
+L0 I1 S6 __ ## __ __

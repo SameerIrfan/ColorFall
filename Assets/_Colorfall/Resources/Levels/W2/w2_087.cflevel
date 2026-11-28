@@ -1,0 +1,29 @@
+id: w2_087
+name: Steady Sprocket
+number: 87
+world: 2
+reservoir: 180
+inventory: R=1 T=1 L=10 I=4
+S1: blue 60 E
+S2: blue 60 S
+S3: blue 60 E
+S4: blue 120 N
+S5: magenta 240 E
+D1: blue 180 S
+D2: blue 120 S
+D3: magenta 120 W
+D4: magenta 120 E
+grid:
+D1 S1 .. S2 D2 .. ..
+.. S3 .. .. S4 .. D3
+.. .. .. .. .. .. ..
+D4 .. S5 .. .. .. ##
+.. .. .. .. .. ## ..
+.. .. .. ## .. .. ..
+solution:
+D1 S1 L2 S2 D2 .. ..
+I0 S3 R2 L3 S4 L1 D3
+L0 I1 L3 L1 I1 L3 ..
+D4 L2 S5 T3 .. .. ##
+.. L0 I1 L3 .. ## ..
+.. .. .. ## .. .. ..

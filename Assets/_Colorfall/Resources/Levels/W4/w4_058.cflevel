@@ -1,0 +1,33 @@
+id: w4_058
+name: The High Cliff
+number: 58
+world: 4
+reservoir: 120
+inventory: R=1 T=2 L=7 I=3
+S1: red 120 E
+S2: orange 60 W
+S3: yellow 240 E
+S4: orange 60 N
+S5: yellow 60 E
+S6: yellow 60 W
+D1: red 120 S
+D2: yellow 120 S
+D3: orange 120 E
+D4: yellow 120 S
+D5: yellow 120 W
+grid:
+__ .. __ D1 __ D2
+D3 .. S1 .. D4 ..
+.. .. S2 S3 .. ..
+S4 S5 .. .. .. D5
+.. i1 .. __ __ __
+.. S6 .. .. __ ..
+__ __ ## __ __ ..
+solution:
+__ .. __ D1 __ D2
+D3 L2 S1 L3 D4 I0
+L1 R0 S2 S3 T0 L3
+S4 S5 T2 I1 I1 D5
+L1 i1 L3 __ __ __
+L0 S6 .. .. __ ..
+__ __ ## __ __ ..

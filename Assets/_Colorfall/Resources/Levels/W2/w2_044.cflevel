@@ -1,0 +1,21 @@
+id: w2_044
+name: Ironwood Lever
+number: 44
+world: 2
+inventory: M=1 T=1 L=6 I=6
+S1: cyan 120 W
+S2: magenta 120 W
+D1: blue 120 S
+D2: blue 120 S
+grid:
+.. D1 .. D2 ##
+.. .. .. .. ..
+.. S1 .. .. ..
+.. .. .. .. ..
+.. S2 .. .. ..
+solution:
+.. D1 .. D2 ##
+.. L0 L2 I0 ..
+L1 S1 I0 I0 ..
+M1 I1 T3 I0 ..
+L0 S2 L0 L3 ..

@@ -1,0 +1,30 @@
+id: w4_094
+name: High Skydock
+number: 94
+world: 4
+inventory: M=3 L=9 I=9
+S1: magenta 120 N
+S2: yellow 90 S
+S3: cyan 120 W
+S4: yellow 60 S
+S5: red 90 W
+S6: magenta 60 N
+D1: blue 240 S
+D2: red 120 S
+D3: orange 180 S
+grid:
+__ l1 .. .. D1 __ D2
+D3 S1 .. .. .. .. ..
+.. S2 .. .. S3 .. S4
+l0 .. __ __ __ .. ..
+__ .. .. .. .. S5 ..
+__ __ __ ## __ .. ..
+## __ __ .. .. __ S6
+solution:
+__ l1 L2 .. D1 __ D2
+D3 S1 M1 I1 L3 L1 L3
+I0 S2 L0 I1 S3 I0 S4
+l0 M3 __ __ __ L0 M3
+__ L0 I1 I1 I1 S5 I0
+__ __ __ ## __ .. I0
+## __ __ .. .. __ S6

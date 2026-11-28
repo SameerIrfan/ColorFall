@@ -1,0 +1,31 @@
+id: w4_074
+name: High Archipelago
+number: 74
+world: 4
+reservoir: 120
+inventory: M=1 R=1 T=1 L=7 I=9
+S1: magenta 60 E
+S2: magenta 60 W
+S3: orange 120 W
+S4: cyan 60 E
+S5: cyan 60 W
+D1: orange 120 S
+D2: blue 240 E
+grid:
+S1 .. .. .. .. S2 D1
+D2 .. .. .. .. .. ..
+__ .. .. .. S3 .. ..
+.. __ .. ## __ __ __
+__ __ .. __ ## __ ..
+__ __ i0 __ __ __ ..
+.. __ .. .. l2 __ __
+.. S4 .. __ .. S5 __
+solution:
+S1 I1 R2 I1 I1 S2 D1
+D2 L2 I0 L1 I1 I1 L3
+__ L0 M3 L0 S3 .. ..
+.. __ I0 ## __ __ __
+__ __ I0 __ ## __ ..
+__ __ i0 __ __ __ ..
+.. __ T1 I1 l2 __ __
+.. S4 L3 __ L0 S5 __

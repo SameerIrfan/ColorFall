@@ -1,0 +1,26 @@
+id: w2_106
+name: The Ticking Lever
+number: 106
+world: 2
+inventory: M=2 X=1 T=1 L=8 I=5
+S1: magenta 90 N
+S2: yellow 90 N
+S3: magenta 90 E
+S4: yellow 90 W
+D1: red 120 S
+D2: red 120 S
+D3: red 120 W
+grid:
+.. .. ## D1 D2
+.. .. .. .. ..
+.. S1 .. .. D3
+.. .. .. .. ..
+.. .. .. ## ..
+S2 S3 .. .. S4
+solution:
+.. .. ## D1 D2
+L1 L2 L1 X2 L3
+I0 S1 I0 L0 D3
+I0 L1 T3 .. ..
+M1 L3 I0 ## ..
+S2 S3 M0 I1 S4

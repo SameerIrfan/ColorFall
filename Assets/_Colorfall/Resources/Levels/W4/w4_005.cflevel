@@ -1,0 +1,24 @@
+id: w4_005
+name: Bright Steps
+number: 5
+world: 4
+reservoir: 240
+inventory: M=1 R=1 L=5 I=5
+S1: yellow 60 S
+S2: red 60 N
+S3: orange 120 W
+D1: orange 240 S
+grid:
+__ D1 __ .. __
+S1 .. .. .. __
+.. .. .. __ ..
+.. .. .. ## __
+i0 .. __ .. __
+S2 .. .. S3 ..
+solution:
+__ D1 __ .. __
+S1 L0 L2 .. __
+M1 L2 I0 __ ..
+I0 R1 L3 ## __
+i0 I0 __ .. __
+S2 L0 I1 S3 ..

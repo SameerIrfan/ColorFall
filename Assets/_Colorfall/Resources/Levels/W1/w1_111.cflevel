@@ -1,0 +1,26 @@
+id: w1_111
+name: Clover Pergola
+number: 111
+intro: Tip: count the drops. Splitters always halve, Crosses share three ways.
+world: 1
+inventory: Y=1 T=1 L=10 I=2
+S1: cyan 60 S
+S2: red 480 N
+S3: magenta 360 S
+D1: red 240 E
+D2: red 240 S
+D3: cyan 60 S
+D4: magenta 180 E
+D5: magenta 180 W
+grid:
+D1 .. D2 D3 S1
+.. .. .. .. ..
+D4 .. S2 .. D5
+.. .. S3 .. ##
+.. .. .. .. ..
+solution:
+D1 L2 D2 D3 S1
+.. L0 T3 L0 L3
+D4 L2 S2 L1 D5
+.. I0 S3 I0 ##
+.. L0 Y2 L3 ..

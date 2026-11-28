@@ -1,0 +1,30 @@
+id: w4_117
+name: Hanging Nest
+number: 117
+world: 4
+reservoir: 120
+inventory: M=2 Y=1 R=1 L=10 I=11
+S1: cyan 60 W
+S2: red 60 E
+S3: red 60 W
+S4: magenta 60 N
+D1: violet 120 S
+D2: violet 120 E
+grid:
+__ D1 __ .. __ __ __
+__ .. .. __ __ __ ##
+__ __ i0 __ .. __ __
+D2 .. .. __ .. .. ..
+.. .. .. __ .. S1 i0
+__ .. .. .. .. .. ..
+## .. .. .. .. .. ..
+__ S2 i1 .. .. S3 S4
+solution:
+__ D1 __ .. __ __ __
+__ L0 L2 __ __ __ ##
+__ __ i0 __ .. __ __
+D2 L2 I0 __ L1 I1 L2
+.. I0 I0 __ L0 S1 i0
+__ I0 Y3 I1 I1 L2 I0
+## L0 L3 .. L1 M0 M3
+__ S2 i1 I1 R0 S3 S4

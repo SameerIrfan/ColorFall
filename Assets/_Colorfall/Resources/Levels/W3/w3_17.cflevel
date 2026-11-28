@@ -1,0 +1,22 @@
+id: w3_17
+name: Confluence
+world: 3
+number: 17
+intro: Two Orange streams join at the fixed junction.
+inventory: M=2 Y=1 I=6 L=3
+S1: red 120 E
+S2: yellow 240 N
+S3: red 120 W
+D1: orange 480 S
+grid:
+.. .. .. D1 .. .. ..
+.. .. .. t0 .. .. ..
+.. .. .. ## .. .. ..
+S1 .. .. .. .. .. S3
+.. .. .. S2 .. .. ..
+solution:
+.. .. .. D1 .. .. ..
+.. L1 I1 t0 I1 L2 ..
+.. I0 .. ## .. I0 ..
+S1 M0 I1 Y0 I1 M0 S3
+.. .. .. S2 .. .. ..

@@ -1,0 +1,22 @@
+id: w2_038
+name: Iron Lever
+number: 38
+world: 2
+reservoir: 120
+inventory: M=1 R=1 L=6 I=7
+S1: yellow 60 S
+S2: magenta 120 W
+S3: yellow 60 E
+D1: red 240 S
+grid:
+.. .. .. D1 S1
+## .. .. .. ..
+.. .. .. S2 ..
+.. .. .. S3 ..
+.. .. .. .. ..
+solution:
+.. .. .. D1 S1
+## L1 I1 L3 I0
+.. I0 L1 S2 I0
+.. L0 M3 S3 R2
+.. .. L0 I1 L3

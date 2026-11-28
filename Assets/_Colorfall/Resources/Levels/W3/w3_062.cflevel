@@ -1,0 +1,26 @@
+id: w3_062
+name: Secret Spire
+number: 62
+world: 3
+inventory: M=2 Y=1 L=10 I=2
+S1: cyan 240 E
+S2: magenta 180 W
+S3: cyan 120 S
+S4: magenta 120 N
+S5: magenta 120 E
+D1: cyan 120 S
+D2: magenta 180 S
+D3: blue 240 E
+D4: blue 240 W
+grid:
+.. ## D1 D2 .. ..
+.. S1 .. .. S2 ..
+D3 .. .. .. .. D4
+.. .. .. .. .. S3
+S4 S5 .. .. i1 ..
+solution:
+.. ## D1 D2 .. ..
+.. S1 Y1 L0 S2 ..
+D3 L2 I0 .. L1 D4
+L1 M0 L3 L1 L3 S3
+S4 S5 I1 M0 i1 L3

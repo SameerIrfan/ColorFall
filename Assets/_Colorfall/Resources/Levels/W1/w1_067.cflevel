@@ -1,0 +1,21 @@
+id: w1_067
+name: The Golden Greenhouse
+number: 67
+world: 1
+inventory: Y=2 L=3 I=2
+S1: cyan 360 E
+S2: cyan 480 W
+D1: cyan 180 S
+D2: cyan 240 S
+D3: cyan 180 S
+D4: cyan 240 W
+grid:
+S1 .. D1 D2 ##
+D3 .. .. .. S2
+.. .. .. l0 D4
+.. .. .. .. ..
+solution:
+S1 L2 D1 D2 ##
+D3 I0 I0 Y3 S2
+L0 Y2 L3 l0 D4
+.. .. .. .. ..

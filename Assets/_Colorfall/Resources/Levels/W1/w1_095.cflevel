@@ -1,0 +1,25 @@
+id: w1_095
+name: The Gentle Path
+number: 95
+world: 1
+inventory: M=1 T=1 L=8 I=8
+S1: cyan 120 N
+S2: yellow 60 S
+S3: yellow 60 N
+D1: green 240 S
+grid:
+.. .. i1 .. ..
+.. S1 D1 .. ..
+## S2 .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S3 .. .. ## ..
+.. .. .. ## ..
+solution:
+.. L1 i1 I1 L2
+.. S1 D1 .. I0
+## S2 L0 I1 M3
+L1 T3 .. .. I0
+I0 L0 I1 I1 L3
+S3 .. .. ## ..
+.. .. .. ## ..

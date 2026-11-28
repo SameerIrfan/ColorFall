@@ -1,0 +1,27 @@
+id: w4_073
+name: Soaring Garden
+number: 73
+world: 4
+inventory: M=3 T=1 L=8 I=7
+S1: blue 90 S
+S2: blue 60 W
+S3: red 60 S
+S4: red 60 W
+S5: blue 60 E
+S6: red 90 N
+D1: violet 180 S
+D2: violet 240 S
+grid:
+__ __ .. __ .. D1 __
+__ .. __ __ D2 .. __
+__ ## __ .. l3 .. S1
+.. S2 .. .. S3 .. ..
+.. i1 .. .. .. l1 ..
+.. S4 S5 .. .. S6 __
+solution:
+__ __ .. __ .. D1 __
+__ .. __ __ D2 I0 __
+__ ## __ L1 l3 I0 S1
+L1 S2 .. I0 S3 L0 M3
+M1 i1 I1 T3 I0 l1 L3
+L0 S4 S5 M0 L3 S6 __

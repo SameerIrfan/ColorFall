@@ -1,0 +1,23 @@
+id: w1_051
+name: Silver Birdbath
+number: 51
+intro: Tip: two streams of the same colour may share one pipe.
+world: 1
+inventory: M=1 L=6 I=3
+S1: cyan 90 E
+S2: magenta 90 S
+D1: blue 180 W
+grid:
+.. ## ## .. .. D1
+.. .. .. .. .. ..
+.. .. .. S1 .. ..
+.. S2 .. .. .. ..
+## .. .. .. .. ..
+.. .. .. .. .. ..
+solution:
+.. ## ## L1 I1 D1
+.. .. L1 M0 L2 ..
+.. .. I0 S1 L3 ..
+.. S2 I0 .. .. ..
+## L0 L3 .. .. ..
+.. .. .. .. .. ..

@@ -1,0 +1,23 @@
+id: w1_17
+name: Colour Wheel
+world: 1
+number: 17
+intro: One Yellow spring, two recipes.
+inventory: Y=1 M=2 L=2 I=6
+S1: cyan 120 N
+S2: yellow 240 N
+S3: magenta 120 N
+D1: green 240 S
+D2: red 240 S
+grid:
+.. D1 .. .. .. D2 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. .. S2 .. .. S3
+solution:
+.. D1 .. .. .. D2 ..
+.. I0 .. .. .. I0 ..
+.. I0 .. .. .. I0 ..
+L1 M0 I1 Y0 I1 M0 L2
+S1 .. .. S2 .. .. S3

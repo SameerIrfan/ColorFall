@@ -1,0 +1,28 @@
+id: w4_093
+name: Soaring Haven
+number: 93
+world: 4
+reservoir: 120
+inventory: M=2 R=1 T=1 L=6 I=9
+S1: magenta 120 E
+S2: yellow 240 E
+S3: yellow 60 N
+S4: yellow 60 N
+D1: orange 240 S
+D2: orange 240 S
+grid:
+D1 __ __ __ ## __
+.. l2 D2 __ __ __
+__ .. .. .. __ ##
+.. .. .. S1 .. ..
+__ .. .. .. .. ..
+__ .. .. .. .. ..
+__ S2 .. l3 S3 S4
+solution:
+D1 __ __ __ ## __
+L0 l2 D2 __ __ __
+__ I0 I0 .. __ ##
+.. I0 I0 S1 I1 L2
+__ T1 L3 L1 I1 M3
+__ L0 I1 M3 L1 R0
+__ S2 I1 l3 S3 S4

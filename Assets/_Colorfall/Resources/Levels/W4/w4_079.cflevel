@@ -1,0 +1,28 @@
+id: w4_079
+name: The Bright Skydock
+number: 79
+world: 4
+inventory: M=2 T=1 L=11 I=8
+S1: yellow 60 W
+S2: red 60 N
+S3: violet 120 N
+S4: yellow 60 S
+S5: red 60 E
+D1: orange 240 S
+D2: violet 120 S
+grid:
+.. S1 .. .. .. D1 D2
+.. .. .. .. .. .. ..
+S2 l1 .. __ __ __ S3
+S4 .. __ __ __ __ __
+.. .. __ __ ## __ __
+.. .. .. .. .. __ ##
+__ .. S5 .. .. .. __
+solution:
+L1 S1 L1 I1 L2 D1 D2
+M1 I1 T3 .. L0 L3 I0
+S2 l1 L3 __ __ __ S3
+S4 I0 __ __ __ __ __
+M1 L3 __ __ ## __ __
+L0 I1 I1 L2 .. __ ##
+__ .. S5 L3 .. .. __

@@ -1,0 +1,21 @@
+id: w1_078
+name: Lantern Bud
+number: 78
+world: 1
+inventory: M=1 Y=1 L=6 I=5
+S1: cyan 60 W
+S2: blue 60 W
+S3: magenta 60 N
+D1: blue 60 S
+D2: blue 60 S
+D3: blue 60 S
+grid:
+D1 .. .. D2 .. .. S1
+.. i1 S2 .. S3 .. D3
+.. .. .. .. .. .. ..
+.. .. .. ## .. ## ..
+solution:
+D1 .. .. D2 L1 M2 S1
+L0 i1 S2 I0 S3 I0 D3
+.. .. .. L0 I1 Y2 L3
+.. .. .. ## .. ## ..

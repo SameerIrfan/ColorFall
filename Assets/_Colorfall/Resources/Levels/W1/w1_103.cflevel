@@ -1,0 +1,23 @@
+id: w1_103
+name: Rain Tulip
+number: 103
+world: 1
+inventory: M=1 Y=1 L=7 I=5
+S1: cyan 90 E
+S2: cyan 480 S
+S3: yellow 90 W
+D1: cyan 240 S
+D2: green 180 S
+D3: cyan 240 S
+grid:
+.. D1 S1 .. D2 ..
+## .. S2 .. .. D3
+## .. .. .. S3 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+solution:
+.. D1 S1 L2 D2 ..
+## I0 S2 M1 L3 D3
+## Y3 L3 L0 S3 I0
+.. L0 I1 I1 I1 L3
+.. .. .. .. .. ..

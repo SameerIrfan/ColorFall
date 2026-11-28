@@ -1,0 +1,30 @@
+id: w2_096
+name: Iron Pump Room
+number: 96
+intro: Tip: when stuck, work backwards from each destination.
+world: 2
+reservoir: 180
+inventory: M=1 R=1 T=1 L=8 I=8
+S1: cyan 120 S
+S2: yellow 60 S
+S3: yellow 90 S
+S4: cyan 120 N
+S5: yellow 90 W
+S6: magenta 60 N
+D1: red 120 S
+D2: cyan 240 W
+D3: yellow 180 S
+grid:
+D1 .. .. .. .. D2
+l0 .. S1 .. D3 ..
+S2 i0 .. .. .. ..
+.. .. S3 S4 .. ##
+.. .. .. S5 .. ..
+S6 ## .. .. .. ..
+solution:
+D1 .. .. L1 I1 D2
+l0 L2 S1 I0 D3 ..
+S2 i0 L0 T3 I0 ..
+M1 L3 S3 S4 I0 ##
+I0 .. R2 S5 I0 ..
+S6 ## L0 I1 L3 ..

@@ -1,0 +1,25 @@
+id: w2_08
+name: Two Machines
+world: 2
+number: 8
+inventory: Y=1 L=4 I=8 M=1
+S1: cyan 120 N
+S2: yellow 120 N
+S3: magenta 120 N
+D1: cyan 60 S
+D2: cyan 60 S
+D3: red 240 S
+grid:
+D1 .. D2 .. .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. S1 .. .. S2 .. S3
+solution:
+D1 .. D2 .. .. D3 ..
+I0 .. I0 .. .. I0 ..
+I0 .. I0 .. .. I0 ..
+L0 Y0 L3 .. .. I0 ..
+.. I0 .. .. L1 M0 L2
+.. S1 .. .. S2 .. S3

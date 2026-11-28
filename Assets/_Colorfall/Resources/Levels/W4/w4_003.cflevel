@@ -1,0 +1,22 @@
+id: w4_003
+name: Feathered Lagoon
+number: 3
+world: 4
+reservoir: 480
+inventory: Y=1 R=1 L=10 I=1
+S1: orange 240 W
+S2: orange 240 W
+D1: orange 240 S
+D2: orange 240 W
+grid:
+D1 __ __ .. S1
+.. .. .. .. S2
+.. .. .. .. D2
+.. .. .. .. ..
+.. __ __ __ __
+solution:
+D1 __ __ L1 S1
+L0 L2 L1 R3 S2
+.. Y3 L3 L1 D2
+.. L0 I1 L3 ..
+.. __ __ __ __

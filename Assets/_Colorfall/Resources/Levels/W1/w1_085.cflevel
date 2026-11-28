@@ -1,0 +1,23 @@
+id: w1_085
+name: The Fresh Terrace
+number: 85
+world: 1
+inventory: M=2 L=5 I=7
+S1: magenta 120 S
+S2: cyan 120 W
+S3: magenta 90 E
+S4: cyan 90 W
+D1: blue 240 S
+D2: blue 180 S
+grid:
+S1 D1 .. .. ##
+.. .. .. D2 ..
+.. .. .. .. ..
+.. S2 .. .. ..
+S3 .. .. .. S4
+solution:
+S1 D1 .. .. ##
+I0 I0 .. D2 ..
+M1 L3 .. I0 ..
+L0 S2 L1 L3 ..
+S3 I1 M0 I1 S4

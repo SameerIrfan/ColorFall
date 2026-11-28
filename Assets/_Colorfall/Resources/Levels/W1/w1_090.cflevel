@@ -1,0 +1,21 @@
+id: w1_090
+name: Winding Seedling
+number: 90
+world: 1
+inventory: Y=1 T=1 L=9 I=6
+S1: cyan 240 S
+S2: cyan 240 N
+D1: cyan 240 S
+D2: cyan 240 S
+grid:
+.. .. ## D1 D2
+.. S1 .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S2 .. .. .. ..
+solution:
+.. .. ## D1 D2
+.. S1 L1 L3 I0
+L1 L3 I0 .. I0
+T1 L2 L0 Y0 L3
+S2 L0 I1 L3 ..

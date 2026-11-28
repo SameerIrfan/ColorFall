@@ -1,0 +1,29 @@
+id: w4_114
+name: Calm Steps
+number: 114
+world: 4
+inventory: M=2 T=2 L=15 I=6
+S1: yellow 120 S
+S2: yellow 120 S
+S3: yellow 120 W
+S4: magenta 120 W
+D1: orange 240 S
+D2: orange 240 S
+grid:
+__ D1 __ .. ## __ __
+.. .. D2 __ __ .. __
+.. .. .. __ __ .. ..
+.. .. .. __ __ ## __
+.. .. .. .. .. .. __
+__ S1 l0 .. S2 .. __
+__ .. .. .. .. .. __
+__ l0 .. S3 .. i1 S4
+solution:
+__ D1 __ .. ## __ __
+L1 L3 D2 __ __ .. __
+I0 L1 L3 __ __ .. ..
+T1 L3 .. __ __ ## __
+L0 I1 L2 L1 I1 L2 __
+__ S1 l0 M3 S2 I0 __
+__ I0 L1 L3 M1 L3 __
+__ l0 T0 S3 L0 i1 S4

@@ -1,0 +1,28 @@
+id: w4_101
+name: Hanging Haven
+number: 101
+world: 4
+inventory: M=2 Y=1 L=13 I=5
+S1: yellow 60 E
+S2: magenta 60 W
+S3: cyan 120 W
+S4: blue 120 E
+D1: cyan 60 S
+D2: cyan 60 S
+D3: violet 240 W
+grid:
+__ __ D1 D2 S1 .. S2
+.. .. .. .. .. .. ..
+.. S3 __ .. .. .. D3
+.. i1 i1 .. .. .. ..
+__ __ __ __ .. .. __
+__ __ .. __ ## .. __
+.. ## .. __ S4 .. __
+solution:
+__ __ D1 D2 S1 M2 S2
+L1 I1 L3 I0 L1 L3 ..
+Y3 S3 __ I0 I0 L1 D3
+L0 i1 i1 L3 M1 L3 ..
+__ __ __ __ L0 L2 __
+__ __ .. __ ## I0 __
+.. ## .. __ S4 L3 __

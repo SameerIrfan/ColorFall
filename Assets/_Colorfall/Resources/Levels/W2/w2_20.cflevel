@@ -1,0 +1,29 @@
+id: w2_20
+name: The Great Restoration
+world: 2
+number: 20
+intro: Bring colour back to the whole workshop.
+reservoir: 240
+inventory: Y=2 M=2 R=1 X=1 L=4 I=9
+S1: cyan 240 N
+S2: yellow 120 E
+S3: magenta 120 W
+D1: green 120 S
+D2: green 120 S
+D3: blue 80 S
+D4: blue 80 S
+D5: blue 80 S
+grid:
+D1 .. D2 .. D3 D5 D4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S2 .. .. .. .. .. S3
+.. .. .. S1 .. .. ..
+solution:
+D1 .. D2 .. D3 D5 D4
+I0 .. I0 .. I0 I0 I0
+L0 Y0 L3 .. L0 X0 L3
+.. I0 .. .. .. R0 ..
+S2 M0 I1 Y0 I1 M0 S3
+.. .. .. S1 .. .. ..

@@ -1,0 +1,30 @@
+id: w3_113
+name: Quartz Vault
+number: 113
+world: 3
+reservoir: 120
+inventory: M=2 R=1 T=1 L=10 I=8
+S1: magenta 120 S
+S2: cyan 60 S
+S3: red 60 W
+S4: cyan 60 E
+S5: blue 60 E
+D1: blue 120 E
+D2: violet 120 S
+D3: blue 120 W
+grid:
+D1 .. .. ## .. ##
+.. D2 .. .. .. __
+.. .. .. S1 .. D3
+.. .. .. .. .. S2
+.. .. S3 i0 S4 ..
+.. S5 .. .. .. ..
+.. .. .. ## .. ..
+solution:
+D1 I1 L2 ## .. ##
+.. D2 T1 I1 L2 __
+.. I0 I0 S1 L0 D3
+.. I0 L0 M3 .. S2
+L1 M0 S3 i0 S4 R2
+I0 S5 L2 L0 I1 L3
+L0 I1 L3 ## .. ..

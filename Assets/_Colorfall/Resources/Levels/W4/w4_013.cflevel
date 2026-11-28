@@ -1,0 +1,23 @@
+id: w4_013
+name: Paper Mill
+number: 13
+world: 4
+inventory: M=1 T=1 L=7 I=6
+S1: violet 120 S
+S2: blue 60 E
+S3: red 60 W
+D1: violet 240 S
+grid:
+__ .. __ D1 .. __ __
+.. .. .. .. .. ## ..
+S1 .. .. __ __ __ ..
+.. .. .. __ __ ## __
+.. .. .. .. __ __ __
+__ S2 .. .. .. S3 __
+solution:
+__ .. __ D1 .. __ __
+.. L1 I1 L3 .. ## ..
+S1 I0 .. __ __ __ ..
+I0 T1 L2 __ __ ## __
+L0 L3 I0 .. __ __ __
+__ S2 M0 I1 I1 S3 __

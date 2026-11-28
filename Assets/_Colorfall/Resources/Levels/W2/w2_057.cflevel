@@ -1,0 +1,23 @@
+id: w2_057
+name: The Whirring Pump Room
+number: 57
+world: 2
+inventory: M=1 T=1 L=8 I=4
+S1: magenta 480 W
+S2: yellow 90 E
+S3: magenta 90 W
+D1: magenta 240 S
+D2: magenta 240 S
+D3: red 180 S
+grid:
+.. D1 .. .. D2
+D3 .. .. .. ..
+.. .. .. .. ##
+.. .. .. .. S1
+S2 .. .. i1 S3
+solution:
+.. D1 .. .. D2
+D3 L0 L2 L1 L3
+I0 .. T1 L3 ##
+L0 L2 L0 I1 S1
+S2 M0 I1 i1 S3

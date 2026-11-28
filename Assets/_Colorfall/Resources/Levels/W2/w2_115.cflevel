@@ -1,0 +1,28 @@
+id: w2_115
+name: Tinker's Foundry
+number: 115
+world: 2
+inventory: M=2 Y=1 L=10 I=10
+S1: cyan 60 S
+S2: yellow 120 S
+S3: yellow 60 E
+S4: cyan 120 W
+D1: green 120 S
+D2: green 120 S
+D3: green 120 S
+grid:
+.. .. D1 D2 S1
+.. D3 i0 .. ..
+## .. .. .. ..
+.. .. .. .. ..
+S2 .. .. .. ..
+.. .. .. S3 ..
+.. .. S4 ## ..
+solution:
+.. .. D1 D2 S1
+.. D3 i0 L0 M3
+## I0 L0 L2 I0
+.. I0 .. I0 I0
+S2 L0 Y0 L3 I0
+M1 I1 L3 S3 L3
+L0 I1 S4 ## ..

@@ -1,0 +1,28 @@
+id: w3_098
+name: Glowing Den
+number: 98
+world: 3
+inventory: M=2 T=1 L=7 I=8
+S1: blue 240 W
+S2: yellow 120 W
+S3: yellow 60 S
+S4: magenta 60 E
+D1: blue 120 S
+D2: blue 120 W
+D3: orange 240 S
+grid:
+.. ## D1 .. D2
+.. D3 .. .. ##
+.. .. .. .. S1
+.. .. .. S2 S3
+.. i0 .. .. ..
+.. .. .. .. ..
+__ S4 .. .. ..
+solution:
+.. ## D1 L1 D2
+.. D3 I0 I0 ##
+.. I0 L0 T0 S1
+.. I0 L1 S2 S3
+.. i0 L0 M2 M3
+.. L0 I1 L3 I0
+__ S4 I1 I1 L3

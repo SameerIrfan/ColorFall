@@ -1,0 +1,18 @@
+id: w1_053
+name: The Gentle Pergola
+number: 53
+world: 1
+inventory: M=1 L=4 I=6
+S1: yellow 120 E
+S2: magenta 120 N
+D1: red 240 W
+grid:
+.. .. .. .. D1
+.. S1 .. .. ..
+.. .. .. .. ##
+.. .. .. S2 ..
+solution:
+L1 I1 I1 I1 D1
+I0 S1 M2 L2 ..
+L0 I1 L3 I0 ##
+.. .. .. S2 ..

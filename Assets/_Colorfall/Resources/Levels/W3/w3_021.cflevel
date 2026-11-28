@@ -1,0 +1,22 @@
+id: w3_021
+name: Sleeping Spire
+number: 21
+world: 3
+reservoir: 120
+inventory: M=1 R=1 L=6 I=4
+S1: blue 60 E
+S2: blue 60 W
+S3: red 120 S
+D1: violet 240 S
+grid:
+.. D1 S1 .. S2
+.. .. S3 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. ## .. .. ..
+solution:
+.. D1 S1 R2 S2
+.. I0 S3 L0 L2
+.. I0 L0 M2 L3
+.. L0 I1 L3 ..
+.. ## .. .. ..

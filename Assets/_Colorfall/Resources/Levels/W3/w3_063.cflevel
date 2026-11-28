@@ -1,0 +1,27 @@
+id: w3_063
+name: Copper Den
+number: 63
+world: 3
+reservoir: 120
+inventory: R=1 T=2 L=10 I=6
+S1: yellow 60 S
+S2: yellow 120 N
+S3: cyan 120 W
+S4: yellow 60 W
+D1: yellow 120 S
+D2: yellow 120 S
+D3: cyan 120 W
+grid:
+## __ .. D1 D2 ..
+.. .. .. .. .. ..
+## .. .. S1 .. D3
+.. .. .. i0 .. ..
+.. S2 .. .. .. S3
+.. .. .. .. S4 ..
+solution:
+## __ .. D1 D2 ..
+.. .. L1 T0 L3 ..
+## .. I0 S1 L1 D3
+L1 T2 L3 i0 I0 ..
+I0 S2 L1 R3 L0 S3
+L0 I1 L3 L0 S4 ..

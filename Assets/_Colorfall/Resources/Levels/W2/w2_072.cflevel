@@ -1,0 +1,29 @@
+id: w2_072
+name: Warm Lever
+number: 72
+world: 2
+reservoir: 120
+inventory: M=1 Y=1 R=1 L=6 I=8
+S1: cyan 60 N
+S2: cyan 120 E
+S3: magenta 60 E
+D1: cyan 120 S
+D2: blue 120 S
+grid:
+.. .. ## .. D1 ..
+.. .. .. D2 .. ..
+## .. .. i0 .. ..
+.. ## .. .. .. ..
+## .. ## .. S1 ..
+.. .. ## .. S2 ..
+## .. .. .. .. ..
+.. S3 .. .. .. ..
+solution:
+.. .. ## .. D1 ..
+.. .. .. D2 I0 ..
+## .. .. i0 I0 ..
+.. ## .. I0 R0 L2
+## .. ## I0 S1 I0
+.. .. ## I0 S2 Y1
+## .. L1 M0 I1 L3
+.. S3 L3 .. .. ..

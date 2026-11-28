@@ -1,0 +1,24 @@
+id: w4_051
+name: The Sunny Archipelago
+number: 51
+world: 4
+inventory: M=2 T=1 L=8 I=3
+S1: yellow 120 W
+S2: magenta 60 E
+S3: yellow 60 W
+D1: orange 120 S
+D2: orange 120 S
+grid:
+__ __ __ D1 __ ..
+__ __ .. .. __ D2
+__ .. .. .. ## i0
+.. .. .. .. .. ..
+.. .. i1 .. .. ..
+.. S1 S2 .. S3 __
+solution:
+__ __ __ D1 __ ..
+__ __ L1 L3 __ D2
+__ L1 T3 .. ## i0
+.. I0 L0 I1 I1 L3
+L1 M0 i1 L2 .. ..
+L0 S1 S2 M0 S3 __

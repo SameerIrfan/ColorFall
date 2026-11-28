@@ -1,0 +1,22 @@
+id: w1_11
+name: Spilled Glass
+world: 1
+number: 11
+intro: This garden is precious: not a single drop may spill.
+waste: 0
+inventory: T=2 I=4 X=1
+S1: cyan 60 E
+S2: cyan 60 W
+D1: cyan 120 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+.. .. .. .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 T0 I1 S2
+.. .. .. .. ..

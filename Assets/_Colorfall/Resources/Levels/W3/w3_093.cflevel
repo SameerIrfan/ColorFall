@@ -1,0 +1,30 @@
+id: w3_093
+name: The Winding Stalactite
+number: 93
+world: 3
+inventory: M=2 T=1 L=6 I=9
+S1: green 120 N
+S2: cyan 60 S
+S3: yellow 120 S
+S4: yellow 60 N
+S5: cyan 120 E
+D1: green 120 S
+D2: green 120 S
+D3: green 120 S
+D4: green 120 W
+grid:
+D1 D2 .. .. ..
+.. .. D3 .. ..
+.. S1 .. .. D4
+.. S2 .. .. ..
+.. .. .. i0 ##
+.. .. .. .. S3
+S4 S5 .. .. ..
+solution:
+D1 D2 .. .. ..
+I0 I0 D3 .. ..
+I0 S1 I0 L1 D4
+I0 S2 I0 I0 ..
+L0 M3 I0 i0 ##
+L1 L3 T1 L3 S3
+S4 S5 M0 I1 L3

@@ -1,0 +1,23 @@
+id: w2_01
+name: The Brass Tank
+world: 2
+number: 1
+intro: A Reservoir holds 120 drops. Anything more overflows.
+reservoir: 120
+inventory: R=2 L=4 I=2
+S1: cyan 120 N
+S2: cyan 120 N
+D1: cyan 120 S
+D2: cyan 120 S
+grid:
+.. D1 .. D2 ..
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+.. D1 .. D2 ..
+.. I0 .. I0 ..
+L1 L3 .. L0 L2
+R0 .. .. .. R0
+S1 .. .. .. S2

@@ -1,0 +1,19 @@
+id: w2_028
+name: Polished Lever
+number: 28
+world: 2
+inventory: M=1 Y=1 L=4 I=6
+S1: cyan 60 E
+S2: yellow 60 N
+D1: green 60 S
+D2: green 60 S
+grid:
+D1 S1 .. D2 ..
+.. .. .. .. ..
+.. l3 S2 .. ..
+.. .. .. .. ..
+solution:
+D1 S1 L2 D2 ..
+I0 L1 M3 I0 ..
+Y3 l3 S2 I0 ..
+L0 I1 I1 L3 ..

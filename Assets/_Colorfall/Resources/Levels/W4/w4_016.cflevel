@@ -1,0 +1,24 @@
+id: w4_016
+name: Cloudy Isle
+number: 16
+intro: Tip: open pipe ends spill. Every opening must lead somewhere.
+world: 4
+inventory: M=2 L=8 I=3
+S1: red 120 S
+S2: magenta 60 S
+S3: cyan 60 W
+D1: violet 240 S
+grid:
+__ __ __ D1 __
+.. .. __ i0 S1
+__ .. __ .. ..
+S2 .. .. .. ..
+.. .. .. .. __
+## .. .. .. S3
+solution:
+__ __ __ D1 __
+.. .. __ i0 S1
+__ .. __ L0 M3
+S2 .. L1 I1 L3
+L0 L2 I0 .. __
+## L0 M0 I1 S3

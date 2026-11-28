@@ -1,0 +1,23 @@
+id: w3_11
+name: Winding Seam
+world: 3
+number: 11
+intro: The long way round is the only way.
+inventory: M=1 I=10 L=6
+S1: red 120 E
+S2: yellow 120 W
+D1: orange 240 E
+grid:
+D1 .. .. .. .. ..
+## ## ## ## .. ..
+.. .. .. .. .. ..
+.. .. ## ## ## ##
+.. .. .. .. .. ..
+S1 .. .. .. .. S2
+solution:
+D1 I1 I1 I1 L2 ..
+## ## ## ## I0 ..
+.. L1 I1 I1 L3 ..
+.. I0 ## ## ## ##
+.. L0 L2 .. .. ..
+S1 I1 M0 I1 I1 S2

@@ -1,0 +1,24 @@
+id: w2_040
+name: The Brass Kettle
+number: 40
+world: 2
+reservoir: 240
+inventory: R=2 L=9 I=3
+S1: magenta 90 W
+S2: magenta 90 N
+S3: yellow 120 E
+S4: yellow 120 N
+D1: magenta 180 S
+D2: yellow 240 S
+grid:
+D1 .. .. S1 ..
+i0 .. .. D2 ..
+.. .. .. .. ##
+.. .. .. .. ..
+S2 S3 .. .. S4
+solution:
+D1 .. L1 S1 ..
+i0 L1 L3 D2 ..
+R0 L3 L1 L3 ##
+I0 .. R0 I1 L2
+S2 S3 L3 .. S4

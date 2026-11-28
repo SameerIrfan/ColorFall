@@ -1,0 +1,21 @@
+id: w4_004
+name: Silver Nest
+number: 4
+world: 4
+inventory: M=1 Y=1 L=3 I=5
+S1: cyan 240 E
+S2: yellow 240 W
+D1: green 240 S
+D2: green 240 W
+grid:
+__ D1 .. .. D2
+__ i0 __ .. ##
+__ .. __ .. __
+.. .. .. .. ..
+S1 .. .. .. S2
+solution:
+__ D1 .. L1 D2
+__ i0 __ I0 ##
+__ I0 __ I0 __
+.. L0 Y0 L3 ..
+S1 I1 M0 I1 S2

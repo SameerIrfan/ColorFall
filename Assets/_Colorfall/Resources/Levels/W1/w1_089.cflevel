@@ -1,0 +1,21 @@
+id: w1_089
+name: Whispering Birdbath
+number: 89
+world: 1
+inventory: Y=1 T=1 L=8 I=5
+S1: cyan 60 E
+S2: cyan 60 W
+D1: cyan 60 S
+D2: cyan 60 S
+grid:
+.. ## D1 .. .. .. ..
+.. .. .. .. D2 .. ..
+.. .. .. ## .. .. ..
+.. .. .. ## .. .. ..
+.. S1 .. i1 .. S2 ..
+solution:
+.. ## D1 L1 I1 I1 L2
+.. .. L0 L3 D2 .. I0
+.. .. .. ## L0 Y0 L3
+.. .. .. ## L1 L3 ..
+.. S1 I1 i1 T0 S2 ..

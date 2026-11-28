@@ -1,0 +1,19 @@
+id: w2_027
+name: Old Rivet
+number: 27
+world: 2
+inventory: M=1 Y=1 L=4 I=5
+S1: yellow 120 N
+S2: cyan 120 N
+D1: green 120 S
+D2: green 120 S
+grid:
+D1 .. .. .. D2
+.. S1 .. S2 ..
+.. .. .. .. ..
+.. ## .. .. ..
+solution:
+D1 L1 M2 L2 D2
+I0 S1 I0 S2 I0
+L0 I1 Y2 I1 L3
+.. ## .. .. ..

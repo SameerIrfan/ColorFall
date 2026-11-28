@@ -1,0 +1,22 @@
+id: w1_070
+name: Winding Bud
+number: 70
+world: 1
+reservoir: 360
+inventory: Y=1 R=1 L=2 I=9
+S1: yellow 180 S
+S2: yellow 180 N
+D1: yellow 180 S
+D2: yellow 180 S
+grid:
+.. .. .. D1 S1
+.. D2 .. .. ..
+.. .. .. .. ..
+.. .. ## .. ..
+.. .. .. .. S2
+solution:
+.. .. .. D1 S1
+.. D2 .. I0 I0
+.. I0 .. I0 I0
+.. I0 ## Y3 R3
+.. L0 I1 L3 S2

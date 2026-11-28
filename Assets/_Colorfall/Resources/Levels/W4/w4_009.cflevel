@@ -1,0 +1,21 @@
+id: w4_009
+name: Breezy Steps
+number: 9
+world: 4
+inventory: M=1 T=1 L=6 I=4
+S1: cyan 60 N
+S2: cyan 60 W
+S3: yellow 120 W
+D1: green 240 S
+grid:
+.. .. __ .. .. D1 ##
+__ __ __ .. .. .. __
+.. .. .. l3 .. .. __
+S1 .. .. __ .. __ __
+.. __ .. S2 .. S3 ..
+solution:
+.. .. __ .. .. D1 ##
+__ __ __ L1 L2 I0 __
+L1 I1 T2 l3 M1 L3 __
+S1 .. I0 __ I0 __ __
+.. __ L0 S2 L0 S3 ..

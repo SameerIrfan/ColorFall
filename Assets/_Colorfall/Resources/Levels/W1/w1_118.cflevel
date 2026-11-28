@@ -1,0 +1,23 @@
+id: w1_118
+name: Shady Pergola
+number: 118
+world: 1
+inventory: Y=2 L=8 I=9
+S1: magenta 240 E
+S2: red 360 W
+D1: red 180 S
+D2: red 180 S
+D3: magenta 120 S
+D4: magenta 120 S
+grid:
+D1 D2 .. ## D3 .. ..
+.. .. .. D4 .. .. ..
+.. .. .. .. S1 .. ..
+.. S2 .. .. .. l3 ##
+.. .. .. .. .. .. ..
+solution:
+D1 D2 .. ## D3 .. ..
+I0 L0 L2 D4 L0 L2 ..
+I0 .. I0 I0 S1 Y1 ..
+Y3 S2 I0 L0 I1 l3 ##
+L0 I1 L3 .. .. .. ..

@@ -1,0 +1,26 @@
+id: w1_084
+name: Silver Glade
+number: 84
+world: 1
+inventory: M=1 L=10 I=3
+S1: red 240 W
+S2: cyan 60 W
+S3: yellow 60 N
+S4: magenta 60 N
+D1: green 120 S
+D2: magenta 60 W
+D3: red 240 E
+grid:
+.. D1 .. .. ..
+.. .. .. .. D2
+D3 S1 .. .. ..
+.. .. .. S2 ..
+S3 .. .. .. ..
+.. ## .. S4 ..
+solution:
+.. D1 .. .. ..
+.. L0 L2 L1 D2
+D3 S1 I0 L0 L2
+L1 I1 M0 S2 I0
+S3 .. .. L1 L3
+.. ## .. S4 ..

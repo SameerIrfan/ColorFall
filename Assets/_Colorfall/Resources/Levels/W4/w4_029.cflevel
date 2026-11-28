@@ -1,0 +1,27 @@
+id: w4_029
+name: Feathered Cove
+number: 29
+world: 4
+inventory: M=1 T=1 L=9 I=4
+S1: violet 60 N
+S2: blue 120 N
+S3: red 60 N
+S4: red 60 W
+D1: violet 60 S
+D2: violet 240 S
+grid:
+## .. __ D1 D2
+__ .. .. S1 ..
+.. .. .. .. ..
+S2 .. .. .. ..
+__ .. __ .. ..
+.. __ __ .. S3
+__ .. __ .. S4
+solution:
+## .. __ D1 D2
+__ L1 L2 S1 I0
+L1 L3 M1 I1 L3
+S2 .. L0 I1 L2
+__ .. __ L1 T3
+.. __ __ I0 S3
+__ .. __ L0 S4

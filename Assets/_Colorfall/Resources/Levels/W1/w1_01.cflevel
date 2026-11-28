@@ -1,0 +1,19 @@
+id: w1_01
+name: First Flow
+world: 1
+number: 1
+tutorial: first_flow
+intro: Connect the spring to the flower, then press Play.
+inventory: I=2 L=1
+S1: cyan 120 E
+D1: cyan 120 S
+grid:
+.. .. .. ..
+.. .. D1 ..
+.. .. .. ..
+S1 .. .. ..
+solution:
+.. .. .. ..
+.. .. D1 ..
+.. .. I0 ..
+S1 I1 L3 ..

@@ -1,0 +1,26 @@
+id: w4_068
+name: Dusk Mill
+number: 68
+world: 4
+inventory: M=2 Y=1 L=8 I=6
+S1: yellow 240 E
+S2: cyan 240 W
+S3: yellow 60 W
+S4: red 60 N
+D1: green 240 S
+D2: green 240 S
+D3: orange 120 W
+grid:
+__ .. D1 S1 .. S2 D2
+__ __ .. i1 .. .. l3
+.. .. .. .. __ .. D3
+.. S3 __ .. .. .. __
+.. .. .. .. .. ## __
+S4 __ .. .. __ __ __
+solution:
+__ .. D1 S1 M2 S2 D2
+__ __ L0 i1 Y2 I1 l3
+L1 I1 I1 L2 __ L1 D3
+L0 S3 __ M1 I1 L3 __
+L1 I1 I1 L3 .. ## __
+S4 __ .. .. __ __ __

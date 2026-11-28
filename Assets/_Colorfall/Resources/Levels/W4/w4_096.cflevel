@@ -1,0 +1,29 @@
+id: w4_096
+name: Floating Harbor
+number: 96
+world: 4
+inventory: M=2 Y=1 T=1 L=10 I=8
+S1: yellow 90 S
+S2: yellow 90 E
+S3: yellow 90 W
+S4: magenta 90 E
+D1: orange 180 S
+D2: orange 180 W
+grid:
+__ .. D1 __ .. __
+.. .. .. __ .. D2
+__ .. i0 __ .. __
+__ __ .. .. .. S1
+__ __ ## .. S2 ..
+__ __ __ .. i1 ..
+## __ .. .. S3 ..
+S4 .. .. .. .. ..
+solution:
+__ .. D1 __ .. __
+.. .. I0 __ L1 D2
+__ .. i0 __ I0 __
+__ __ L0 Y0 L3 S1
+__ __ ## I0 S2 T3
+__ __ __ L0 i1 M3
+## __ L1 M2 S3 I0
+S4 I1 L3 L0 I1 L3

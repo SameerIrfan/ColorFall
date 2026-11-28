@@ -1,0 +1,23 @@
+id: w2_045
+name: Iron Toolbox
+number: 45
+world: 2
+inventory: M=1 T=1 L=6 I=6
+S1: cyan 60 N
+S2: yellow 60 N
+S3: cyan 60 E
+S4: cyan 60 E
+D1: cyan 120 S
+D2: green 120 E
+grid:
+.. .. l2 .. ..
+S1 .. .. D1 ##
+.. .. S2 .. ..
+D2 .. .. S3 ..
+.. S4 .. .. ..
+solution:
+L1 I1 l2 .. ..
+S1 L1 M3 D1 ##
+.. I0 S2 L0 L2
+D2 L3 .. S3 T3
+.. S4 I1 I1 L3

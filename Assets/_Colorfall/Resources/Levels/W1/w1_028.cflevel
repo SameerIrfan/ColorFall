@@ -1,0 +1,18 @@
+id: w1_028
+name: Velvet Bloom
+number: 28
+world: 1
+inventory: Y=1 L=5 I=2
+S1: magenta 480 E
+D1: magenta 240 W
+D2: magenta 240 E
+grid:
+.. S1 .. .. D1
+D2 .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+.. S1 L2 L1 D1
+D2 L2 I0 I0 ..
+.. L0 Y2 L3 ..
+.. .. .. .. ..

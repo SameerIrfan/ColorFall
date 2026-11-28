@@ -1,0 +1,30 @@
+id: w3_20
+name: Heart of the Mountain
+world: 3
+number: 20
+intro: Every colour, every chamber. Wake the whole cavern.
+reservoir: 240
+inventory: R=1 X=1 M=4 Y=2 L=3 I=5
+S1: cyan 120 N
+S2: yellow 120 E
+S3: yellow 120 W
+S4: red 240 N
+S5: cyan 60 N
+S6: magenta 60 S
+D1: green 80 S
+D2: green 80 S
+D3: green 80 S
+D4: orange 240 S
+D5: violet 240 S
+grid:
+.. .. .. D4 .. D5 ..
+D1 D2 D3 .. .. .. ..
+.. .. .. .. .. .. S6
+.. .. .. .. .. .. ..
+S1 S2 .. S3 S4 .. S5
+solution:
+.. .. .. D4 .. D5 ..
+D1 D2 D3 I0 .. I0 ..
+L0 X0 L3 I0 .. I0 S6
+L1 M0 Y0 M0 Y0 M0 M3
+S1 S2 R0 S3 S4 .. S5

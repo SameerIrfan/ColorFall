@@ -1,0 +1,29 @@
+id: w3_120
+name: Twilight Chamber
+number: 120
+world: 3
+inventory: M=3 Y=1 L=9 I=10
+S1: red 60 S
+S2: yellow 60 N
+S3: magenta 60 W
+S4: yellow 120 S
+S5: yellow 60 N
+D1: orange 120 S
+D2: orange 120 S
+D3: orange 120 W
+grid:
+D1 S1 D2 ## ## ..
+.. .. .. .. .. D3
+.. S2 .. .. .. ##
+.. .. .. .. .. S3
+.. .. .. S4 .. ..
+.. .. .. .. S5 ..
+__ .. .. .. .. ..
+solution:
+D1 S1 D2 ## ## ..
+I0 M1 L3 L1 I1 D3
+I0 S2 .. I0 .. ##
+L0 I1 Y0 L3 L1 S3
+.. .. I0 S4 M1 L2
+.. .. L0 M3 S5 I0
+__ .. .. L0 I1 L3

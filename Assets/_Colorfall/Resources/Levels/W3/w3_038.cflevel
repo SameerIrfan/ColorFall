@@ -1,0 +1,26 @@
+id: w3_038
+name: Copper Lode
+number: 38
+world: 3
+inventory: T=3 L=5 I=5
+S1: magenta 480 N
+S2: magenta 60 E
+S3: magenta 60 W
+S4: magenta 120 E
+D1: magenta 240 S
+D2: magenta 240 S
+D3: magenta 240 S
+grid:
+D1 D2 .. .. ..
+.. .. D3 .. ..
+.. l3 .. .. ..
+S1 .. .. .. ..
+S2 .. S3 .. ..
+## S4 .. .. ..
+solution:
+D1 D2 .. .. ..
+I0 I0 D3 .. ..
+T1 l3 L0 L2 ..
+S1 L1 I1 T3 ..
+S2 T0 S3 I0 ..
+## S4 I1 L3 ..

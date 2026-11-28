@@ -1,0 +1,23 @@
+id: w2_059
+name: Copper Assembly
+number: 59
+world: 2
+reservoir: 240
+inventory: Y=1 R=1 L=8 I=7
+S1: red 80 E
+S2: red 80 E
+S3: red 80 W
+D1: red 120 E
+D2: red 120 W
+grid:
+.. S1 .. .. ## ##
+D1 .. S2 .. .. S3
+.. .. .. .. .. D2
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+solution:
+.. S1 I1 L2 ## ##
+D1 L2 S2 R2 I1 S3
+.. I0 L1 L3 L1 D2
+.. Y3 L3 .. I0 ..
+.. L0 I1 I1 L3 ..

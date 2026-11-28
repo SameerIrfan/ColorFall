@@ -1,0 +1,27 @@
+id: w3_111
+name: Opal Spire
+number: 111
+intro: Tip: count the drops. Splitters always halve, Crosses share three ways.
+world: 3
+inventory: M=3 L=13 I=3
+S1: yellow 60 S
+S2: magenta 240 E
+S3: magenta 60 N
+S4: cyan 60 N
+S5: magenta 60 N
+D1: violet 240 S
+D2: magenta 240 S
+grid:
+__ D1 ## ## .. D2
+S1 .. .. .. .. ..
+.. .. i0 .. S2 ..
+.. .. .. .. .. ..
+S3 .. .. .. .. S4
+.. S5 .. .. .. ..
+solution:
+__ D1 ## ## .. D2
+S1 L0 L2 .. .. I0
+M1 L2 i0 .. S2 L3
+I0 L0 M0 L2 L1 L2
+S3 L1 L2 L0 M3 S4
+.. S5 L0 I1 L3 ..

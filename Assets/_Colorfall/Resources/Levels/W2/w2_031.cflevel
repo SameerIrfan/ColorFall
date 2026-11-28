@@ -1,0 +1,20 @@
+id: w2_031
+name: Measured Gasket
+number: 31
+world: 2
+reservoir: 480
+inventory: Y=1 R=1 L=8 I=5
+S1: green 240 E
+S2: green 240 E
+D1: green 240 W
+D2: green 240 E
+grid:
+S1 .. .. .. .. D1
+S2 .. i0 .. .. ..
+D2 .. .. .. .. ..
+## .. .. .. .. ..
+solution:
+S1 R1 L2 L1 I1 D1
+S2 L3 i0 I0 .. ..
+D2 L2 L0 Y1 .. ..
+## L0 I1 L3 .. ..

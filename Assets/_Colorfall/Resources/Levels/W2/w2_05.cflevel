@@ -1,0 +1,23 @@
+id: w2_05
+name: Copper Lines
+world: 2
+number: 5
+intro: Split a split to share one spring four ways.
+inventory: Y=3 L=6 I=6
+S1: cyan 120 N
+D1: cyan 30 S
+D2: cyan 30 S
+D3: cyan 30 S
+D4: cyan 30 S
+grid:
+D1 .. D2 .. D3 .. D4
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. S1 .. .. ..
+solution:
+D1 .. D2 .. D3 .. D4
+I0 .. I0 .. I0 .. I0
+L0 Y0 L3 .. L0 Y0 L3
+.. L0 I1 Y0 I1 L3 ..
+.. .. .. S1 .. .. ..

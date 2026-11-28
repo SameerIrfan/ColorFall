@@ -1,0 +1,20 @@
+id: w1_048
+name: Wandering Willow
+number: 48
+world: 1
+inventory: M=1 L=8 I=2
+S1: magenta 60 E
+S2: cyan 60 W
+D1: blue 120 E
+grid:
+D1 .. S1 .. ..
+.. .. .. .. ..
+.. ## .. .. ..
+.. .. .. .. S2
+.. .. .. .. ..
+solution:
+D1 L2 S1 M2 L2
+.. L0 I1 L3 I0
+.. ## .. L1 L3
+.. .. .. L0 S2
+.. .. .. .. ..

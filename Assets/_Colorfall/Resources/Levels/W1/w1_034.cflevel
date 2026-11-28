@@ -1,0 +1,20 @@
+id: w1_034
+name: The Little Willow
+number: 34
+world: 1
+inventory: Y=1 L=4 I=4
+S1: green 240 E
+D1: green 120 S
+D2: green 120 S
+grid:
+.. .. .. D1
+.. .. D2 ..
+.. .. .. ..
+## .. S1 ..
+.. .. .. ..
+solution:
+.. .. .. D1
+.. .. D2 I0
+.. L1 L3 I0
+## I0 S1 Y1
+.. L0 I1 L3

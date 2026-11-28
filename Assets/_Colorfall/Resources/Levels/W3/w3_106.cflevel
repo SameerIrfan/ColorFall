@@ -1,0 +1,26 @@
+id: w3_106
+name: Amethyst Den
+number: 106
+world: 3
+inventory: M=3 L=8 I=8
+S1: red 60 S
+S2: yellow 60 E
+S3: cyan 60 E
+S4: magenta 60 W
+S5: magenta 60 E
+D1: red 60 S
+D2: violet 240 S
+grid:
+D1 .. .. .. D2 ..
+.. .. ## .. .. ..
+.. ## S1 .. .. ..
+.. .. .. .. S2 ..
+## __ .. .. .. ..
+S3 .. .. S4 S5 ..
+solution:
+D1 .. .. .. D2 ..
+I0 .. ## L1 L3 ..
+I0 ## S1 I0 .. ..
+L0 I1 L3 I0 S2 L2
+## __ L1 M0 I1 M3
+S3 I1 M0 S4 S5 L3

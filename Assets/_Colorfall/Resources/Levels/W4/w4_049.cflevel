@@ -1,0 +1,26 @@
+id: w4_049
+name: Wandering Terrace
+number: 49
+world: 4
+inventory: M=2 Y=1 L=6 I=5
+S1: magenta 90 W
+S2: blue 180 W
+S3: yellow 90 N
+D1: violet 180 S
+D2: violet 180 S
+grid:
+.. D1 .. ## __
+.. .. __ __ D2
+__ i0 __ __ ..
+.. .. .. .. ..
+.. S1 .. l2 __
+.. .. S2 .. __
+S3 .. .. .. __
+solution:
+.. D1 .. ## __
+.. I0 __ __ D2
+__ i0 __ __ I0
+.. L0 Y0 I1 L3
+L1 S1 L0 l2 __
+M1 M2 S2 I0 __
+S3 L0 I1 L3 __

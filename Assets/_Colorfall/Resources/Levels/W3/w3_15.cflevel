@@ -1,0 +1,23 @@
+id: w3_15
+name: The Spectrum Vein
+world: 3
+number: 15
+intro: Green, Orange and Violet, side by side.
+inventory: M=3 Y=2 I=3 L=2
+S1: cyan 120 N
+S2: yellow 240 N
+S3: red 240 N
+S4: blue 120 N
+D1: green 240 S
+D2: orange 240 S
+D3: violet 240 S
+grid:
+.. D1 .. D2 .. D3 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+S1 .. S2 .. S3 .. S4
+solution:
+.. D1 .. D2 .. D3 ..
+.. I0 .. I0 .. I0 ..
+L1 M0 Y0 M0 Y0 M0 L2
+S1 .. S2 .. S3 .. S4

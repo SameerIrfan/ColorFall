@@ -1,0 +1,26 @@
+id: w2_16
+name: Copper Garden
+world: 2
+number: 16
+intro: Five lamps, one spring.
+inventory: X=1 Y=2 I=9
+S1: cyan 300 N
+D1: cyan 100 S
+D2: cyan 50 S
+D3: cyan 50 N
+D4: cyan 50 S
+D5: cyan 50 N
+grid:
+.. .. .. D1 .. .. ..
+.. D2 .. .. .. D4 ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. D3 .. S1 .. D5 ..
+solution:
+.. .. .. D1 .. .. ..
+.. D2 .. I0 .. D4 ..
+.. I0 .. I0 .. I0 ..
+.. Y3 I1 X0 I1 Y1 ..
+.. I0 .. I0 .. I0 ..
+.. D3 .. S1 .. D5 ..

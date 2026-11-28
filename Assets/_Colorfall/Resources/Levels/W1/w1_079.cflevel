@@ -1,0 +1,23 @@
+id: w1_079
+name: Quiet Garden Gate
+number: 79
+world: 1
+inventory: M=1 Y=1 L=3 I=5
+S1: blue 480 W
+S2: magenta 120 E
+S3: cyan 120 W
+D1: blue 240 S
+D2: blue 240 S
+D3: blue 240 W
+grid:
+.. ## .. .. D1 ..
+.. .. .. D2 .. S1
+.. .. .. .. .. D3
+.. .. .. .. .. ..
+S2 .. .. .. .. S3
+solution:
+.. ## .. .. D1 ..
+.. .. .. D2 Y3 S1
+.. .. .. I0 L0 D3
+.. .. .. L0 L2 ..
+S2 I1 I1 I1 M0 S3

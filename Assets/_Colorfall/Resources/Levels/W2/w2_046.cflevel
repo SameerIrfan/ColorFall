@@ -1,0 +1,22 @@
+id: w2_046
+name: The Copper Drive Shaft
+number: 46
+world: 2
+reservoir: 240
+inventory: Y=1 R=1 L=7 I=3
+S1: yellow 120 E
+S2: yellow 120 E
+S3: magenta 60 N
+D1: yellow 120 S
+D2: magenta 60 S
+D3: yellow 120 E
+grid:
+S1 .. .. i1 .. D1
+S2 .. D2 .. .. ..
+D3 .. S3 .. .. ..
+## .. .. .. .. ..
+solution:
+S1 R1 I1 i1 L2 D1
+S2 L3 D2 L1 Y2 L3
+D3 L2 S3 I0 .. ..
+## L0 I1 L3 .. ..

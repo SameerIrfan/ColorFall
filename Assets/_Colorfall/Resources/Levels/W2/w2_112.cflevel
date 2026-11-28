@@ -1,0 +1,28 @@
+id: w2_112
+name: Gilded Drive Shaft
+number: 112
+world: 2
+reservoir: 120
+inventory: M=2 R=1 T=1 L=4 I=12
+S1: cyan 60 E
+S2: cyan 60 W
+S3: magenta 60 E
+S4: magenta 60 N
+D1: blue 120 S
+D2: blue 120 S
+grid:
+D1 .. S1 .. .. .. S2
+.. .. S3 .. .. .. D2
+.. .. .. .. .. .. ..
+.. .. .. .. ## .. ..
+.. .. .. .. .. .. ##
+.. ## .. ## ## .. ..
+.. ## .. .. .. S4 ..
+solution:
+D1 .. S1 I1 I1 R2 S2
+I0 .. S3 M2 I1 T3 D2
+L0 I1 I1 L3 .. I0 I0
+.. .. .. .. ## M1 L3
+.. .. .. .. .. I0 ##
+.. ## .. ## ## I0 ..
+.. ## .. .. .. S4 ..

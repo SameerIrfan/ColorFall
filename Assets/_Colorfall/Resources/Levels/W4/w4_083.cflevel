@@ -1,0 +1,26 @@
+id: w4_083
+name: Silver Lagoon
+number: 83
+world: 4
+inventory: M=2 Y=1 L=7 I=8
+S1: yellow 60 S
+S2: magenta 60 W
+S3: yellow 120 E
+D1: orange 120 S
+D2: orange 120 S
+grid:
+__ .. .. D1 .. __
+__ D2 ## .. __ ..
+__ .. __ .. .. __
+S1 .. __ .. l2 __
+.. .. .. .. .. __
+.. .. S2 l1 .. ..
+__ .. .. .. S3 ..
+solution:
+__ .. .. D1 .. __
+__ D2 ## I0 __ ..
+__ I0 __ I0 .. __
+S1 I0 __ Y3 l2 __
+I0 L0 I1 L3 I0 __
+L0 M2 S2 l1 M0 L2
+__ L0 I1 L3 S3 L3

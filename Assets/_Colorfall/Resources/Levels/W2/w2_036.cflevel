@@ -1,0 +1,24 @@
+id: w2_036
+name: Riveted Drive Shaft
+number: 36
+intro: Tip: open pipe ends spill. Every opening must lead somewhere.
+world: 2
+inventory: T=2 L=4 I=4
+S1: magenta 60 W
+S2: magenta 60 E
+S3: magenta 240 E
+D1: magenta 120 S
+D2: magenta 120 S
+D3: magenta 120 W
+grid:
+D1 .. .. S1 D2
+i0 S2 .. .. ..
+.. S3 .. .. D3
+.. .. .. .. ..
+.. .. ## .. ..
+solution:
+D1 .. L1 S1 D2
+i0 S2 T0 I1 L3
+I0 S3 T2 I1 D3
+L0 I1 L3 .. ..
+.. .. ## .. ..

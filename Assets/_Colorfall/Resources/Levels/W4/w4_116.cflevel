@@ -1,0 +1,29 @@
+id: w4_116
+name: The Dawn Lighthouse
+number: 116
+world: 4
+inventory: M=4 L=9 I=7
+S1: cyan 60 E
+S2: red 60 E
+S3: blue 60 W
+S4: magenta 60 N
+S5: yellow 60 S
+S6: magenta 60 W
+D1: violet 120 S
+D2: violet 240 S
+grid:
+S1 .. .. S2 .. S3 D1
+.. l3 S4 D2 .. .. ..
+.. .. .. .. __ __ ..
+l0 .. __ __ __ __ ##
+S5 .. __ __ __ .. ..
+.. .. __ __ __ __ ..
+.. .. S6 __ ## __ __
+solution:
+S1 M2 L2 S2 M2 S3 D1
+L1 l3 S4 D2 L0 I1 L3
+M1 I1 I1 L3 __ __ ..
+l0 L2 __ __ __ __ ##
+S5 I0 __ __ __ .. ..
+M1 L3 __ __ __ __ ..
+L0 I1 S6 __ ## __ __

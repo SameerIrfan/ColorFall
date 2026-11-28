@@ -1,0 +1,30 @@
+id: w2_123
+name: Smoky Piston
+number: 123
+world: 2
+reservoir: 120
+inventory: M=1 Y=1 R=2 L=9 I=8
+S1: cyan 60 W
+S2: magenta 120 N
+S3: cyan 60 N
+S4: blue 60 S
+S5: blue 60 W
+D1: blue 60 S
+D2: blue 60 W
+D3: blue 240 E
+grid:
+.. .. .. i1 .. S1
+S2 .. S3 D1 .. D2
+D3 .. .. .. .. ..
+## l1 .. .. .. ..
+S4 .. .. .. .. ..
+.. .. .. ## .. ##
+.. .. S5 .. .. ..
+solution:
+L1 M2 R3 i1 I1 S1
+S2 I0 S3 D1 L1 D2
+D3 L3 L1 L3 I0 ..
+## l1 Y1 .. I0 ..
+S4 I0 L0 I1 L3 ..
+R1 L3 .. ## .. ##
+L0 I1 S5 .. .. ..

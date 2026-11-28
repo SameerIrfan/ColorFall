@@ -1,0 +1,32 @@
+id: w3_078
+name: The Glowing Hollow
+number: 78
+world: 3
+reservoir: 240
+inventory: Y=1 R=1 T=1 L=8 I=6
+S1: yellow 80 S
+S2: yellow 80 S
+S3: yellow 120 N
+S4: yellow 80 W
+S5: magenta 360 S
+D1: magenta 180 S
+D2: yellow 120 S
+D3: yellow 120 S
+D4: yellow 120 S
+D5: magenta 180 W
+grid:
+.. D1 D2 D3 D4 S1 S2
+.. .. S3 .. .. .. ..
+.. .. .. .. .. .. S4
+.. .. .. .. .. .. D5
+__ .. i0 .. ## .. ##
+.. .. i0 S5 .. ## ..
+.. .. .. .. ## .. ..
+solution:
+.. D1 D2 D3 D4 S1 S2
+.. I0 S3 L0 T0 R3 L3
+.. L0 Y0 L2 .. L0 S4
+.. .. I0 L0 I1 I1 D5
+__ .. i0 .. ## .. ##
+.. .. i0 S5 .. ## ..
+.. .. L0 L3 ## .. ..

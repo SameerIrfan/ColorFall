@@ -1,0 +1,26 @@
+id: w4_088
+name: Dawn Lagoon
+number: 88
+world: 4
+inventory: M=2 Y=1 L=10 I=8
+S1: magenta 60 W
+S2: red 120 S
+S3: cyan 60 W
+D1: violet 120 S
+D2: violet 120 S
+grid:
+__ .. D1 __ __ D2
+__ __ .. ## __ ..
+.. __ .. __ .. ..
+__ __ .. .. .. ..
+l1 .. S1 .. .. __
+.. l0 .. .. .. S2
+.. S3 .. .. .. ..
+solution:
+__ .. D1 __ __ D2
+__ __ I0 ## __ I0
+.. __ I0 __ .. I0
+__ __ L0 I1 Y0 L3
+l1 M2 S1 .. I0 __
+I0 l0 L2 L1 L3 S2
+L0 S3 L0 M0 I1 L3

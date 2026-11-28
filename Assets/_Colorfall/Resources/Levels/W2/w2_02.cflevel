@@ -1,0 +1,23 @@
+id: w2_02
+name: Pooling
+world: 2
+number: 2
+intro: Three small springs fill one big flask.
+reservoir: 240
+inventory: R=1 I=4
+S1: cyan 80 E
+S2: cyan 80 N
+S3: cyan 80 W
+D1: cyan 240 S
+grid:
+.. .. D1 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. S3
+.. .. S2 .. ..
+solution:
+.. .. D1 .. ..
+.. .. I0 .. ..
+.. .. I0 .. ..
+S1 I1 R0 I1 S3
+.. .. S2 .. ..

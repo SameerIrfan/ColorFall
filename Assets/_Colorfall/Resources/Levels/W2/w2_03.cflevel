@@ -1,0 +1,22 @@
+id: w2_03
+name: Measured Pour
+world: 2
+number: 3
+intro: Each flask needs an exact amount. Split, then merge.
+inventory: Y=1 L=3 I=5 T=1
+S1: cyan 120 N
+S2: cyan 120 N
+D1: cyan 180 S
+D2: cyan 60 S
+grid:
+.. D2 .. .. D1 ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. .. .. .. .. ..
+.. S1 .. .. S2 ..
+solution:
+.. D2 .. .. D1 ..
+L1 L3 .. .. I0 ..
+I0 .. .. .. I0 ..
+L0 Y0 I1 I1 T3 ..
+.. S1 .. .. S2 ..

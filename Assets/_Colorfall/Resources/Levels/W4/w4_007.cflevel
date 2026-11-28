@@ -1,0 +1,23 @@
+id: w4_007
+name: Drifting Skydock
+number: 7
+world: 4
+inventory: M=1 Y=1 L=3 I=4
+S1: red 60 S
+S2: violet 60 N
+S3: yellow 60 N
+D1: orange 60 S
+D2: orange 60 S
+D3: violet 60 W
+grid:
+__ D1 .. .. __
+## .. D2 __ __
+S1 .. .. .. D3
+.. .. .. S2 __
+S3 .. .. __ ..
+solution:
+__ D1 .. .. __
+## I0 D2 __ __
+S1 I0 I0 L1 D3
+M1 Y1 I0 S2 __
+S3 L0 L3 __ ..

@@ -1,0 +1,24 @@
+id: w4_086
+name: Azure Updraft
+number: 86
+world: 4
+inventory: M=3 L=10 I=6
+S1: magenta 60 S
+S2: yellow 60 N
+S3: cyan 60 W
+S4: magenta 60 W
+D1: violet 240 S
+grid:
+__ .. .. __ .. D1 __
+S1 .. .. .. .. .. __
+.. .. .. .. __ .. __
+S2 l1 .. .. __ __ ..
+.. .. .. .. __ __ __
+.. S3 .. S4 ## __ __
+solution:
+__ L1 L2 __ .. D1 __
+S1 I0 M1 I1 I1 L3 __
+M1 L3 I0 .. __ .. __
+S2 l1 L3 .. __ __ ..
+L1 M0 L2 .. __ __ __
+L0 S3 L0 S4 ## __ __

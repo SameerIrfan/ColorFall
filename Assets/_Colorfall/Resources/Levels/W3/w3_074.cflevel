@@ -1,0 +1,26 @@
+id: w3_074
+name: The Sleeping Cluster
+number: 74
+world: 3
+inventory: M=2 T=1 L=6 I=7
+S1: orange 120 N
+S2: red 60 S
+S3: blue 60 S
+S4: red 60 E
+S5: yellow 60 W
+D1: violet 60 S
+D2: orange 120 S
+D3: violet 60 S
+D4: orange 120 S
+grid:
+D1 D2 D3 D4 .. ..
+.. S1 .. .. .. ..
+.. .. .. S2 .. ..
+.. .. S3 .. .. ##
+S4 .. .. .. .. S5
+solution:
+D1 D2 D3 D4 .. ..
+I0 S1 I0 L0 L2 ..
+L0 T2 L3 S2 I0 ..
+.. I0 S3 I0 I0 ##
+S4 M0 L3 L0 M0 S5

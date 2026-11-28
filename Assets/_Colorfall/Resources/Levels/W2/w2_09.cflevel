@@ -1,0 +1,24 @@
+id: w2_09
+name: The Long Pipe
+world: 2
+number: 9
+intro: Only six corners for a winding route.
+inventory: I=9 L=6
+S1: cyan 120 E
+D1: cyan 120 E
+grid:
+D1 .. .. ..
+## ## ## ..
+.. .. i1 ..
+.. ## ## ##
+.. .. .. ..
+## ## ## ..
+S1 i1 .. ..
+solution:
+D1 I1 I1 L2
+## ## ## I0
+L1 I1 i1 L3
+I0 ## ## ##
+L0 I1 I1 L2
+## ## ## I0
+S1 i1 I1 L3

@@ -1,0 +1,26 @@
+id: w2_18
+name: Night Shift
+world: 2
+number: 18
+intro: Store the Blue, then light three lamps.
+reservoir: 240
+inventory: M=1 R=1 X=1 I=7 L=2
+S1: magenta 120 E
+S2: cyan 120 W
+D1: blue 80 S
+D2: blue 80 S
+D3: blue 80 S
+grid:
+.. .. .. D1 .. .. ..
+.. D2 .. .. .. D3 ..
+.. .. .. .. .. .. ..
+## .. .. .. .. .. ##
+S1 .. .. .. .. .. S2
+.. .. .. .. .. .. ..
+solution:
+.. .. .. D1 .. .. ..
+.. D2 .. I0 .. D3 ..
+.. L0 I1 X0 I1 L3 ..
+## .. .. R0 .. .. ##
+S1 I1 I1 M0 I1 I1 S2
+.. .. .. .. .. .. ..

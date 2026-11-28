@@ -1,0 +1,31 @@
+id: w3_116
+name: Shimmering Crystal
+number: 116
+world: 3
+inventory: M=2 Y=2 L=8 I=12
+S1: yellow 60 S
+S2: orange 60 N
+S3: red 60 N
+S4: cyan 120 E
+S5: yellow 120 N
+D1: green 120 S
+D2: orange 60 S
+D3: orange 60 W
+D4: green 120 S
+D5: orange 60 S
+grid:
+.. __ D1 D2 .. D3
+D4 D5 .. .. .. S1
+.. S2 .. .. .. ..
+.. .. .. .. .. S3
+.. .. .. S4 .. l2
+.. l0 .. .. .. ..
+## .. .. ## .. S5
+solution:
+.. __ D1 D2 L1 D3
+D4 D5 I0 I0 I0 S1
+I0 S2 I0 I0 Y3 M3
+L0 Y0 L3 L0 L3 S3
+.. I0 .. S4 M2 l2
+.. l0 I1 I1 L3 I0
+## .. .. ## .. S5

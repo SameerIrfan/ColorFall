@@ -1,0 +1,22 @@
+id: w1_043
+name: Spring Lawn
+number: 43
+world: 1
+inventory: T=1 L=5 I=6
+S1: red 60 W
+S2: red 120 N
+S3: red 120 W
+D1: red 240 S
+D2: red 60 S
+grid:
+.. .. D1 .. D2 ..
+.. .. .. .. .. ..
+.. ## .. .. .. S1
+.. .. .. .. .. ..
+S2 .. .. S3 .. ..
+solution:
+.. .. D1 .. D2 ..
+.. .. I0 .. I0 ..
+.. ## I0 .. L0 S1
+L1 I1 T3 .. .. ..
+S2 .. L0 S3 .. ..

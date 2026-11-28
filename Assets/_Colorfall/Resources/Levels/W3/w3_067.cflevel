@@ -1,0 +1,24 @@
+id: w3_067
+name: Glowing Mine
+number: 67
+world: 3
+inventory: M=1 T=2 L=11 I=3
+S1: yellow 90 S
+S2: yellow 60 E
+S3: magenta 60 W
+S4: yellow 90 W
+D1: red 60 S
+D2: red 60 S
+D3: yellow 180 S
+grid:
+D1 .. .. D2 .. D3 ##
+.. .. .. .. .. i0 ..
+.. .. .. S1 ## .. ..
+.. .. .. .. .. .. ..
+S2 .. S3 .. .. .. S4
+solution:
+D1 .. .. D2 .. D3 ##
+L0 L2 L1 L3 .. i0 ..
+L1 T0 L3 S1 ## I0 ..
+L0 L2 .. I0 L1 L3 ..
+S2 M0 S3 L0 T0 I1 S4

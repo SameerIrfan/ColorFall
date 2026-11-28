@@ -1,0 +1,30 @@
+id: w3_112
+name: Twilight Tunnel
+number: 112
+world: 3
+reservoir: 180
+inventory: M=2 Y=1 R=1 L=11 I=6
+S1: yellow 90 S
+S2: magenta 90 S
+S3: green 60 E
+S4: yellow 90 W
+S5: yellow 90 N
+D1: orange 180 S
+D2: orange 180 W
+D3: green 60 E
+grid:
+.. D1 ## .. .. D2
+.. .. .. .. .. ..
+D3 .. .. i1 .. ..
+## .. .. .. .. ..
+.. __ .. S1 .. S2
+.. ## .. .. .. ..
+.. S3 l3 .. S4 S5
+solution:
+.. D1 ## .. L1 D2
+.. L0 L2 .. L0 L2
+D3 L2 L0 i1 Y0 L3
+## L0 L2 .. I0 ..
+.. __ I0 S1 I0 S2
+.. ## I0 R1 M0 M3
+.. S3 l3 L0 S4 S5

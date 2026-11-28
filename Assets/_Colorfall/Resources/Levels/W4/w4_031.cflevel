@@ -1,0 +1,26 @@
+id: w4_031
+name: Soaring Bridge
+number: 31
+intro: Tip: two streams of the same colour may share one pipe.
+world: 4
+inventory: M=1 Y=1 L=8 I=4
+S1: orange 240 N
+S2: yellow 60 E
+S3: red 60 W
+D1: orange 60 S
+D2: orange 240 S
+D3: orange 60 S
+grid:
+__ __ __ .. D1 D2
+.. __ D3 .. .. S1
+.. __ .. .. .. ..
+## __ __ .. .. ..
+S2 .. S3 __ .. __
+.. .. .. .. .. ..
+solution:
+__ __ __ .. D1 D2
+.. __ D3 .. I0 S1
+.. __ L0 L2 L0 L2
+## __ __ L0 Y0 L3
+S2 M2 S3 __ I0 __
+.. L0 I1 I1 L3 ..

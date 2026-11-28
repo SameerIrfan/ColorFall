@@ -1,0 +1,27 @@
+id: w4_059
+name: Sunny Skydock
+number: 59
+world: 4
+reservoir: 120
+inventory: M=2 R=1 L=10 I=7
+S1: red 60 W
+S2: yellow 60 N
+S3: yellow 120 E
+S4: cyan 60 S
+S5: cyan 60 N
+D1: green 240 S
+D2: orange 120 W
+grid:
+__ .. __ D1 .. .. S1
+## __ .. .. S2 .. __
+__ __ __ .. .. .. D2
+__ S3 i1 .. .. .. ..
+__ __ .. .. .. S4 ..
+.. __ S5 .. l0 .. ..
+solution:
+__ .. __ D1 L1 M2 S1
+## __ .. I0 S2 I0 __
+__ __ __ L0 L2 L0 D2
+__ S3 i1 I1 M0 I1 L2
+__ __ L1 I1 L2 S4 I0
+.. __ S5 .. l0 R1 L3

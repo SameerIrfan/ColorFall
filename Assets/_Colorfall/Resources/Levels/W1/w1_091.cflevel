@@ -1,0 +1,21 @@
+id: w1_091
+name: The Whispering Glade
+number: 91
+world: 1
+inventory: M=1 Y=1 L=6 I=9
+S1: cyan 60 S
+S2: magenta 60 N
+D1: blue 60 S
+D2: blue 60 S
+grid:
+.. D1 S1 .. D2
+## .. .. .. ..
+.. .. S2 .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+solution:
+.. D1 S1 .. D2
+## I0 M1 L2 I0
+.. I0 S2 I0 I0
+.. I0 .. L0 Y1
+.. L0 I1 I1 L3

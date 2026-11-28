@@ -1,0 +1,27 @@
+id: w4_034
+name: Floating Mill
+number: 34
+world: 4
+reservoir: 120
+inventory: M=1 R=1 T=1 L=8 I=4
+S1: yellow 60 W
+S2: red 60 N
+S3: red 60 N
+S4: yellow 60 N
+D1: orange 240 S
+grid:
+__ D1 .. __ __ __
+.. .. __ ## __ ..
+.. __ __ __ .. ..
+.. l1 .. __ __ ..
+.. .. .. __ .. ..
+.. .. .. S1 .. ..
+S2 S3 .. .. l3 S4
+solution:
+__ D1 .. __ __ __
+L1 L3 __ ## __ ..
+I0 __ __ __ .. ..
+I0 l1 L2 __ __ ..
+L0 M3 I0 __ .. ..
+L1 R0 T1 S1 L1 L2
+S2 S3 L0 I1 l3 S4

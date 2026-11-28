@@ -1,0 +1,22 @@
+id: w1_058
+name: The Wandering Lily
+number: 58
+world: 1
+inventory: T=1 L=3 I=7
+S1: cyan 120 E
+D1: cyan 60 S
+D2: cyan 60 E
+grid:
+.. ## .. .. D1
+.. .. .. .. ..
+D2 .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. .. .. ..
+solution:
+.. ## .. .. D1
+.. .. .. .. I0
+D2 I1 I1 L2 I0
+.. .. .. T1 L3
+.. .. .. I0 ..
+S1 I1 I1 L3 ..

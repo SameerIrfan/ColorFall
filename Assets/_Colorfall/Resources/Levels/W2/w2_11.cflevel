@@ -1,0 +1,23 @@
+id: w2_11
+name: Recipe Book
+world: 2
+number: 11
+intro: Not every chamber belongs in the machine.
+inventory: I=4 L=4 M=2
+S1: cyan 120 N
+S2: yellow 120 N
+S3: magenta 120 N
+D1: red 240 S
+D2: cyan 120 S
+grid:
+D2 .. .. .. D1
+.. .. .. .. ..
+.. .. .. .. ..
+.. .. .. .. ..
+S1 .. S2 .. S3
+solution:
+D2 .. .. .. D1
+I0 .. .. .. I0
+I0 .. .. L1 L3
+I0 .. L1 M0 L2
+S1 .. S2 .. S3

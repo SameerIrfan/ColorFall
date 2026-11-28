@@ -1,0 +1,29 @@
+id: w4_053
+name: The Dawn Mill
+number: 53
+world: 4
+reservoir: 120
+inventory: M=1 R=1 T=1 L=5 I=10
+S1: violet 60 S
+S2: yellow 120 S
+S3: cyan 60 S
+S4: violet 60 N
+S5: cyan 60 E
+D1: violet 120 S
+D2: green 240 W
+grid:
+.. __ D1 .. .. __
+## .. .. .. __ __
+__ __ .. S1 .. D2
+__ __ .. .. .. S2
+__ __ .. .. .. ..
+l1 .. .. S3 l0 ..
+S4 S5 .. .. .. ..
+solution:
+.. __ D1 .. .. __
+## .. I0 .. __ __
+__ __ I0 S1 L1 D2
+__ __ I0 I0 I0 S2
+__ __ T1 L3 I0 I0
+l1 I1 L3 S3 l0 M3
+S4 S5 I1 R1 I1 L3

@@ -1,0 +1,19 @@
+id: w1_072
+name: Sleepy Sprout
+number: 72
+world: 1
+inventory: Y=1 T=1 L=3 I=6
+S1: cyan 120 E
+S2: cyan 120 W
+D1: cyan 120 E
+D2: cyan 120 W
+grid:
+D1 .. .. .. .. .. D2
+## .. .. ## .. .. ..
+.. .. .. .. .. l3 ..
+S1 .. .. .. S2 .. ..
+solution:
+D1 L2 .. .. .. L1 D2
+## I0 .. ## .. I0 ..
+.. L0 I1 Y0 I1 l3 ..
+S1 I1 I1 T0 S2 .. ..

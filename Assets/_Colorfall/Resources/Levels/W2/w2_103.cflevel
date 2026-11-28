@@ -1,0 +1,27 @@
+id: w2_103
+name: Burnished Lever
+number: 103
+world: 2
+reservoir: 120
+inventory: M=1 Y=1 R=1 L=14 I=4
+S1: cyan 120 N
+S2: magenta 60 S
+S3: magenta 60 W
+D1: blue 120 S
+D2: blue 120 S
+grid:
+## ## D1 .. D2 .. ..
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. ##
+S1 .. .. .. .. .. ..
+.. .. .. .. .. .. ..
+.. .. l2 S2 .. .. ##
+.. S3 .. .. .. ## ..
+solution:
+## ## D1 .. D2 .. ..
+.. .. L0 L2 L0 L2 ..
+L1 L2 .. L0 Y0 L3 ##
+S1 M1 I1 I1 L3 .. ..
+L1 L3 .. .. .. .. ..
+R0 I1 l2 S2 .. .. ##
+L0 S3 L0 L3 .. ## ..

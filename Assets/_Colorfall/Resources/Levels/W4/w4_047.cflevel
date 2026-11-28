@@ -1,0 +1,26 @@
+id: w4_047
+name: Paper Cove
+number: 47
+world: 4
+inventory: M=1 Y=1 T=1 L=9 I=5
+S1: red 240 W
+S2: yellow 60 E
+S3: red 60 W
+S4: orange 120 W
+D1: orange 120 E
+D2: red 240 S
+D3: orange 120 W
+grid:
+D1 .. .. __ D2 __ ..
+__ .. __ __ .. S1 ..
+__ .. .. .. .. .. D3
+__ .. .. .. .. __ __
+.. i0 l0 .. .. ## ..
+S2 .. S3 .. S4 __ __
+solution:
+D1 L2 .. __ D2 __ ..
+__ I0 __ __ L0 S1 ..
+__ L0 I1 I1 Y0 I1 D3
+__ L1 T2 I1 L3 __ __
+.. i0 l0 L2 .. ## ..
+S2 M0 S3 L0 S4 __ __

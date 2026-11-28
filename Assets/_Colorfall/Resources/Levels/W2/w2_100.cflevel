@@ -1,0 +1,26 @@
+id: w2_100
+name: Smoky Bellows
+number: 100
+world: 2
+inventory: Y=1 T=2 L=9 I=9
+S1: green 90 W
+S2: yellow 240 S
+S3: green 90 N
+S4: yellow 240 E
+D1: green 180 S
+D2: yellow 240 S
+D3: yellow 240 S
+grid:
+.. D1 D2 .. D3 ..
+.. .. .. .. .. ..
+## .. .. .. .. ..
+.. .. S1 .. ## ..
+.. .. S2 .. .. ..
+S3 S4 .. .. .. ..
+solution:
+.. D1 D2 .. D3 ..
+.. I0 L0 L2 L0 L2
+## I0 .. I0 .. I0
+.. T1 S1 I0 ## I0
+L1 L3 S2 L0 Y0 L3
+S3 S4 T0 I1 L3 ..

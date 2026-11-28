@@ -1,0 +1,21 @@
+id: w3_024
+name: Deep Pool
+number: 24
+world: 3
+inventory: Y=1 T=1 L=5 I=6
+S1: yellow 240 E
+S2: yellow 240 N
+D1: yellow 240 S
+D2: yellow 240 S
+grid:
+D1 .. .. D2 ..
+.. .. ## .. ..
+.. l1 .. .. ..
+.. .. .. .. ..
+.. .. S1 .. S2
+solution:
+D1 .. .. D2 ..
+I0 .. ## I0 ..
+I0 l1 I1 L3 ..
+I0 Y3 I1 T2 L2
+L0 L3 S1 L3 S2

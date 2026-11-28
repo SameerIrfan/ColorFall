@@ -1,0 +1,28 @@
+id: w2_17
+name: The Foundry
+world: 2
+number: 17
+intro: Every piece has exactly one place.
+reservoir: 120
+inventory: R=1 I=6 L=3 M=1 Y=1
+S1: cyan 60 E
+S2: cyan 60 N
+S3: yellow 120 W
+D1: green 120 S
+D2: green 120 S
+grid:
+.. .. D1 .. D2 .. ..
+## .. .. ## .. .. ##
+.. .. .. .. .. .. ..
+.. .. .. .. .. .. S3
+## .. ## ## ## .. ..
+S1 .. .. .. .. ## ..
+.. S2 .. ## .. .. ..
+solution:
+.. .. D1 .. D2 .. ..
+## .. I0 ## I0 .. ##
+.. .. L0 Y0 L3 .. ..
+.. L1 I1 M0 I1 I1 S3
+## I0 ## ## ## .. ..
+S1 R0 .. .. .. ## ..
+.. S2 .. ## .. .. ..

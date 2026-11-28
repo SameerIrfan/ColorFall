@@ -1,0 +1,21 @@
+id: w3_02
+name: Violet Seam
+world: 3
+number: 2
+intro: Blue and Red make Violet.
+inventory: M=1 I=3 L=2
+S1: blue 120 E
+S2: red 120 N
+D1: violet 240 S
+grid:
+.. D1 .. .. ..
+.. .. .. .. ..
+S1 .. .. .. ..
+.. .. .. .. ..
+.. .. .. S2 ..
+solution:
+.. D1 .. .. ..
+.. I0 .. .. ..
+S1 M0 I1 L2 ..
+.. .. .. I0 ..
+.. .. .. S2 ..

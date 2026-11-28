@@ -1,0 +1,25 @@
+id: w1_117
+name: Winding Petal
+number: 117
+world: 1
+inventory: Y=1 T=1 L=9 I=8
+S1: cyan 60 E
+S2: cyan 60 E
+S3: green 480 W
+D1: green 240 S
+D2: cyan 120 S
+D3: green 240 E
+grid:
+.. .. D1 .. D2 ..
+## .. .. .. .. ..
+D3 .. .. .. .. ..
+.. .. ## .. S1 ..
+.. .. .. .. S2 ..
+.. .. .. .. .. S3
+solution:
+.. .. D1 .. D2 ..
+## .. L0 L2 I0 ..
+D3 L2 .. I0 L0 L2
+.. I0 ## I0 S1 T3
+.. L0 Y0 L3 S2 L3
+.. .. L0 I1 I1 S3

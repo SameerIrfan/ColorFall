@@ -1,0 +1,24 @@
+id: w1_069
+name: Sunlit Daisy
+number: 69
+world: 1
+inventory: M=1 L=6 I=4
+S1: magenta 60 W
+S2: yellow 60 E
+S3: magenta 120 E
+D1: red 120 S
+D2: magenta 120 S
+grid:
+D1 .. .. S1 D2
+.. .. .. .. ..
+S2 .. .. .. ..
+.. .. .. .. ..
+.. .. S3 .. ..
+.. .. .. .. ##
+solution:
+D1 .. L1 S1 D2
+L0 I1 M3 L1 L3
+S2 I1 L3 I0 ..
+.. .. .. I0 ..
+.. .. S3 L3 ..
+.. .. .. .. ##

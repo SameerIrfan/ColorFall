@@ -1,0 +1,25 @@
+id: w4_107
+name: Breezy Cliff
+number: 107
+world: 4
+inventory: M=3 Y=1 L=6 I=8
+S1: yellow 60 S
+S2: magenta 60 E
+S3: cyan 60 E
+S4: magenta 60 W
+D1: violet 120 S
+D2: violet 120 W
+grid:
+__ __ __ D1 __ __ ..
+.. .. .. .. __ l1 D2
+__ l0 .. .. .. .. S1
+.. __ .. .. .. .. ..
+__ __ .. .. .. S2 ..
+.. ## __ S3 .. .. S4
+solution:
+__ __ __ D1 __ __ ..
+.. L1 I1 L3 __ l1 D2
+__ l0 Y0 I1 I1 L3 S1
+.. __ I0 .. L1 I1 M3
+__ __ L0 I1 M3 S2 L3
+.. ## __ S3 M0 I1 S4

@@ -1,0 +1,21 @@
+id: w4_017
+name: Wandering Rookery
+number: 17
+world: 4
+inventory: M=1 T=1 L=10 I=6
+S1: cyan 120 W
+S2: magenta 120 N
+D1: blue 120 S
+D2: blue 120 E
+grid:
+__ .. .. S1 D1 ..
+__ S2 .. .. .. __
+D2 .. __ .. .. ..
+__ .. .. .. .. ..
+__ .. ## .. .. __
+solution:
+__ L1 M2 S1 D1 ..
+__ S2 L0 L2 I0 __
+D2 L2 __ L0 T0 L2
+__ L0 I1 I1 I1 L3
+__ .. ## .. .. __
