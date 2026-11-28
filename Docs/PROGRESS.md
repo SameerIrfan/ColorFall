@@ -5,8 +5,8 @@ One line per finished step: `YYYY-MM-DD · step · notes / leftovers`.
 ## Recorded values
 - Unity editor path: `D:\Unity\6000.3.29f1\Editor\Unity.exe` (Unity 6.3 LTS, Android SDK/NDK/JDK modules installed)
 - Play account type (O1): _not decided yet (you'll set up accounts after testing)_
-- Package name (O2): `com.colorfallstudio.colorfall` (placeholder you can change in `ProjectSetup.PackageName` **before the first upload**)
-- Studio name (O3): `Colorfall Studio` (placeholder, `ProjectSetup.CompanyName`)
+- Package name (O2): `com.colorfallstudio.colorfall` (**final**, confirmed 2026-11-28; permanent after the first upload)
+- Studio name (O3): `Colorfall Studio` (**final**, confirmed 2026-11-28)
 - Current versionName / versionCode: 1.0.0 / 1
 
 ## Decisions taken while building (deviations from WORKFLOW.md, with reasons)
@@ -55,3 +55,4 @@ One line per finished step: `YYYY-MM-DD · step · notes / leftovers`.
 - 2026-11-24 · Builds · Signed release APK + AAB rebuilt with all of the above.
 - 2026-11-24 · 500 levels · Level generator + 440 generated levels (W1–W3 levels 21–125, W4 levels 1–125), all validated; difficulty sorted easy → hard per world, pipe counts capped per world for 2–5 minute play. Code: numbering by position (no fixed 20 per world), count-based world unlocks, one-world-per-page level map with arrows and a 4-column zig-zag path, cached world lists.
 - 2026-11-24 · World 4 · Floating Isles look: the board is a set of floating islands (open sky through void tiles), windmill / lighthouse / garden islands, clouds, hot-air-balloon crowns on destinations, `music_isles`; three more achievements (`isles_restored`, `levels_250`, `perfect_100`). 574 tests pass in Unity, 568 in the harness. Release APK + AAB rebuilt.
+- 2026-11-28 · Launch prep · Launch guide written (`Docs/LAUNCH_GUIDE.md`). Package name and studio name confirmed as final. Next: support email → website files; AdMob IDs → live-ads build.
